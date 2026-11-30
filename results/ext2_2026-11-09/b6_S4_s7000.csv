@@ -1,0 +1,21 @@
+scenario,seed,objective,method,value,evals,starts,time_s,tls_value
+S4,7000,minmax,B6 multi-start TLS (10x evals),3,87376,16,3.42,3
+S4,7000,cost,B6 multi-start TLS (10x evals),496,308171,11,14.82,496
+S4,7001,minmax,B6 multi-start TLS (10x evals),4,78734,14,3.04,4
+S4,7001,cost,B6 multi-start TLS (10x evals),525,235208,8,11.45,525
+S4,7002,minmax,B6 multi-start TLS (10x evals),4,39366,6,1.56,4
+S4,7002,cost,B6 multi-start TLS (10x evals),505,328331,11,16.21,505
+S4,7003,minmax,B6 multi-start TLS (10x evals),3,131540,20,5.07,3
+S4,7003,cost,B6 multi-start TLS (10x evals),489,318732,12,15.29,489
+S4,7004,minmax,B6 multi-start TLS (10x evals),3,108504,24,4.26,3
+S4,7004,cost,B6 multi-start TLS (10x evals),519,347533,13,16.63,519
+S4,7005,minmax,B6 multi-start TLS (10x evals),4,32644,4,1.25,5
+S4,7005,cost,B6 multi-start TLS (10x evals),456,261128,8,12.31,456
+S4,7006,minmax,B6 multi-start TLS (10x evals),3,57610,10,2.23,3
+S4,7006,cost,B6 multi-start TLS (10x evals),483,336970,10,16.15,483
+S4,7007,minmax,B6 multi-start TLS (10x evals),3,58574,14,2.31,3
+S4,7007,cost,B6 multi-start TLS (10x evals),394,228487,7,11.03,394
+S4,7008,minmax,B6 multi-start TLS (10x evals),4,13442,2,0.5,5
+S4,7008,cost,B6 multi-start TLS (10x evals),553,253449,9,11.74,553
+S4,7009,minmax,B6 multi-start TLS (10x evals),4,39367,7,1.41,4
+S4,7009,cost,B6 multi-start TLS (10x evals),482,342730,10,14.9,482

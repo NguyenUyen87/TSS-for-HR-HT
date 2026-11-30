@@ -1,0 +1,9 @@
+scenario,seed,objective,method,value,status,bound,time_s,evals
+S4,7004,minmax,B1 flexible quotas (student-proposing),5,,,,1
+S4,7004,minmax,B3 greedy marginal,5,done,,372.57,65806
+S4,7004,minmax,B7 ILP cold start,3,Optimal,3.0,347.58,
+S4,7004,minmax,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.47,
+S4,7004,cost,B1 flexible quotas (student-proposing),609,,,,1
+S4,7004,cost,B3 greedy marginal,548,done,,413.0,65806
+S4,7004,cost,B7 ILP cold start,22460,Time limit reached,451.0,924.11,
+S4,7004,cost,"B7 ILP cold, TLS time",,Time limit reached,-inf,5.02,

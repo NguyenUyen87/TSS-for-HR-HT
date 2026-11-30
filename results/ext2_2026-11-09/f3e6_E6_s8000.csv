@@ -1,0 +1,3 @@
+scenario,seed,k,budget,start_unfair,unfair,extra,matched,status,unfair_lb,time_s
+E6,8000,74,0,60,29,0,5073,Optimal,29,617.2
+E6,8000,74,37,60,60,0,5073,Time limit reached,,936.7

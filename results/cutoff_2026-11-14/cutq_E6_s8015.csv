@@ -1,0 +1,11 @@
+scenario,seed,objective,form,nnz,status,value,bound,time_s,tls_value
+E6,8015,minmax,cutoff,697244,Time limit reached,4,-inf,300.2,4
+E6,8015,cost,cutoff,697044,Time limit reached,90,-inf,300.1,90
+E6,8016,minmax,cutoff,705779,Time limit reached,4,-inf,300.2,4
+E6,8016,cost,cutoff,705579,Time limit reached,96,-inf,301.1,96
+E6,8017,minmax,cutoff,700687,Time limit reached,5,-inf,300.1,5
+E6,8017,cost,cutoff,700487,Time limit reached,183,-inf,300.1,183
+E6,8018,minmax,cutoff,693193,Time limit reached,3,-inf,300.1,3
+E6,8018,cost,cutoff,692993,Time limit reached,111,-inf,300.4,111
+E6,8019,minmax,cutoff,765372,Time limit reached,4,-inf,300.1,4
+E6,8019,cost,cutoff,765172,Time limit reached,135,88.0,320.2,135

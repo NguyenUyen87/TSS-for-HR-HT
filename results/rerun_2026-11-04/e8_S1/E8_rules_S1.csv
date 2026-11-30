@@ -1,0 +1,121 @@
+scenario,seed,rule,capacity,matched,filled_pct,unfair,empty_seat,extra_seats
+S1,7000,STB lottery,78,78,100.0,1,0,0
+S1,7000,Vietnamese 2026 rule,78,78,100.0,1,0,0
+S1,7000,Hungarian rule,78,73,93.58974358974359,0,54,0
+S1,7000,Strong stability + MinSum seats,78,85,108.97435897435898,0,0,7
+S1,7001,STB lottery,78,78,100.0,2,0,0
+S1,7001,Vietnamese 2026 rule,78,78,100.0,2,0,0
+S1,7001,Hungarian rule,78,76,97.43589743589743,0,34,0
+S1,7001,Strong stability + MinSum seats,78,79,101.28205128205128,0,0,1
+S1,7002,STB lottery,77,77,100.0,4,0,0
+S1,7002,Vietnamese 2026 rule,77,77,100.0,4,0,0
+S1,7002,Hungarian rule,77,74,96.1038961038961,0,44,0
+S1,7002,Strong stability + MinSum seats,77,82,106.49350649350649,0,0,5
+S1,7003,STB lottery,78,78,100.0,3,0,0
+S1,7003,Vietnamese 2026 rule,78,78,100.0,4,0,0
+S1,7003,Hungarian rule,78,75,96.15384615384616,0,47,0
+S1,7003,Strong stability + MinSum seats,78,81,103.84615384615384,0,0,3
+S1,7004,STB lottery,77,77,100.0,4,0,0
+S1,7004,Vietnamese 2026 rule,77,77,100.0,3,0,0
+S1,7004,Hungarian rule,77,75,97.40259740259741,0,42,0
+S1,7004,Strong stability + MinSum seats,77,82,106.49350649350649,0,0,5
+S1,7005,STB lottery,77,77,100.0,5,0,0
+S1,7005,Vietnamese 2026 rule,77,77,100.0,5,0,0
+S1,7005,Hungarian rule,77,74,96.1038961038961,0,45,0
+S1,7005,Strong stability + MinSum seats,77,79,102.59740259740259,0,0,2
+S1,7006,STB lottery,79,79,100.0,1,0,0
+S1,7006,Vietnamese 2026 rule,79,79,100.0,1,0,0
+S1,7006,Hungarian rule,79,76,96.20253164556962,0,37,0
+S1,7006,Strong stability + MinSum seats,79,80,101.26582278481013,0,0,1
+S1,7007,STB lottery,78,78,100.0,5,0,0
+S1,7007,Vietnamese 2026 rule,78,78,100.0,6,0,0
+S1,7007,Hungarian rule,78,74,94.87179487179488,0,41,0
+S1,7007,Strong stability + MinSum seats,78,82,105.12820512820512,0,0,4
+S1,7008,STB lottery,77,77,100.0,2,0,0
+S1,7008,Vietnamese 2026 rule,77,77,100.0,2,0,0
+S1,7008,Hungarian rule,77,75,97.40259740259741,0,33,0
+S1,7008,Strong stability + MinSum seats,77,79,102.59740259740259,0,0,2
+S1,7009,STB lottery,78,78,100.0,1,0,0
+S1,7009,Vietnamese 2026 rule,78,78,100.0,1,0,0
+S1,7009,Hungarian rule,78,78,100.0,0,0,0
+S1,7009,Strong stability + MinSum seats,78,78,100.0,0,0,0
+S1,7010,STB lottery,77,77,100.0,5,0,0
+S1,7010,Vietnamese 2026 rule,77,77,100.0,4,0,0
+S1,7010,Hungarian rule,77,73,94.8051948051948,0,37,0
+S1,7010,Strong stability + MinSum seats,77,81,105.1948051948052,0,0,4
+S1,7011,STB lottery,78,78,100.0,6,0,0
+S1,7011,Vietnamese 2026 rule,78,78,100.0,4,0,0
+S1,7011,Hungarian rule,78,76,97.43589743589743,0,39,0
+S1,7011,Strong stability + MinSum seats,78,83,106.41025641025641,0,0,5
+S1,7012,STB lottery,78,78,100.0,1,0,0
+S1,7012,Vietnamese 2026 rule,78,78,100.0,2,0,0
+S1,7012,Hungarian rule,78,71,91.02564102564102,0,43,0
+S1,7012,Strong stability + MinSum seats,78,80,102.56410256410257,0,0,2
+S1,7013,STB lottery,78,78,100.0,7,0,0
+S1,7013,Vietnamese 2026 rule,78,78,100.0,6,0,0
+S1,7013,Hungarian rule,78,73,93.58974358974359,0,40,0
+S1,7013,Strong stability + MinSum seats,78,81,103.84615384615384,0,0,3
+S1,7014,STB lottery,78,78,100.0,3,0,0
+S1,7014,Vietnamese 2026 rule,78,78,100.0,5,0,0
+S1,7014,Hungarian rule,78,77,98.71794871794872,0,25,0
+S1,7014,Strong stability + MinSum seats,78,80,102.56410256410257,0,0,2
+S1,7015,STB lottery,77,77,100.0,4,0,0
+S1,7015,Vietnamese 2026 rule,77,77,100.0,4,0,0
+S1,7015,Hungarian rule,77,75,97.40259740259741,0,33,0
+S1,7015,Strong stability + MinSum seats,77,81,105.1948051948052,0,0,4
+S1,7016,STB lottery,76,76,100.0,4,0,0
+S1,7016,Vietnamese 2026 rule,76,76,100.0,4,0,0
+S1,7016,Hungarian rule,76,73,96.05263157894737,0,55,0
+S1,7016,Strong stability + MinSum seats,76,78,102.63157894736842,0,0,2
+S1,7017,STB lottery,78,78,100.0,5,0,0
+S1,7017,Vietnamese 2026 rule,78,78,100.0,4,0,0
+S1,7017,Hungarian rule,78,76,97.43589743589743,0,35,0
+S1,7017,Strong stability + MinSum seats,78,82,105.12820512820512,0,0,4
+S1,7018,STB lottery,78,78,100.0,2,0,0
+S1,7018,Vietnamese 2026 rule,78,78,100.0,1,0,0
+S1,7018,Hungarian rule,78,77,98.71794871794872,0,19,0
+S1,7018,Strong stability + MinSum seats,78,83,106.41025641025641,0,0,5
+S1,7019,STB lottery,78,78,100.0,5,0,0
+S1,7019,Vietnamese 2026 rule,78,78,100.0,3,0,0
+S1,7019,Hungarian rule,78,76,97.43589743589743,0,31,0
+S1,7019,Strong stability + MinSum seats,78,81,103.84615384615384,0,0,3
+S1,7020,STB lottery,78,78,100.0,3,0,0
+S1,7020,Vietnamese 2026 rule,78,78,100.0,3,0,0
+S1,7020,Hungarian rule,78,75,96.15384615384616,0,48,0
+S1,7020,Strong stability + MinSum seats,78,81,103.84615384615384,0,0,3
+S1,7021,STB lottery,78,78,100.0,4,0,0
+S1,7021,Vietnamese 2026 rule,78,78,100.0,4,0,0
+S1,7021,Hungarian rule,78,76,97.43589743589743,0,39,0
+S1,7021,Strong stability + MinSum seats,78,80,102.56410256410257,0,0,2
+S1,7022,STB lottery,78,78,100.0,7,0,0
+S1,7022,Vietnamese 2026 rule,78,78,100.0,4,0,0
+S1,7022,Hungarian rule,78,74,94.87179487179488,0,40,0
+S1,7022,Strong stability + MinSum seats,78,82,105.12820512820512,0,0,4
+S1,7023,STB lottery,78,78,100.0,5,0,0
+S1,7023,Vietnamese 2026 rule,78,78,100.0,5,0,0
+S1,7023,Hungarian rule,78,74,94.87179487179488,0,43,0
+S1,7023,Strong stability + MinSum seats,78,81,103.84615384615384,0,0,3
+S1,7024,STB lottery,78,78,100.0,2,0,0
+S1,7024,Vietnamese 2026 rule,78,78,100.0,2,0,0
+S1,7024,Hungarian rule,78,74,94.87179487179488,0,49,0
+S1,7024,Strong stability + MinSum seats,78,80,102.56410256410257,0,0,2
+S1,7025,STB lottery,77,77,100.0,1,0,0
+S1,7025,Vietnamese 2026 rule,77,77,100.0,1,0,0
+S1,7025,Hungarian rule,77,73,94.8051948051948,0,35,0
+S1,7025,Strong stability + MinSum seats,77,78,101.2987012987013,0,0,1
+S1,7026,STB lottery,78,78,100.0,3,0,0
+S1,7026,Vietnamese 2026 rule,78,78,100.0,3,0,0
+S1,7026,Hungarian rule,78,74,94.87179487179488,0,45,0
+S1,7026,Strong stability + MinSum seats,78,83,106.41025641025641,0,0,5
+S1,7027,STB lottery,78,78,100.0,3,0,0
+S1,7027,Vietnamese 2026 rule,78,78,100.0,2,0,0
+S1,7027,Hungarian rule,78,77,98.71794871794872,0,27,0
+S1,7027,Strong stability + MinSum seats,78,79,101.28205128205128,0,0,1
+S1,7028,STB lottery,78,78,100.0,2,0,0
+S1,7028,Vietnamese 2026 rule,78,78,100.0,3,0,0
+S1,7028,Hungarian rule,78,72,92.3076923076923,0,55,0
+S1,7028,Strong stability + MinSum seats,78,81,103.84615384615384,0,0,3
+S1,7029,STB lottery,77,77,100.0,4,0,0
+S1,7029,Vietnamese 2026 rule,77,77,100.0,4,0,0
+S1,7029,Hungarian rule,77,75,97.40259740259741,0,39,0
+S1,7029,Strong stability + MinSum seats,77,80,103.8961038961039,0,0,3

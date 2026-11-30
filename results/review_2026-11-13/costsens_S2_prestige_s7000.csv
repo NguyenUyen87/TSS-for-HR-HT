@@ -1,0 +1,121 @@
+scenario,seed,cost_model,method,value,total_increase,lb,ilp_status,time_s
+S2,7000,prestige,MinSum algorithm,29,10,25,Optimal,0.0
+S2,7000,prestige,TLS,25,11,25,Optimal,0.0
+S2,7000,prestige,Tabu (10x evals),25,11,25,Optimal,0.13
+S2,7000,prestige,"ILP (warm, limit)",25,11,25,Optimal,2.12
+S2,7001,prestige,MinSum algorithm,41,14,27,Optimal,0.0
+S2,7001,prestige,TLS,31,18,27,Optimal,0.0
+S2,7001,prestige,Tabu (10x evals),27,17,27,Optimal,0.27
+S2,7001,prestige,"ILP (warm, limit)",27,16,27,Optimal,2.43
+S2,7002,prestige,MinSum algorithm,10,4,8,Optimal,0.0
+S2,7002,prestige,TLS,8,6,8,Optimal,0.0
+S2,7002,prestige,Tabu (10x evals),8,6,8,Optimal,0.09
+S2,7002,prestige,"ILP (warm, limit)",8,6,8,Optimal,2.48
+S2,7003,prestige,MinSum algorithm,56,14,40,Optimal,0.0
+S2,7003,prestige,TLS,45,14,40,Optimal,0.0
+S2,7003,prestige,Tabu (10x evals),40,15,40,Optimal,0.1
+S2,7003,prestige,"ILP (warm, limit)",40,15,40,Optimal,2.54
+S2,7004,prestige,MinSum algorithm,28,12,22,Optimal,0.0
+S2,7004,prestige,TLS,23,13,22,Optimal,0.0
+S2,7004,prestige,Tabu (10x evals),23,13,22,Optimal,0.06
+S2,7004,prestige,"ILP (warm, limit)",22,13,22,Optimal,2.17
+S2,7005,prestige,MinSum algorithm,54,16,49,Optimal,0.0
+S2,7005,prestige,TLS,50,17,49,Optimal,0.0
+S2,7005,prestige,Tabu (10x evals),50,17,49,Optimal,0.1
+S2,7005,prestige,"ILP (warm, limit)",49,19,49,Optimal,2.69
+S2,7006,prestige,MinSum algorithm,26,7,22,Optimal,0.0
+S2,7006,prestige,TLS,22,7,22,Optimal,0.0
+S2,7006,prestige,Tabu (10x evals),22,7,22,Optimal,0.06
+S2,7006,prestige,"ILP (warm, limit)",22,7,22,Optimal,2.11
+S2,7007,prestige,MinSum algorithm,19,7,14,Optimal,0.0
+S2,7007,prestige,TLS,14,7,14,Optimal,0.0
+S2,7007,prestige,Tabu (10x evals),14,7,14,Optimal,0.06
+S2,7007,prestige,"ILP (warm, limit)",14,7,14,Optimal,2.35
+S2,7008,prestige,MinSum algorithm,38,12,29,Optimal,0.0
+S2,7008,prestige,TLS,30,12,29,Optimal,0.0
+S2,7008,prestige,Tabu (10x evals),29,15,29,Optimal,0.1
+S2,7008,prestige,"ILP (warm, limit)",29,15,29,Optimal,2.42
+S2,7009,prestige,MinSum algorithm,40,12,35,Optimal,0.0
+S2,7009,prestige,TLS,36,13,35,Optimal,0.0
+S2,7009,prestige,Tabu (10x evals),36,13,35,Optimal,0.08
+S2,7009,prestige,"ILP (warm, limit)",35,20,35,Optimal,3.43
+S2,7010,prestige,MinSum algorithm,34,9,34,Optimal,0.0
+S2,7010,prestige,TLS,34,9,34,Optimal,0.0
+S2,7010,prestige,Tabu (10x evals),34,9,34,Optimal,0.03
+S2,7010,prestige,"ILP (warm, limit)",34,9,34,Optimal,1.83
+S2,7011,prestige,MinSum algorithm,57,15,43,Optimal,0.0
+S2,7011,prestige,TLS,47,17,43,Optimal,0.01
+S2,7011,prestige,Tabu (10x evals),47,17,43,Optimal,0.21
+S2,7011,prestige,"ILP (warm, limit)",43,19,43,Optimal,2.7
+S2,7012,prestige,MinSum algorithm,22,7,14,Optimal,0.0
+S2,7012,prestige,TLS,14,8,14,Optimal,0.0
+S2,7012,prestige,Tabu (10x evals),14,8,14,Optimal,0.09
+S2,7012,prestige,"ILP (warm, limit)",14,8,14,Optimal,2.34
+S2,7013,prestige,MinSum algorithm,44,14,33,Optimal,0.0
+S2,7013,prestige,TLS,37,18,33,Optimal,0.0
+S2,7013,prestige,Tabu (10x evals),35,20,33,Optimal,0.19
+S2,7013,prestige,"ILP (warm, limit)",33,22,33,Optimal,4.49
+S2,7014,prestige,MinSum algorithm,47,16,43,Optimal,0.0
+S2,7014,prestige,TLS,43,16,43,Optimal,0.0
+S2,7014,prestige,Tabu (10x evals),43,16,43,Optimal,0.07
+S2,7014,prestige,"ILP (warm, limit)",43,16,43,Optimal,2.07
+S2,7015,prestige,MinSum algorithm,26,10,24,Optimal,0.0
+S2,7015,prestige,TLS,24,11,24,Optimal,0.0
+S2,7015,prestige,Tabu (10x evals),24,11,24,Optimal,0.07
+S2,7015,prestige,"ILP (warm, limit)",24,11,24,Optimal,2.59
+S2,7016,prestige,MinSum algorithm,40,11,38,Optimal,0.0
+S2,7016,prestige,TLS,38,11,38,Optimal,0.0
+S2,7016,prestige,Tabu (10x evals),38,11,38,Optimal,0.08
+S2,7016,prestige,"ILP (warm, limit)",38,11,38,Optimal,2.33
+S2,7017,prestige,MinSum algorithm,28,10,21,Optimal,0.0
+S2,7017,prestige,TLS,24,11,21,Optimal,0.0
+S2,7017,prestige,Tabu (10x evals),23,14,21,Optimal,0.08
+S2,7017,prestige,"ILP (warm, limit)",21,14,21,Optimal,2.99
+S2,7018,prestige,MinSum algorithm,40,11,31,Optimal,0.0
+S2,7018,prestige,TLS,34,11,31,Optimal,0.0
+S2,7018,prestige,Tabu (10x evals),31,11,31,Optimal,0.12
+S2,7018,prestige,"ILP (warm, limit)",31,11,31,Optimal,2.05
+S2,7019,prestige,MinSum algorithm,66,20,55,Optimal,0.0
+S2,7019,prestige,TLS,55,20,55,Optimal,0.0
+S2,7019,prestige,Tabu (10x evals),55,20,55,Optimal,0.16
+S2,7019,prestige,"ILP (warm, limit)",55,20,55,Optimal,2.22
+S2,7020,prestige,MinSum algorithm,38,14,32,Optimal,0.0
+S2,7020,prestige,TLS,32,15,32,Optimal,0.0
+S2,7020,prestige,Tabu (10x evals),32,15,32,Optimal,0.16
+S2,7020,prestige,"ILP (warm, limit)",32,15,32,Optimal,2.52
+S2,7021,prestige,MinSum algorithm,31,9,27,Optimal,0.0
+S2,7021,prestige,TLS,27,9,27,Optimal,0.0
+S2,7021,prestige,Tabu (10x evals),27,9,27,Optimal,0.1
+S2,7021,prestige,"ILP (warm, limit)",27,9,27,Optimal,2.87
+S2,7022,prestige,MinSum algorithm,61,20,52,Optimal,0.0
+S2,7022,prestige,TLS,53,20,52,Optimal,0.0
+S2,7022,prestige,Tabu (10x evals),54,20,52,Optimal,0.22
+S2,7022,prestige,"ILP (warm, limit)",52,25,52,Optimal,2.73
+S2,7023,prestige,MinSum algorithm,56,14,49,Optimal,0.0
+S2,7023,prestige,TLS,52,14,49,Optimal,0.0
+S2,7023,prestige,Tabu (10x evals),49,17,49,Optimal,0.17
+S2,7023,prestige,"ILP (warm, limit)",49,19,49,Optimal,2.82
+S2,7024,prestige,MinSum algorithm,31,9,27,Optimal,0.0
+S2,7024,prestige,TLS,27,9,27,Optimal,0.0
+S2,7024,prestige,Tabu (10x evals),28,10,27,Optimal,0.11
+S2,7024,prestige,"ILP (warm, limit)",27,9,27,Optimal,2.87
+S2,7025,prestige,MinSum algorithm,71,19,60,Optimal,0.0
+S2,7025,prestige,TLS,60,27,60,Optimal,0.0
+S2,7025,prestige,Tabu (10x evals),60,27,60,Optimal,0.25
+S2,7025,prestige,"ILP (warm, limit)",60,27,60,Optimal,2.04
+S2,7026,prestige,MinSum algorithm,32,11,30,Optimal,0.0
+S2,7026,prestige,TLS,31,11,30,Optimal,0.0
+S2,7026,prestige,Tabu (10x evals),31,11,30,Optimal,0.06
+S2,7026,prestige,"ILP (warm, limit)",30,15,30,Optimal,2.94
+S2,7027,prestige,MinSum algorithm,23,9,23,Optimal,0.0
+S2,7027,prestige,TLS,23,9,23,Optimal,0.0
+S2,7027,prestige,Tabu (10x evals),23,9,23,Optimal,0.03
+S2,7027,prestige,"ILP (warm, limit)",23,9,23,Optimal,2.33
+S2,7028,prestige,MinSum algorithm,21,8,18,Optimal,0.0
+S2,7028,prestige,TLS,18,8,18,Optimal,0.0
+S2,7028,prestige,Tabu (10x evals),19,8,18,Optimal,0.08
+S2,7028,prestige,"ILP (warm, limit)",18,8,18,Optimal,2.64
+S2,7029,prestige,MinSum algorithm,47,15,44,Optimal,0.0
+S2,7029,prestige,TLS,46,15,44,Optimal,0.0
+S2,7029,prestige,Tabu (10x evals),44,15,44,Optimal,0.09
+S2,7029,prestige,"ILP (warm, limit)",44,15,44,Optimal,3.51

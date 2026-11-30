@@ -1,0 +1,17 @@
+S4 cost: instances 30 cut-off ILP optimal 1 | mean LB old 419.4 new 423.5
+Ranjan et al.                            33.5 [31.3,35.6]  %LB 0
+Threshold greedy                         15.8 [14.6,17.1]  %LB 0
+SA, equal evaluations                    18.6 [16.4,21.1]  %LB 0
+SA, ten-fold evaluations                 18.1 [15.8,20.7]  %LB 0
+Tabu search, equal evaluations           12.7 [11.6,14.0]  %LB 0
+Tabu search, ten-fold evaluations        11.8 [10.7,13.0]  %LB 0
+ILS, ten-fold evaluations                13.3 [12.0,14.8]  %LB 0
+TLS                                      13.3 [12.0,14.8]  %LB 0
+TLS-T                                    14.1 [12.7,15.6]  %LB 0
+ILP (cut-off form, warm start, limit)    8.8 [7.6,10.1]  %LB 3
+above best known: MinSum alg. 23.0, TLS 4.4, Tabu (10x evals) 3.0, SA tuned (10x evals) 8.8, ILP cut-off 0.2
+Table5 quota Q-LS (10x evals) 28.2
+Table5 quota Q-tabu (10x evals) 24.4
+Table5 thr TLS 13.3
+Table5 thr Tabu (10x evals) 11.8
+LNS cut-off sub-ILPs gap 10.45 | LNS compact 10.75

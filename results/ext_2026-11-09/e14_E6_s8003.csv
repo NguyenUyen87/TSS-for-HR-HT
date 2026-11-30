@@ -1,0 +1,15 @@
+scenario,seed,k,capacity,method,param,matched,extra_seats,unfair,status,unfair_lb,time_s
+E6,8003,64,5073,STB lottery,,5073,0,65,,,0.0
+E6,8003,64,5073,F1 STB + SIC,1,5073,0,65,,,0.02
+E6,8003,64,5073,F4 hybrid rule,0,5073,0,53,,,0.0
+E6,8003,64,5073,F4 hybrid rule,1,5098,25,37,,,0.0
+E6,8003,64,5073,F4 hybrid rule,2,5109,36,24,,,0.0
+E6,8003,64,5073,F4 hybrid rule,3,5124,51,12,,,0.0
+E6,8003,64,5073,F4 hybrid rule,5,5123,50,12,,,0.0
+E6,8003,64,5073,F4 hybrid rule,inf,5137,64,0,,,0.0
+E6,8003,64,5073,"Strong stability, MinSum seats",,5137,64,0,,,0.0
+E6,8003,64,5073,F3/E14 min-unfair ILP,0,,,,Time limit reached,,336.76
+E6,8003,64,5073,F3/E14 min-unfair ILP,16,,,,Time limit reached,,375.52
+E6,8003,64,5073,F3/E14 min-unfair ILP,32,,,,Time limit reached,,334.35
+E6,8003,64,5073,F3/E14 min-unfair ILP,48,,,,Time limit reached,,333.63
+E6,8003,64,5073,F3/E14 min-unfair ILP,64,,,,Time limit reached,,326.41

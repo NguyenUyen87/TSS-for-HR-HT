@@ -1,0 +1,22 @@
+{
+ "minmax": {
+  "SA": {
+   "accept0": 0.5,
+   "alpha": 0.99
+  },
+  "tabu": {
+   "tenure": 9,
+   "sample": 0.5
+  }
+ },
+ "cost": {
+  "SA": {
+   "accept0": 0.2,
+   "alpha": 0.95
+  },
+  "tabu": {
+   "tenure": 4,
+   "sample": 0.25
+  }
+ }
+}

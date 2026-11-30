@@ -1,0 +1,139 @@
+=== Table 2 ===
+S1 n=100 H=5 cap=78 T=6.8 seeds=30 noSSM=29 extra=3.9 OPT=1-3 MM=29/29 C=29/29
+S2 n=400 H=20 cap=310 T=9.0 seeds=30 noSSM=30 extra=3.9 OPT=1-4 MM=30/30 C=30/30
+S3 n=1600 H=80 cap=1241 T=9.8 seeds=10 noSSM=10 extra=4.0 OPT=2-4 MM=10/10 C=10/10
+note: quality runs use S3 with 20 seeds: 20 instances; S1 29 S2 30 S4 30
+
+=== Table 3 (MinMax) rows ===
+% S1 / S2
+Ranjan et al. & \repro{0.21 [0.07,0.38]} & \repro{83} & \repro{0.63 [0.37,0.97]} & \repro{50}\\
+Threshold greedy & \repro{0.07 [0.00,0.17]} & \repro{93} & \repro{0.20 [0.07,0.33]} & \repro{80}\\
+SA, equal evaluations & \repro{0.14 [0.03,0.28]} & \repro{86} & \repro{0.43 [0.27,0.60]} & \repro{57}\\
+SA, ten-fold evaluations & \repro{0.03 [0.00,0.10]} & \repro{97} & \repro{0.40 [0.23,0.57]} & \repro{60}\\
+Tabu search, equal evaluations & \repro{0.07 [0.00,0.17]} & \repro{93} & \repro{0.20 [0.07,0.37]} & \repro{80}\\
+Tabu search, ten-fold evaluations & \repro{0.07 [0.00,0.17]} & \repro{93} & \repro{0.10 [0.00,0.23]} & \repro{90}\\
+ILS, ten-fold evaluations & \repro{0.03 [0.00,0.10]} & \repro{97} & \repro{0.13 [0.03,0.27]} & \repro{87}\\
+TLS & \repro{0.03 [0.00,0.10]} & \repro{97} & \repro{0.20 [0.07,0.37]} & \repro{80}\\
+TLS-T & \repro{0.03 [0.00,0.10]} & \repro{97} & \repro{0.20 [0.07,0.33]} & \repro{80}\\
+ILP (warm start, limit) & \repro{0.00 [0.00,0.00]} & \repro{100} & \repro{0.00 [0.00,0.00]} & \repro{100}\\
+% S3 / S4
+Ranjan et al. & \repro{0.90 [0.60,1.20]} & \repro{30} & \repro{1.50 [1.23,1.77]} & \repro{3}\\
+Threshold greedy & \repro{0.30 [0.10,0.50]} & \repro{70} & \repro{0.50 [0.33,0.67]} & \repro{50}\\
+SA, equal evaluations & \repro{0.75 [0.50,1.05]} & \repro{35} & \repro{0.87 [0.63,1.10]} & \repro{30}\\
+SA, ten-fold evaluations & \repro{0.70 [0.45,0.95]} & \repro{35} & \repro{0.80 [0.57,1.07]} & \repro{37}\\
+Tabu search, equal evaluations & \repro{0.35 [0.10,0.60]} & \repro{70} & \repro{0.50 [0.33,0.67]} & \repro{50}\\
+Tabu search, ten-fold evaluations & \repro{0.30 [0.10,0.50]} & \repro{70} & \repro{0.50 [0.33,0.67]} & \repro{50}\\
+ILS, ten-fold evaluations & \repro{0.25 [0.10,0.45]} & \repro{75} & \repro{0.43 [0.27,0.60]} & \repro{57}\\
+TLS & \repro{0.30 [0.10,0.50]} & \repro{70} & \repro{0.50 [0.33,0.67]} & \repro{50}\\
+TLS-T & \repro{0.30 [0.10,0.50]} & \repro{70} & \repro{0.53 [0.37,0.70]} & \repro{47}\\
+ILP (warm start, limit) & \repro{0.00 [0.00,0.00]} & \repro{100} & \repro{0.00 [0.00,0.00]} & \repro{100}\\
+S1 minmax instances 29 ILP optimal 29
+S2 minmax instances 30 ILP optimal 30
+S3 minmax instances 20 ILP optimal 20
+S4 minmax instances 30 ILP optimal 30
+
+=== Table 4 (MinSum-Cost) rows ===
+% S1 / S2
+Ranjan et al. & \repro{31.6 [13.3,58.0]} & \repro{45} & \repro{24.6 [17.8,32.1]} & \repro{13}\\
+Threshold greedy & \repro{3.9 [1.0,7.5]} & \repro{83} & \repro{7.0 [3.8,10.6]} & \repro{53}\\
+SA, equal evaluations & \repro{16.5 [7.1,27.4]} & \repro{59} & \repro{16.4 [11.5,21.6]} & \repro{17}\\
+SA, ten-fold evaluations & \repro{5.5 [0.6,13.6]} & \repro{86} & \repro{3.9 [1.4,7.3]} & \repro{70}\\
+Tabu search, equal evaluations & \repro{10.2 [2.9,19.6]} & \repro{76} & \repro{5.4 [2.9,8.2]} & \repro{50}\\
+Tabu search, ten-fold evaluations & \repro{0.9 [0.0,2.6]} & \repro{97} & \repro{1.6 [0.1,3.6]} & \repro{87}\\
+ILS, ten-fold evaluations & \repro{2.9 [0.0,7.0]} & \repro{90} & \repro{4.0 [1.6,6.6]} & \repro{70}\\
+TLS & \repro{2.9 [0.0,7.1]} & \repro{90} & \repro{4.1 [1.6,6.8]} & \repro{70}\\
+TLS-T & \repro{2.9 [0.0,7.0]} & \repro{90} & \repro{5.2 [2.7,8.1]} & \repro{57}\\
+ILP (warm start, limit) & \repro{0.0 [0.0,0.0]} & \repro{100} & \repro{0.0 [0.0,0.0]} & \repro{100}\\
+% S3 / S4
+Ranjan et al. & \repro{27.3 [22.6,32.2]} & \repro{0} & \repro{34.8 [32.5,37.1]} & \repro{0}\\
+Threshold greedy & \repro{9.6 [6.9,12.6]} & \repro{0} & \repro{16.9 [15.8,18.1]} & \repro{0}\\
+SA, equal evaluations & \repro{19.1 [15.3,23.2]} & \repro{0} & \repro{19.8 [17.5,22.3]} & \repro{0}\\
+SA, ten-fold evaluations & \repro{8.4 [5.7,11.5]} & \repro{10} & \repro{19.3 [17.0,21.8]} & \repro{0}\\
+Tabu search, equal evaluations & \repro{5.7 [4.0,7.5]} & \repro{10} & \repro{13.8 [12.6,15.1]} & \repro{0}\\
+Tabu search, ten-fold evaluations & \repro{4.7 [3.2,6.4]} & \repro{10} & \repro{12.9 [11.9,14.1]} & \repro{0}\\
+ILS, ten-fold evaluations & \repro{5.4 [3.6,7.4]} & \repro{10} & \repro{14.4 [13.2,15.9]} & \repro{0}\\
+TLS & \repro{5.5 [3.6,7.6]} & \repro{10} & \repro{14.5 [13.2,15.9]} & \repro{0}\\
+TLS-T & \repro{6.0 [4.0,8.3]} & \repro{15} & \repro{15.3 [13.9,16.7]} & \repro{0}\\
+ILP (warm start, limit) & \repro{0.0 [0.0,0.0]} & \repro{100} & \repro{12.1 [10.5,14.0]} & \repro{0}\\
+S1 cost instances 29 ILP optimal 29
+S2 cost instances 30 ILP optimal 30
+S3 cost instances 20 ILP optimal 20
+S4 cost instances 30 ILP optimal 0
+
+=== E2 tests (TLS vs X; wins = TLS better) ===
+minmax (109 instances)
+                  vs  wins  ties  losses     pw       ps  pw_holm  ps_holm
+         MinSum alg.    48    61       0 0.0001 7.11e-15   0.0008 5.68e-14
+              Greedy     1   108       0      1        1        1        1
+ SA tuned (1x evals)    33    73       3 0.0001 2.27e-07   0.0008 1.59e-06
+SA tuned (10x evals)    28    76       5 0.0002 6.62e-05   0.0012 0.000397
+     Tabu (1x evals)     2   107       0    0.5      0.5        1        1
+    Tabu (10x evals)     1   105       3  0.625    0.625        1        1
+     ILS (10x evals)     0   104       5 0.0625   0.0625    0.312    0.312
+               TLS-T     1   108       0      1        1        1        1
+   TLS improves MinSum alg on 44% of instances
+cost (109 instances)
+                  vs  wins  ties  losses     pw       ps  pw_holm  ps_holm
+         MinSum alg.    90    19       0 0.0001 1.62e-27   0.0008 1.29e-26
+              Greedy    53    49       7 0.0001 7.67e-10   0.0008  4.6e-09
+ SA tuned (1x evals)    76    26       7 0.0001 9.43e-16   0.0008  6.6e-15
+SA tuned (10x evals)    44    48      17 0.0002  0.00073   0.0008  0.00219
+     Tabu (1x evals)    27    54      28  0.459        1      0.5        1
+    Tabu (10x evals)     7    62      40 0.0001 1.07e-06   0.0008 5.35e-06
+     ILS (10x evals)     0   106       3   0.25     0.25      0.5      0.5
+               TLS-T    33    71       5 0.0001 4.26e-06   0.0008  1.7e-05
+   TLS improves MinSum alg on 83% of instances
+S1 cost: above best known %: MinSum alg. 31.6, TLS 2.9, Tabu (10x evals) 0.9, SA tuned (10x evals) 5.5, ILP (warm, limit) 0.0
+S1 cost: ILP gap minus TLS gap (pp): 2.9
+S2 cost: above best known %: MinSum alg. 24.6, TLS 4.1, Tabu (10x evals) 1.6, SA tuned (10x evals) 3.9, ILP (warm, limit) 0.0
+S2 cost: ILP gap minus TLS gap (pp): 4.1
+S3 cost: above best known %: MinSum alg. 27.3, TLS 5.5, Tabu (10x evals) 4.7, SA tuned (10x evals) 8.4, ILP (warm, limit) 0.0
+S3 cost: ILP gap minus TLS gap (pp): 5.5
+S4 cost: above best known %: MinSum alg. 21.4, TLS 3.1, Tabu (10x evals) 1.7, SA tuned (10x evals) 7.4, ILP (warm, limit) 0.9
+S4 cost: ILP gap minus TLS gap (pp): 2.4
+
+=== timing (s) and evaluations of TLS; jobs ran in parallel ===
+minmax
+          mean_t  max_t  med_evals
+scenario                          
+S1         0.000  0.000     16.000
+S2         0.001  0.009    121.000
+S3         0.012  0.028    721.000
+S4         0.211  0.651   6241.000
+   exponent S2->S4: 1.8
+cost
+          mean_t  max_t  med_evals
+scenario                          
+S1         0.000  0.004     16.000
+S2         0.002  0.019    181.000
+S3         0.043  0.081   2281.000
+S4         1.195  1.621  31201.000
+   exponent S2->S4: 2.3
+MinSum alg max time: 0.012
+S4 MinMax ILP time min/median/max: 48.2 121.05 537.2
+
+=== Fig. 1 (rerun, pscale 1) ===
+n      100    400    1600   6400
+g                               
+0.01   0.06   0.16   0.16   0.18
+0.05   0.39   0.89   0.81   0.81
+0.10   0.97   1.64   1.54   1.60
+0.25   2.77   3.80   3.71   3.84
+0.50   5.86   7.17   7.47   7.17
+1.00  12.05  13.04  12.98  12.75
+n      100    400    1600   6400
+g                               
+0.01    5.0   45.0   75.0  100.0
+0.05   30.0   85.0  100.0  100.0
+0.10   65.0  100.0  100.0  100.0
+0.25  100.0  100.0  100.0  100.0
+0.50  100.0  100.0  100.0  100.0
+1.00  100.0  100.0  100.0  100.0
+
+=== Table 10 ===
+S1 cap=77.7 STB lottery matched=77.7 filled=100.0 unfair=3.5 empty=0.0
+S1 cap=77.7 Hungarian rule matched=74.7 filled=96.1 unfair=0.0 empty=38.5
+S1 Transfer matched=77.7 filled=100.0 moved=1.8 changed=2.7 orig=27.8 optimal=30/30
+S2 cap=310.0 STB lottery matched=310.0 filled=100.0 unfair=11.7 empty=0.0
+S2 cap=310.0 Hungarian rule matched=296.8 filled=95.7 unfair=0.0 empty=153.3
+S2 Transfer matched=310.0 filled=100.0 moved=5.4 changed=8.0 orig=93.3 optimal=5/30

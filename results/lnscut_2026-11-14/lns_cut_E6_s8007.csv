@@ -1,0 +1,2 @@
+scenario,seed,objective,method,value,iterations,improved,time_s,tls_value
+E6,8007,cost,LNS-ILP (cut-off sub-ILPs),207,78,1,300.3,210

@@ -1,0 +1,61 @@
+scenario,seed,objective,form,nnz,status,value,time_s
+S2,7000,minmax,compact,184383,Optimal,2,1.2
+S2,7000,minmax,chain,19468,Optimal,2,2.5
+S2,7000,cost,compact,184343,Optimal,21,1.2
+S2,7000,cost,chain,19428,Optimal,21,16.3
+S2,7001,minmax,compact,190685,Optimal,2,1.5
+S2,7001,minmax,chain,19612,Optimal,2,9.1
+S2,7001,cost,compact,190645,Optimal,29,2.0
+S2,7001,cost,chain,19572,Optimal,29,73.3
+S2,7002,minmax,compact,195172,Optimal,2,1.8
+S2,7002,minmax,chain,19984,Optimal,2,3.3
+S2,7002,cost,compact,195132,Optimal,10,1.6
+S2,7002,cost,chain,19944,Optimal,10,19.9
+S2,7003,minmax,compact,191648,Optimal,2,1.4
+S2,7003,minmax,chain,19860,Optimal,2,14.6
+S2,7003,cost,compact,191608,Optimal,33,1.4
+S2,7003,cost,chain,19820,Optimal,33,41.3
+S2,7004,minmax,compact,191642,Optimal,2,1.4
+S2,7004,minmax,chain,19740,Optimal,2,2.8
+S2,7004,cost,compact,191602,Optimal,20,1.3
+S2,7004,cost,chain,19700,Optimal,20,20.3
+S2,7005,minmax,compact,189817,Optimal,3,1.9
+S2,7005,minmax,chain,19774,Optimal,3,4.2
+S2,7005,cost,compact,189777,Optimal,26,1.6
+S2,7005,cost,chain,19734,Optimal,26,19.4
+S2,7006,minmax,compact,186844,Optimal,1,1.6
+S2,7006,minmax,chain,19878,Optimal,1,3.6
+S2,7006,cost,compact,186804,Optimal,13,1.5
+S2,7006,cost,chain,19838,Optimal,13,17.1
+S2,7007,minmax,compact,186168,Optimal,2,2.0
+S2,7007,minmax,chain,19616,Optimal,2,8.8
+S2,7007,cost,compact,186128,Optimal,15,1.7
+S2,7007,cost,chain,19576,Optimal,15,25.6
+S2,7008,minmax,compact,193675,Optimal,2,1.4
+S2,7008,minmax,chain,19984,Optimal,2,3.3
+S2,7008,cost,compact,193635,Optimal,23,1.6
+S2,7008,cost,chain,19944,Optimal,23,26.9
+S2,7009,minmax,compact,189726,Optimal,2,1.4
+S2,7009,minmax,chain,19784,Optimal,2,4.1
+S2,7009,cost,compact,189686,Optimal,31,1.5
+S2,7009,cost,chain,19744,Optimal,31,64.7
+S3,7000,minmax,compact,769784,Optimal,3,8.7
+S3,7000,minmax,chain,79342,Optimal,3,62.2
+S3,7000,cost,compact,769624,Optimal,143,51.0
+S3,7000,cost,chain,79182,Time limit reached,146,900.0
+S3,7001,minmax,compact,761991,Optimal,3,12.4
+S3,7001,minmax,chain,79346,Optimal,3,606.2
+S3,7001,cost,compact,761831,Optimal,129,10.7
+S3,7001,cost,chain,79186,Time limit reached,132,900.0
+S3,7002,minmax,compact,764020,Optimal,2,9.4
+S3,7002,minmax,chain,79094,Optimal,2,165.2
+S3,7002,cost,compact,763860,Optimal,114,31.7
+S3,7002,cost,chain,78934,Time limit reached,123,900.1
+S3,7003,minmax,compact,772347,Optimal,3,9.9
+S3,7003,minmax,chain,79414,Optimal,3,228.4
+S3,7003,cost,compact,772187,Optimal,169,17.8
+S3,7003,cost,chain,79254,Time limit reached,180,900.0
+S3,7004,minmax,compact,759563,Optimal,3,14.9
+S3,7004,minmax,chain,78768,Optimal,3,53.0
+S3,7004,cost,compact,759403,Optimal,115,42.7
+S3,7004,cost,chain,78608,Time limit reached,129,900.0

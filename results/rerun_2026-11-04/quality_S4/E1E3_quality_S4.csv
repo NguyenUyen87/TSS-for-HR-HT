@@ -1,0 +1,201 @@
+scenario,seed,objective,method,value,lb,lb_status,evals,time_s
+S4,7000,minmax,MinSum alg.,4,2,Optimal,1,0.005
+S4,7000,minmax,TLS,3,2,Optimal,8641,0.651
+S4,7000,minmax,TLS-T,3,2,Optimal,7720,0.569
+S4,7000,minmax,Greedy,3,2,Optimal,1738,0.153
+S4,7000,minmax,SA tuned (1x evals),4,2,Optimal,8641,127.442
+S4,7000,minmax,Tabu (1x evals),3,2,Optimal,8641,1.37
+S4,7000,minmax,SA tuned (10x evals),4,2,Optimal,86410,1054.989
+S4,7000,minmax,Tabu (10x evals),3,2,Optimal,86410,36.093
+S4,7000,minmax,ILS (10x evals),3,2,Optimal,86410,3.587
+S4,7000,minmax,"ILP (warm, limit)",2,2,Optimal,,145.2
+S4,7000,cost,MinSum alg.,580,451,Time limit reached,1,0.006
+S4,7000,cost,TLS,496,451,Time limit reached,28801,1.388
+S4,7000,cost,TLS-T,496,451,Time limit reached,21352,1.077
+S4,7000,cost,Greedy,521,451,Time limit reached,2652,0.151
+S4,7000,cost,SA tuned (1x evals),523,451,Time limit reached,28801,53.534
+S4,7000,cost,Tabu (1x evals),498,451,Time limit reached,28801,13.535
+S4,7000,cost,SA tuned (10x evals),521,451,Time limit reached,288010,421.899
+S4,7000,cost,Tabu (10x evals),495,451,Time limit reached,288010,151.612
+S4,7000,cost,ILS (10x evals),496,451,Time limit reached,288010,11.149
+S4,7000,cost,"ILP (warm, limit)",496,451,Time limit reached,,929.8
+S4,7001,minmax,MinSum alg.,5,4,Optimal,1,0.006
+S4,7001,minmax,TLS,4,4,Optimal,7681,0.273
+S4,7001,minmax,TLS-T,4,4,Optimal,6166,0.227
+S4,7001,minmax,Greedy,4,4,Optimal,1209,0.051
+S4,7001,minmax,SA tuned (1x evals),4,4,Optimal,7681,23.628
+S4,7001,minmax,Tabu (1x evals),4,4,Optimal,7681,0.923
+S4,7001,minmax,SA tuned (10x evals),4,4,Optimal,76810,266.062
+S4,7001,minmax,Tabu (10x evals),4,4,Optimal,76810,34.486
+S4,7001,minmax,ILS (10x evals),4,4,Optimal,76810,3.14
+S4,7001,minmax,"ILP (warm, limit)",4,4,Optimal,,92.1
+S4,7001,cost,MinSum alg.,592,463,Time limit reached,1,0.005
+S4,7001,cost,TLS,525,463,Time limit reached,23041,1.077
+S4,7001,cost,TLS-T,527,463,Time limit reached,21277,0.995
+S4,7001,cost,Greedy,537,463,Time limit reached,2855,0.15
+S4,7001,cost,SA tuned (1x evals),566,463,Time limit reached,23041,46.12
+S4,7001,cost,Tabu (1x evals),524,463,Time limit reached,23041,8.05
+S4,7001,cost,SA tuned (10x evals),564,463,Time limit reached,230410,329.292
+S4,7001,cost,Tabu (10x evals),519,463,Time limit reached,230410,146.253
+S4,7001,cost,ILS (10x evals),525,463,Time limit reached,230410,10.758
+S4,7001,cost,"ILP (warm, limit)",525,463,Time limit reached,,916.3
+S4,7002,minmax,MinSum alg.,5,3,Optimal,1,0.006
+S4,7002,minmax,TLS,4,3,Optimal,3841,0.122
+S4,7002,minmax,TLS-T,4,3,Optimal,3577,0.115
+S4,7002,minmax,Greedy,4,3,Optimal,1103,0.04
+S4,7002,minmax,SA tuned (1x evals),5,3,Optimal,3841,12.261
+S4,7002,minmax,Tabu (1x evals),4,3,Optimal,3841,0.224
+S4,7002,minmax,SA tuned (10x evals),5,3,Optimal,38410,152.25
+S4,7002,minmax,Tabu (10x evals),4,3,Optimal,38410,8.843
+S4,7002,minmax,ILS (10x evals),4,3,Optimal,38410,1.346
+S4,7002,minmax,"ILP (warm, limit)",3,3,Optimal,,537.2
+S4,7002,cost,MinSum alg.,596,413,Time limit reached,1,0.006
+S4,7002,cost,TLS,505,413,Time limit reached,31681,1.321
+S4,7002,cost,TLS-T,507,413,Time limit reached,29284,1.227
+S4,7002,cost,Greedy,502,413,Time limit reached,2875,0.144
+S4,7002,cost,SA tuned (1x evals),519,413,Time limit reached,31681,49.043
+S4,7002,cost,Tabu (1x evals),494,413,Time limit reached,31681,12.194
+S4,7002,cost,SA tuned (10x evals),519,413,Time limit reached,316810,367.508
+S4,7002,cost,Tabu (10x evals),486,413,Time limit reached,316810,141.437
+S4,7002,cost,ILS (10x evals),505,413,Time limit reached,316810,10.587
+S4,7002,cost,"ILP (warm, limit)",505,413,Time limit reached,,901.9
+S4,7003,minmax,MinSum alg.,4,3,Optimal,1,0.006
+S4,7003,minmax,TLS,3,3,Optimal,12481,0.405
+S4,7003,minmax,TLS-T,3,3,Optimal,9886,0.325
+S4,7003,minmax,Greedy,3,3,Optimal,2507,0.09
+S4,7003,minmax,SA tuned (1x evals),4,3,Optimal,12481,83.867
+S4,7003,minmax,Tabu (1x evals),3,3,Optimal,12481,1.412
+S4,7003,minmax,SA tuned (10x evals),4,3,Optimal,124810,903.586
+S4,7003,minmax,Tabu (10x evals),3,3,Optimal,124810,49.77
+S4,7003,minmax,ILS (10x evals),3,3,Optimal,124810,4.491
+S4,7003,minmax,"ILP (warm, limit)",3,3,Optimal,,81.3
+S4,7003,cost,MinSum alg.,559,419,Time limit reached,1,0.005
+S4,7003,cost,TLS,489,419,Time limit reached,29761,1.171
+S4,7003,cost,TLS-T,489,419,Time limit reached,21565,0.867
+S4,7003,cost,Greedy,489,419,Time limit reached,2674,0.122
+S4,7003,cost,SA tuned (1x evals),475,419,Time limit reached,29761,44.411
+S4,7003,cost,Tabu (1x evals),489,419,Time limit reached,29761,11.515
+S4,7003,cost,SA tuned (10x evals),475,419,Time limit reached,297610,351.226
+S4,7003,cost,Tabu (10x evals),476,419,Time limit reached,297610,165.17
+S4,7003,cost,ILS (10x evals),489,419,Time limit reached,297610,11.399
+S4,7003,cost,"ILP (warm, limit)",489,419,Time limit reached,,961.3
+S4,7004,minmax,MinSum alg.,5,3,Optimal,1,0.006
+S4,7004,minmax,TLS,3,3,Optimal,10561,0.271
+S4,7004,minmax,TLS-T,3,3,Optimal,9682,0.256
+S4,7004,minmax,Greedy,3,3,Optimal,2456,0.069
+S4,7004,minmax,SA tuned (1x evals),3,3,Optimal,10561,18.336
+S4,7004,minmax,Tabu (1x evals),3,3,Optimal,10561,1.126
+S4,7004,minmax,SA tuned (10x evals),3,3,Optimal,105610,180.808
+S4,7004,minmax,Tabu (10x evals),3,3,Optimal,105610,26.782
+S4,7004,minmax,ILS (10x evals),3,3,Optimal,105610,2.395
+S4,7004,minmax,"ILP (warm, limit)",3,3,Optimal,,107.4
+S4,7004,cost,MinSum alg.,609,455,Time limit reached,1,0.004
+S4,7004,cost,TLS,519,455,Time limit reached,32641,0.81
+S4,7004,cost,TLS-T,518,455,Time limit reached,36871,0.928
+S4,7004,cost,Greedy,527,455,Time limit reached,4242,0.119
+S4,7004,cost,SA tuned (1x evals),541,455,Time limit reached,32641,29.891
+S4,7004,cost,Tabu (1x evals),519,455,Time limit reached,32641,8.25
+S4,7004,cost,SA tuned (10x evals),541,455,Time limit reached,326410,256.898
+S4,7004,cost,Tabu (10x evals),519,455,Time limit reached,326410,124.599
+S4,7004,cost,ILS (10x evals),519,455,Time limit reached,326410,8.632
+S4,7004,cost,"ILP (warm, limit)",507,455,Time limit reached,,901.3
+S4,7005,minmax,MinSum alg.,5,4,Optimal,1,0.005
+S4,7005,minmax,TLS,5,4,Optimal,1921,0.05
+S4,7005,minmax,TLS-T,5,4,Optimal,2164,0.057
+S4,7005,minmax,Greedy,5,4,Optimal,962,0.028
+S4,7005,minmax,SA tuned (1x evals),5,4,Optimal,1921,4.587
+S4,7005,minmax,Tabu (1x evals),5,4,Optimal,1921,0.064
+S4,7005,minmax,SA tuned (10x evals),5,4,Optimal,19210,60.534
+S4,7005,minmax,Tabu (10x evals),5,4,Optimal,19210,2.221
+S4,7005,minmax,ILS (10x evals),4,4,Optimal,19210,0.519
+S4,7005,minmax,"ILP (warm, limit)",4,4,Optimal,,140.7
+S4,7005,cost,MinSum alg.,529,411,Time limit reached,1,0.005
+S4,7005,cost,TLS,456,411,Time limit reached,24001,0.758
+S4,7005,cost,TLS-T,460,411,Time limit reached,23539,0.77
+S4,7005,cost,Greedy,467,411,Time limit reached,2959,0.11
+S4,7005,cost,SA tuned (1x evals),529,411,Time limit reached,24001,39.517
+S4,7005,cost,Tabu (1x evals),454,411,Time limit reached,24001,6.092
+S4,7005,cost,SA tuned (10x evals),529,411,Time limit reached,240010,273.31
+S4,7005,cost,Tabu (10x evals),452,411,Time limit reached,240010,106.036
+S4,7005,cost,ILS (10x evals),456,411,Time limit reached,240010,9.136
+S4,7005,cost,"ILP (warm, limit)",456,411,Time limit reached,,906.3
+S4,7006,minmax,MinSum alg.,4,3,Optimal,1,0.01
+S4,7006,minmax,TLS,3,3,Optimal,5761,0.221
+S4,7006,minmax,TLS-T,3,3,Optimal,5419,0.217
+S4,7006,minmax,Greedy,3,3,Optimal,1578,0.076
+S4,7006,minmax,SA tuned (1x evals),3,3,Optimal,5761,17.723
+S4,7006,minmax,Tabu (1x evals),3,3,Optimal,5761,0.524
+S4,7006,minmax,SA tuned (10x evals),3,3,Optimal,57610,187.036
+S4,7006,minmax,Tabu (10x evals),3,3,Optimal,57610,17.209
+S4,7006,minmax,ILS (10x evals),3,3,Optimal,57610,2.015
+S4,7006,minmax,"ILP (warm, limit)",3,3,Optimal,,67.7
+S4,7006,cost,MinSum alg.,582,379,Time limit reached,1,0.005
+S4,7006,cost,TLS,483,379,Time limit reached,32641,1.237
+S4,7006,cost,TLS-T,486,379,Time limit reached,29377,1.138
+S4,7006,cost,Greedy,479,379,Time limit reached,4328,0.188
+S4,7006,cost,SA tuned (1x evals),461,379,Time limit reached,32641,41.632
+S4,7006,cost,Tabu (1x evals),476,379,Time limit reached,32641,13.271
+S4,7006,cost,SA tuned (10x evals),461,379,Time limit reached,326410,370.566
+S4,7006,cost,Tabu (10x evals),473,379,Time limit reached,326410,204.74
+S4,7006,cost,ILS (10x evals),483,379,Time limit reached,326410,13.65
+S4,7006,cost,"ILP (warm, limit)",483,379,Time limit reached,,901.4
+S4,7007,minmax,MinSum alg.,4,3,Optimal,1,0.008
+S4,7007,minmax,TLS,3,3,Optimal,5761,0.204
+S4,7007,minmax,TLS-T,3,3,Optimal,4270,0.153
+S4,7007,minmax,Greedy,3,3,Optimal,1972,0.075
+S4,7007,minmax,SA tuned (1x evals),4,3,Optimal,5761,19.007
+S4,7007,minmax,Tabu (1x evals),3,3,Optimal,5761,0.398
+S4,7007,minmax,SA tuned (10x evals),4,3,Optimal,57610,213.686
+S4,7007,minmax,Tabu (10x evals),3,3,Optimal,57610,16.114
+S4,7007,minmax,ILS (10x evals),3,3,Optimal,57610,2.242
+S4,7007,minmax,"ILP (warm, limit)",3,3,Optimal,,88.8
+S4,7007,cost,MinSum alg.,454,343,Time limit reached,1,0.005
+S4,7007,cost,TLS,394,343,Time limit reached,22081,0.997
+S4,7007,cost,TLS-T,394,343,Time limit reached,19210,0.875
+S4,7007,cost,Greedy,396,343,Time limit reached,4352,0.203
+S4,7007,cost,SA tuned (1x evals),419,343,Time limit reached,22081,33.164
+S4,7007,cost,Tabu (1x evals),388,343,Time limit reached,22081,6.79
+S4,7007,cost,SA tuned (10x evals),399,343,Time limit reached,220810,225.688
+S4,7007,cost,Tabu (10x evals),383,343,Time limit reached,220810,101.52
+S4,7007,cost,ILS (10x evals),394,343,Time limit reached,220810,9.239
+S4,7007,cost,"ILP (warm, limit)",368,343,Time limit reached,,968.6
+S4,7008,minmax,MinSum alg.,5,4,Optimal,1,0.008
+S4,7008,minmax,TLS,5,4,Optimal,961,0.031
+S4,7008,minmax,TLS-T,5,4,Optimal,1564,0.045
+S4,7008,minmax,Greedy,5,4,Optimal,961,0.031
+S4,7008,minmax,SA tuned (1x evals),5,4,Optimal,961,1.849
+S4,7008,minmax,Tabu (1x evals),5,4,Optimal,961,0.035
+S4,7008,minmax,SA tuned (10x evals),4,4,Optimal,9610,24.546
+S4,7008,minmax,Tabu (10x evals),5,4,Optimal,9610,1.0
+S4,7008,minmax,ILS (10x evals),5,4,Optimal,9610,0.305
+S4,7008,minmax,"ILP (warm, limit)",4,4,Optimal,,117.6
+S4,7008,cost,MinSum alg.,627,501,Time limit reached,1,0.004
+S4,7008,cost,TLS,553,501,Time limit reached,24001,0.853
+S4,7008,cost,TLS-T,553,501,Time limit reached,16228,0.581
+S4,7008,cost,Greedy,567,501,Time limit reached,3092,0.117
+S4,7008,cost,SA tuned (1x evals),538,501,Time limit reached,24001,32.514
+S4,7008,cost,Tabu (1x evals),553,501,Time limit reached,24001,6.931
+S4,7008,cost,SA tuned (10x evals),538,501,Time limit reached,240010,246.838
+S4,7008,cost,Tabu (10x evals),546,501,Time limit reached,240010,119.706
+S4,7008,cost,ILS (10x evals),553,501,Time limit reached,240010,8.45
+S4,7008,cost,"ILP (warm, limit)",530,501,Time limit reached,,901.3
+S4,7009,minmax,MinSum alg.,5,3,Optimal,1,0.006
+S4,7009,minmax,TLS,4,3,Optimal,3841,0.116
+S4,7009,minmax,TLS-T,4,3,Optimal,3727,0.108
+S4,7009,minmax,Greedy,4,3,Optimal,2413,0.07
+S4,7009,minmax,SA tuned (1x evals),5,3,Optimal,3841,11.891
+S4,7009,minmax,Tabu (1x evals),4,3,Optimal,3841,0.226
+S4,7009,minmax,SA tuned (10x evals),5,3,Optimal,38410,135.65
+S4,7009,minmax,Tabu (10x evals),4,3,Optimal,38410,8.737
+S4,7009,minmax,ILS (10x evals),4,3,Optimal,38410,1.196
+S4,7009,minmax,"ILP (warm, limit)",3,3,Optimal,,101.1
+S4,7009,cost,MinSum alg.,593,424,Time limit reached,1,0.005
+S4,7009,cost,TLS,482,424,Time limit reached,31681,1.127
+S4,7009,cost,TLS-T,499,424,Time limit reached,23224,0.842
+S4,7009,cost,Greedy,497,424,Time limit reached,3584,0.14
+S4,7009,cost,SA tuned (1x evals),490,424,Time limit reached,31681,40.982
+S4,7009,cost,Tabu (1x evals),476,424,Time limit reached,31681,10.852
+S4,7009,cost,SA tuned (10x evals),484,424,Time limit reached,316810,334.765
+S4,7009,cost,Tabu (10x evals),474,424,Time limit reached,316810,171.5
+S4,7009,cost,ILS (10x evals),482,424,Time limit reached,316810,12.029
+S4,7009,cost,"ILP (warm, limit)",458,424,Time limit reached,,901.8

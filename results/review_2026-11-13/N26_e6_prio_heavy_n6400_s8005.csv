@@ -1,0 +1,41 @@
+variant,seed,n,H,cap,T,offgrid,objective,method,value,lb,ilp_status,time_s,extra_pct
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,MinSum alg.,5,1,Time limit reached,0,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,TLS,4,1,Time limit reached,0.04,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,TLS-T,4,1,Time limit reached,0.04,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,ILP,4,1,Time limit reached,339.8,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,MinSum alg.,187,61,Time limit reached,0,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,TLS,140,61,Time limit reached,0.09,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,TLS-T,140,61,Time limit reached,0.09,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,ILP,140,61,Time limit reached,348.85,1.203393174196094
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,MinSum alg.,7,1,Time limit reached,0,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,TLS,6,1,Time limit reached,0.06,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,TLS-T,6,1,Time limit reached,0.04,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,ILP,6,1,Time limit reached,968.51,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,MinSum alg.,304,78,Time limit reached,0,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,TLS,247,78,Time limit reached,1046.53,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,TLS-T,247,78,Time limit reached,0.29,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,ILP,247,78,Time limit reached,3863.02,1.5396762731938414
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,MinSum alg.,5,1,Time limit reached,0,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,TLS,5,1,Time limit reached,0.04,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,TLS-T,5,1,Time limit reached,0.03,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,ILP,5,1,Time limit reached,304.63,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,MinSum alg.,248,76,Time limit reached,0,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,TLS,211,76,Time limit reached,0.11,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,TLS-T,213,76,Time limit reached,0.07,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,ILP,211,76,Time limit reached,304.32,1.4990138067061145
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,MinSum alg.,6,1,Time limit reached,0,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,TLS,4,1,Time limit reached,0.04,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,TLS-T,4,1,Time limit reached,0.04,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,ILP,4,1,Time limit reached,304.99,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,MinSum alg.,118,46,Time limit reached,0,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,TLS,106,46,Time limit reached,0.16,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,TLS-T,107,46,Time limit reached,0.11,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,ILP,106,46,Time limit reached,306.3,0.907476819885579
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,MinSum alg.,6,1,Time limit reached,0,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,TLS,5,1,Time limit reached,0.05,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,TLS-T,5,1,Time limit reached,0.05,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,ILP,5,1,Time limit reached,305.86,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,MinSum alg.,207,63,Time limit reached,0,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,TLS,186,63,Time limit reached,0.11,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,TLS-T,186,63,Time limit reached,0.1,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,ILP,186,63,Time limit reached,307.19,1.2421135646687698

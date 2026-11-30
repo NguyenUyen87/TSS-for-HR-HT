@@ -1,0 +1,12 @@
+=== Table 2 (same instances as Tables 3-4) ===
+S1 & 100 & 5 & \repro{78} & \repro{6.8} & \repro{30} & \repro{29} & \repro{3.9} & \repro{1--3} & 120 s & \repro{29/29 \ 29/29}\\
+S2 & 400 & 20 & \repro{310} & \repro{9.0} & \repro{30} & \repro{30} & \repro{3.9} & \repro{1--4} & 300 s & \repro{30/30 \ 30/30}\\
+S3 & 1600 & 80 & \repro{1240} & \repro{10.0} & \repro{20} & \repro{20} & \repro{4.0} & \repro{2--4} & 900 s & \repro{20/20 \ 20/20}\\
+S4 & 6400 & 320 & \repro{4961} & \repro{11.4} & \repro{30} & \repro{30} & \repro{3.8} & \repro{2--4} & 900 s & \repro{30/30 \ 0/30}\\
+
+=== Table 8 (sensitivity; seeds 50000+, 20 per size, 10 for n=6400) ===
+Base ($|\mathcal{H}|=n/20$, 3--6 choices) & \repro{0.8--1.0} & \repro{3.8--4.1} & \repro{12.7--13.4}\\
+Fixed $|\mathcal{H}|=20$ & \repro{0.8--1.0} & \repro{3.6--4.4} & \repro{11.2--15.4}\\
+Long lists (10--15 choices) & \repro{1.2--1.2} & \repro{3.9--5.8} & \repro{12.7--18.0}\\
+Narrower scores (spread 2.4) & \repro{1.1--1.1} & \repro{4.3--5.5} & \repro{14.8--16.1}\\
+Wider scores (spread 4.0) & \repro{0.6--0.8} & \repro{3.1--3.4} & \repro{10.7--11.4}\\

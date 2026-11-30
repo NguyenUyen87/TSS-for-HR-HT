@@ -1,0 +1,601 @@
+scenario,seed,objective,method,value,lb,lb_status,evals,time_s
+S2,7000,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7000,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7000,minmax,TLS-T,2,2,Optimal,193.0,0.002
+S2,7000,minmax,Greedy,2,2,Optimal,118.0,0.001
+S2,7000,minmax,SA tuned (1x evals),2,2,Optimal,121.0,0.051
+S2,7000,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.003
+S2,7000,minmax,SA tuned (10x evals),2,2,Optimal,1210.0,0.872
+S2,7000,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.061
+S2,7000,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.013
+S2,7000,minmax,"ILP (warm, limit)",2,2,Optimal,,4.0
+S2,7000,cost,MinSum alg.,23,21,Optimal,1.0,0.001
+S2,7000,cost,TLS,21,21,Optimal,121.0,0.001
+S2,7000,cost,TLS-T,22,21,Optimal,124.0,0.001
+S2,7000,cost,Greedy,22,21,Optimal,67.0,0.001
+S2,7000,cost,SA tuned (1x evals),23,21,Optimal,121.0,0.052
+S2,7000,cost,Tabu (1x evals),21,21,Optimal,121.0,0.004
+S2,7000,cost,SA tuned (10x evals),21,21,Optimal,1210.0,0.204
+S2,7000,cost,Tabu (10x evals),21,21,Optimal,1210.0,0.038
+S2,7000,cost,ILS (10x evals),21,21,Optimal,1210.0,0.013
+S2,7000,cost,"ILP (warm, limit)",21,21,Optimal,,3.3
+S2,7001,minmax,MinSum alg.,3,2,Optimal,1.0,0.0
+S2,7001,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7001,minmax,TLS-T,2,2,Optimal,145.0,0.001
+S2,7001,minmax,Greedy,2,2,Optimal,72.0,0.001
+S2,7001,minmax,SA tuned (1x evals),3,2,Optimal,121.0,0.038
+S2,7001,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.001
+S2,7001,minmax,SA tuned (10x evals),3,2,Optimal,1210.0,0.702
+S2,7001,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.065
+S2,7001,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.016
+S2,7001,minmax,"ILP (warm, limit)",2,2,Optimal,,3.5
+S2,7001,cost,MinSum alg.,46,29,Optimal,1.0,0.0
+S2,7001,cost,TLS,29,29,Optimal,301.0,0.002
+S2,7001,cost,TLS-T,29,29,Optimal,313.0,0.004
+S2,7001,cost,Greedy,37,29,Optimal,144.0,0.002
+S2,7001,cost,SA tuned (1x evals),40,29,Optimal,301.0,0.062
+S2,7001,cost,Tabu (1x evals),29,29,Optimal,301.0,0.009
+S2,7001,cost,SA tuned (10x evals),30,29,Optimal,3010.0,0.369
+S2,7001,cost,Tabu (10x evals),29,29,Optimal,3010.0,0.119
+S2,7001,cost,ILS (10x evals),29,29,Optimal,3010.0,0.048
+S2,7001,cost,"ILP (warm, limit)",29,29,Optimal,,4.1
+S2,7002,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7002,minmax,TLS,2,2,Optimal,61.0,0.001
+S2,7002,minmax,TLS-T,2,2,Optimal,91.0,0.001
+S2,7002,minmax,Greedy,2,2,Optimal,61.0,0.001
+S2,7002,minmax,SA tuned (1x evals),2,2,Optimal,61.0,0.015
+S2,7002,minmax,Tabu (1x evals),2,2,Optimal,61.0,0.001
+S2,7002,minmax,SA tuned (10x evals),2,2,Optimal,610.0,0.251
+S2,7002,minmax,Tabu (10x evals),2,2,Optimal,610.0,0.037
+S2,7002,minmax,ILS (10x evals),2,2,Optimal,610.0,0.006
+S2,7002,minmax,"ILP (warm, limit)",2,2,Optimal,,4.1
+S2,7002,cost,MinSum alg.,12,10,Optimal,1.0,0.0
+S2,7002,cost,TLS,11,10,Optimal,121.0,0.002
+S2,7002,cost,TLS-T,11,10,Optimal,106.0,0.002
+S2,7002,cost,Greedy,11,10,Optimal,96.0,0.002
+S2,7002,cost,SA tuned (1x evals),12,10,Optimal,121.0,0.017
+S2,7002,cost,Tabu (1x evals),10,10,Optimal,121.0,0.003
+S2,7002,cost,SA tuned (10x evals),12,10,Optimal,1210.0,0.277
+S2,7002,cost,Tabu (10x evals),10,10,Optimal,1210.0,0.047
+S2,7002,cost,ILS (10x evals),11,10,Optimal,1210.0,0.02
+S2,7002,cost,"ILP (warm, limit)",10,10,Optimal,,4.9
+S2,7003,minmax,MinSum alg.,3,2,Optimal,1.0,0.0
+S2,7003,minmax,TLS,2,2,Optimal,181.0,0.001
+S2,7003,minmax,TLS-T,2,2,Optimal,172.0,0.001
+S2,7003,minmax,Greedy,2,2,Optimal,93.0,0.001
+S2,7003,minmax,SA tuned (1x evals),2,2,Optimal,181.0,0.042
+S2,7003,minmax,Tabu (1x evals),2,2,Optimal,181.0,0.008
+S2,7003,minmax,SA tuned (10x evals),3,2,Optimal,1810.0,1.335
+S2,7003,minmax,Tabu (10x evals),2,2,Optimal,1810.0,0.131
+S2,7003,minmax,ILS (10x evals),2,2,Optimal,1810.0,0.039
+S2,7003,minmax,"ILP (warm, limit)",2,2,Optimal,,4.0
+S2,7003,cost,MinSum alg.,39,33,Optimal,1.0,0.001
+S2,7003,cost,TLS,33,33,Optimal,301.0,0.002
+S2,7003,cost,TLS-T,34,33,Optimal,289.0,0.002
+S2,7003,cost,Greedy,34,33,Optimal,87.0,0.001
+S2,7003,cost,SA tuned (1x evals),39,33,Optimal,301.0,0.061
+S2,7003,cost,Tabu (1x evals),34,33,Optimal,301.0,0.012
+S2,7003,cost,SA tuned (10x evals),33,33,Optimal,3010.0,0.419
+S2,7003,cost,Tabu (10x evals),33,33,Optimal,3010.0,0.114
+S2,7003,cost,ILS (10x evals),33,33,Optimal,3010.0,0.03
+S2,7003,cost,"ILP (warm, limit)",33,33,Optimal,,3.4
+S2,7004,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7004,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7004,minmax,TLS-T,2,2,Optimal,151.0,0.001
+S2,7004,minmax,Greedy,2,2,Optimal,83.0,0.001
+S2,7004,minmax,SA tuned (1x evals),2,2,Optimal,121.0,0.04
+S2,7004,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.001
+S2,7004,minmax,SA tuned (10x evals),2,2,Optimal,1210.0,0.572
+S2,7004,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.064
+S2,7004,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.017
+S2,7004,minmax,"ILP (warm, limit)",2,2,Optimal,,3.7
+S2,7004,cost,MinSum alg.,33,20,Optimal,1.0,0.001
+S2,7004,cost,TLS,20,20,Optimal,301.0,0.003
+S2,7004,cost,TLS-T,24,20,Optimal,328.0,0.003
+S2,7004,cost,Greedy,26,20,Optimal,148.0,0.002
+S2,7004,cost,SA tuned (1x evals),27,20,Optimal,301.0,0.066
+S2,7004,cost,Tabu (1x evals),23,20,Optimal,301.0,0.01
+S2,7004,cost,SA tuned (10x evals),20,20,Optimal,3010.0,0.419
+S2,7004,cost,Tabu (10x evals),20,20,Optimal,3010.0,0.105
+S2,7004,cost,ILS (10x evals),20,20,Optimal,3010.0,0.043
+S2,7004,cost,"ILP (warm, limit)",20,20,Optimal,,3.7
+S2,7005,minmax,MinSum alg.,4,3,Optimal,1.0,0.0
+S2,7005,minmax,TLS,3,3,Optimal,121.0,0.001
+S2,7005,minmax,TLS-T,3,3,Optimal,160.0,0.001
+S2,7005,minmax,Greedy,3,3,Optimal,80.0,0.001
+S2,7005,minmax,SA tuned (1x evals),4,3,Optimal,121.0,0.037
+S2,7005,minmax,Tabu (1x evals),3,3,Optimal,121.0,0.002
+S2,7005,minmax,SA tuned (10x evals),4,3,Optimal,1210.0,0.422
+S2,7005,minmax,Tabu (10x evals),3,3,Optimal,1210.0,0.062
+S2,7005,minmax,ILS (10x evals),3,3,Optimal,1210.0,0.018
+S2,7005,minmax,"ILP (warm, limit)",3,3,Optimal,,4.8
+S2,7005,cost,MinSum alg.,29,26,Optimal,1.0,0.001
+S2,7005,cost,TLS,26,26,Optimal,121.0,0.001
+S2,7005,cost,TLS-T,26,26,Optimal,157.0,0.002
+S2,7005,cost,Greedy,27,26,Optimal,68.0,0.001
+S2,7005,cost,SA tuned (1x evals),26,26,Optimal,121.0,0.035
+S2,7005,cost,Tabu (1x evals),26,26,Optimal,121.0,0.004
+S2,7005,cost,SA tuned (10x evals),26,26,Optimal,1210.0,0.317
+S2,7005,cost,Tabu (10x evals),26,26,Optimal,1210.0,0.04
+S2,7005,cost,ILS (10x evals),26,26,Optimal,1210.0,0.033
+S2,7005,cost,"ILP (warm, limit)",26,26,Optimal,,4.1
+S2,7006,minmax,MinSum alg.,2,1,Optimal,1.0,0.0
+S2,7006,minmax,TLS,2,1,Optimal,61.0,0.001
+S2,7006,minmax,TLS-T,2,1,Optimal,97.0,0.001
+S2,7006,minmax,Greedy,2,1,Optimal,61.0,0.001
+S2,7006,minmax,SA tuned (1x evals),2,1,Optimal,61.0,0.015
+S2,7006,minmax,Tabu (1x evals),2,1,Optimal,61.0,0.002
+S2,7006,minmax,SA tuned (10x evals),2,1,Optimal,610.0,0.388
+S2,7006,minmax,Tabu (10x evals),1,1,Optimal,610.0,0.034
+S2,7006,minmax,ILS (10x evals),2,1,Optimal,610.0,0.006
+S2,7006,minmax,"ILP (warm, limit)",1,1,Optimal,,3.9
+S2,7006,cost,MinSum alg.,18,13,Optimal,1.0,0.001
+S2,7006,cost,TLS,13,13,Optimal,181.0,0.003
+S2,7006,cost,TLS-T,13,13,Optimal,154.0,0.002
+S2,7006,cost,Greedy,13,13,Optimal,81.0,0.002
+S2,7006,cost,SA tuned (1x evals),18,13,Optimal,181.0,0.043
+S2,7006,cost,Tabu (1x evals),13,13,Optimal,181.0,0.008
+S2,7006,cost,SA tuned (10x evals),18,13,Optimal,1810.0,0.371
+S2,7006,cost,Tabu (10x evals),13,13,Optimal,1810.0,0.064
+S2,7006,cost,ILS (10x evals),13,13,Optimal,1810.0,0.041
+S2,7006,cost,"ILP (warm, limit)",13,13,Optimal,,3.2
+S2,7007,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7007,minmax,TLS,2,2,Optimal,61.0,0.001
+S2,7007,minmax,TLS-T,2,2,Optimal,85.0,0.001
+S2,7007,minmax,Greedy,2,2,Optimal,61.0,0.001
+S2,7007,minmax,SA tuned (1x evals),2,2,Optimal,61.0,0.012
+S2,7007,minmax,Tabu (1x evals),2,2,Optimal,61.0,0.001
+S2,7007,minmax,SA tuned (10x evals),2,2,Optimal,610.0,0.254
+S2,7007,minmax,Tabu (10x evals),2,2,Optimal,610.0,0.024
+S2,7007,minmax,ILS (10x evals),2,2,Optimal,610.0,0.01
+S2,7007,minmax,"ILP (warm, limit)",2,2,Optimal,,4.8
+S2,7007,cost,MinSum alg.,18,15,Optimal,1.0,0.0
+S2,7007,cost,TLS,15,15,Optimal,121.0,0.001
+S2,7007,cost,TLS-T,16,15,Optimal,106.0,0.001
+S2,7007,cost,Greedy,15,15,Optimal,93.0,0.001
+S2,7007,cost,SA tuned (1x evals),17,15,Optimal,121.0,0.035
+S2,7007,cost,Tabu (1x evals),15,15,Optimal,121.0,0.002
+S2,7007,cost,SA tuned (10x evals),17,15,Optimal,1210.0,0.284
+S2,7007,cost,Tabu (10x evals),15,15,Optimal,1210.0,0.028
+S2,7007,cost,ILS (10x evals),15,15,Optimal,1210.0,0.029
+S2,7007,cost,"ILP (warm, limit)",15,15,Optimal,,4.2
+S2,7008,minmax,MinSum alg.,4,2,Optimal,1.0,0.001
+S2,7008,minmax,TLS,2,2,Optimal,181.0,0.002
+S2,7008,minmax,TLS-T,2,2,Optimal,181.0,0.001
+S2,7008,minmax,Greedy,2,2,Optimal,105.0,0.001
+S2,7008,minmax,SA tuned (1x evals),3,2,Optimal,181.0,0.05
+S2,7008,minmax,Tabu (1x evals),2,2,Optimal,181.0,0.004
+S2,7008,minmax,SA tuned (10x evals),2,2,Optimal,1810.0,0.386
+S2,7008,minmax,Tabu (10x evals),2,2,Optimal,1810.0,0.117
+S2,7008,minmax,ILS (10x evals),2,2,Optimal,1810.0,0.027
+S2,7008,minmax,"ILP (warm, limit)",2,2,Optimal,,3.5
+S2,7008,cost,MinSum alg.,29,23,Optimal,1.0,0.001
+S2,7008,cost,TLS,23,23,Optimal,241.0,0.002
+S2,7008,cost,TLS-T,23,23,Optimal,211.0,0.002
+S2,7008,cost,Greedy,23,23,Optimal,95.0,0.001
+S2,7008,cost,SA tuned (1x evals),26,23,Optimal,241.0,0.057
+S2,7008,cost,Tabu (1x evals),25,23,Optimal,241.0,0.007
+S2,7008,cost,SA tuned (10x evals),23,23,Optimal,2410.0,0.373
+S2,7008,cost,Tabu (10x evals),23,23,Optimal,2410.0,0.078
+S2,7008,cost,ILS (10x evals),23,23,Optimal,2410.0,0.049
+S2,7008,cost,"ILP (warm, limit)",23,23,Optimal,,3.9
+S2,7009,minmax,MinSum alg.,2,2,Optimal,1.0,0.001
+S2,7009,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7009,minmax,TLS-T,2,2,Optimal,214.0,0.002
+S2,7009,minmax,Greedy,2,2,Optimal,94.0,0.001
+S2,7009,minmax,SA tuned (1x evals),2,2,Optimal,121.0,0.042
+S2,7009,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.002
+S2,7009,minmax,SA tuned (10x evals),2,2,Optimal,1210.0,0.868
+S2,7009,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.066
+S2,7009,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.02
+S2,7009,minmax,"ILP (warm, limit)",2,2,Optimal,,3.3
+S2,7009,cost,MinSum alg.,33,31,Optimal,1.0,0.001
+S2,7009,cost,TLS,31,31,Optimal,181.0,0.002
+S2,7009,cost,TLS-T,31,31,Optimal,196.0,0.002
+S2,7009,cost,Greedy,31,31,Optimal,93.0,0.001
+S2,7009,cost,SA tuned (1x evals),33,31,Optimal,181.0,0.027
+S2,7009,cost,Tabu (1x evals),32,31,Optimal,181.0,0.005
+S2,7009,cost,SA tuned (10x evals),31,31,Optimal,1810.0,0.253
+S2,7009,cost,Tabu (10x evals),31,31,Optimal,1810.0,0.061
+S2,7009,cost,ILS (10x evals),31,31,Optimal,1810.0,0.02
+S2,7009,cost,"ILP (warm, limit)",31,31,Optimal,,4.2
+S2,7010,minmax,MinSum alg.,2,2,Optimal,1.0,0.002
+S2,7010,minmax,TLS,2,2,Optimal,61.0,0.001
+S2,7010,minmax,TLS-T,2,2,Optimal,91.0,0.001
+S2,7010,minmax,Greedy,2,2,Optimal,61.0,0.001
+S2,7010,minmax,SA tuned (1x evals),2,2,Optimal,61.0,0.036
+S2,7010,minmax,Tabu (1x evals),2,2,Optimal,61.0,0.001
+S2,7010,minmax,SA tuned (10x evals),2,2,Optimal,610.0,0.33
+S2,7010,minmax,Tabu (10x evals),2,2,Optimal,610.0,0.03
+S2,7010,minmax,ILS (10x evals),2,2,Optimal,610.0,0.011
+S2,7010,minmax,"ILP (warm, limit)",2,2,Optimal,,3.2
+S2,7010,cost,MinSum alg.,26,26,Optimal,1.0,0.0
+S2,7010,cost,TLS,26,26,Optimal,61.0,0.001
+S2,7010,cost,TLS-T,26,26,Optimal,91.0,0.001
+S2,7010,cost,Greedy,26,26,Optimal,61.0,0.001
+S2,7010,cost,SA tuned (1x evals),26,26,Optimal,61.0,0.006
+S2,7010,cost,Tabu (1x evals),26,26,Optimal,61.0,0.001
+S2,7010,cost,SA tuned (10x evals),26,26,Optimal,610.0,0.181
+S2,7010,cost,Tabu (10x evals),26,26,Optimal,610.0,0.013
+S2,7010,cost,ILS (10x evals),26,26,Optimal,610.0,0.01
+S2,7010,cost,"ILP (warm, limit)",26,26,Optimal,,3.9
+S2,7011,minmax,MinSum alg.,4,3,Optimal,1.0,0.0
+S2,7011,minmax,TLS,3,3,Optimal,181.0,0.002
+S2,7011,minmax,TLS-T,3,3,Optimal,208.0,0.002
+S2,7011,minmax,Greedy,3,3,Optimal,106.0,0.002
+S2,7011,minmax,SA tuned (1x evals),4,3,Optimal,181.0,0.052
+S2,7011,minmax,Tabu (1x evals),3,3,Optimal,181.0,0.008
+S2,7011,minmax,SA tuned (10x evals),3,3,Optimal,1810.0,0.841
+S2,7011,minmax,Tabu (10x evals),3,3,Optimal,1810.0,0.109
+S2,7011,minmax,ILS (10x evals),3,3,Optimal,1810.0,0.024
+S2,7011,minmax,"ILP (warm, limit)",3,3,Optimal,,3.8
+S2,7011,cost,MinSum alg.,41,29,Optimal,1.0,0.0
+S2,7011,cost,TLS,33,29,Optimal,241.0,0.002
+S2,7011,cost,TLS-T,33,29,Optimal,238.0,0.002
+S2,7011,cost,Greedy,33,29,Optimal,129.0,0.001
+S2,7011,cost,SA tuned (1x evals),40,29,Optimal,241.0,0.031
+S2,7011,cost,Tabu (1x evals),29,29,Optimal,241.0,0.01
+S2,7011,cost,SA tuned (10x evals),30,29,Optimal,2410.0,0.429
+S2,7011,cost,Tabu (10x evals),29,29,Optimal,2410.0,0.093
+S2,7011,cost,ILS (10x evals),33,29,Optimal,2410.0,0.074
+S2,7011,cost,"ILP (warm, limit)",29,29,Optimal,,3.6
+S2,7012,minmax,MinSum alg.,2,1,Optimal,1.0,0.0
+S2,7012,minmax,TLS,1,1,Optimal,121.0,0.001
+S2,7012,minmax,TLS-T,1,1,Optimal,115.0,0.001
+S2,7012,minmax,Greedy,1,1,Optimal,109.0,0.001
+S2,7012,minmax,SA tuned (1x evals),2,1,Optimal,121.0,0.061
+S2,7012,minmax,Tabu (1x evals),1,1,Optimal,121.0,0.003
+S2,7012,minmax,SA tuned (10x evals),2,1,Optimal,1210.0,0.807
+S2,7012,minmax,Tabu (10x evals),1,1,Optimal,1210.0,0.06
+S2,7012,minmax,ILS (10x evals),1,1,Optimal,1210.0,0.016
+S2,7012,minmax,"ILP (warm, limit)",1,1,Optimal,,3.5
+S2,7012,cost,MinSum alg.,15,14,Optimal,1.0,0.0
+S2,7012,cost,TLS,14,14,Optimal,121.0,0.001
+S2,7012,cost,TLS-T,14,14,Optimal,172.0,0.004
+S2,7012,cost,Greedy,14,14,Optimal,85.0,0.001
+S2,7012,cost,SA tuned (1x evals),15,14,Optimal,121.0,0.031
+S2,7012,cost,Tabu (1x evals),14,14,Optimal,121.0,0.004
+S2,7012,cost,SA tuned (10x evals),14,14,Optimal,1210.0,0.179
+S2,7012,cost,Tabu (10x evals),14,14,Optimal,1210.0,0.03
+S2,7012,cost,ILS (10x evals),14,14,Optimal,1210.0,0.017
+S2,7012,cost,"ILP (warm, limit)",14,14,Optimal,,3.3
+S2,7013,minmax,MinSum alg.,2,2,Optimal,1.0,0.001
+S2,7013,minmax,TLS,2,2,Optimal,61.0,0.001
+S2,7013,minmax,TLS-T,2,2,Optimal,112.0,0.001
+S2,7013,minmax,Greedy,2,2,Optimal,61.0,0.001
+S2,7013,minmax,SA tuned (1x evals),2,2,Optimal,61.0,0.016
+S2,7013,minmax,Tabu (1x evals),2,2,Optimal,61.0,0.001
+S2,7013,minmax,SA tuned (10x evals),2,2,Optimal,610.0,0.336
+S2,7013,minmax,Tabu (10x evals),2,2,Optimal,610.0,0.033
+S2,7013,minmax,ILS (10x evals),2,2,Optimal,610.0,0.019
+S2,7013,minmax,"ILP (warm, limit)",2,2,Optimal,,4.1
+S2,7013,cost,MinSum alg.,50,34,Optimal,1.0,0.0
+S2,7013,cost,TLS,41,34,Optimal,241.0,0.002
+S2,7013,cost,TLS-T,41,34,Optimal,250.0,0.002
+S2,7013,cost,Greedy,41,34,Optimal,141.0,0.001
+S2,7013,cost,SA tuned (1x evals),49,34,Optimal,241.0,0.04
+S2,7013,cost,Tabu (1x evals),41,34,Optimal,241.0,0.005
+S2,7013,cost,SA tuned (10x evals),34,34,Optimal,2410.0,0.257
+S2,7013,cost,Tabu (10x evals),41,34,Optimal,2410.0,0.091
+S2,7013,cost,ILS (10x evals),40,34,Optimal,2410.0,0.032
+S2,7013,cost,"ILP (warm, limit)",34,34,Optimal,,3.4
+S2,7014,minmax,MinSum alg.,3,2,Optimal,1.0,0.0
+S2,7014,minmax,TLS,3,2,Optimal,121.0,0.001
+S2,7014,minmax,TLS-T,3,2,Optimal,145.0,0.001
+S2,7014,minmax,Greedy,3,2,Optimal,62.0,0.001
+S2,7014,minmax,SA tuned (1x evals),3,2,Optimal,121.0,0.042
+S2,7014,minmax,Tabu (1x evals),3,2,Optimal,121.0,0.002
+S2,7014,minmax,SA tuned (10x evals),3,2,Optimal,1210.0,0.489
+S2,7014,minmax,Tabu (10x evals),3,2,Optimal,1210.0,0.069
+S2,7014,minmax,ILS (10x evals),3,2,Optimal,1210.0,0.034
+S2,7014,minmax,"ILP (warm, limit)",2,2,Optimal,,2.8
+S2,7014,cost,MinSum alg.,45,42,Optimal,1.0,0.0
+S2,7014,cost,TLS,43,42,Optimal,121.0,0.001
+S2,7014,cost,TLS-T,43,42,Optimal,145.0,0.001
+S2,7014,cost,Greedy,42,42,Optimal,112.0,0.001
+S2,7014,cost,SA tuned (1x evals),43,42,Optimal,121.0,0.015
+S2,7014,cost,Tabu (1x evals),43,42,Optimal,121.0,0.003
+S2,7014,cost,SA tuned (10x evals),45,42,Optimal,1210.0,0.188
+S2,7014,cost,Tabu (10x evals),43,42,Optimal,1210.0,0.043
+S2,7014,cost,ILS (10x evals),43,42,Optimal,1210.0,0.014
+S2,7014,cost,"ILP (warm, limit)",42,42,Optimal,,2.8
+S2,7015,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7015,minmax,TLS,2,2,Optimal,181.0,0.003
+S2,7015,minmax,TLS-T,2,2,Optimal,172.0,0.004
+S2,7015,minmax,Greedy,2,2,Optimal,138.0,0.003
+S2,7015,minmax,SA tuned (1x evals),2,2,Optimal,181.0,0.06
+S2,7015,minmax,Tabu (1x evals),2,2,Optimal,181.0,0.004
+S2,7015,minmax,SA tuned (10x evals),2,2,Optimal,1810.0,0.887
+S2,7015,minmax,Tabu (10x evals),2,2,Optimal,1810.0,0.095
+S2,7015,minmax,ILS (10x evals),2,2,Optimal,1810.0,0.014
+S2,7015,minmax,"ILP (warm, limit)",2,2,Optimal,,3.7
+S2,7015,cost,MinSum alg.,24,24,Optimal,1.0,0.0
+S2,7015,cost,TLS,24,24,Optimal,61.0,0.001
+S2,7015,cost,TLS-T,24,24,Optimal,103.0,0.002
+S2,7015,cost,Greedy,24,24,Optimal,61.0,0.001
+S2,7015,cost,SA tuned (1x evals),24,24,Optimal,61.0,0.011
+S2,7015,cost,Tabu (1x evals),24,24,Optimal,61.0,0.001
+S2,7015,cost,SA tuned (10x evals),24,24,Optimal,610.0,0.109
+S2,7015,cost,Tabu (10x evals),24,24,Optimal,610.0,0.02
+S2,7015,cost,ILS (10x evals),24,24,Optimal,610.0,0.007
+S2,7015,cost,"ILP (warm, limit)",24,24,Optimal,,3.3
+S2,7016,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7016,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7016,minmax,TLS-T,2,2,Optimal,133.0,0.001
+S2,7016,minmax,Greedy,2,2,Optimal,107.0,0.001
+S2,7016,minmax,SA tuned (1x evals),2,2,Optimal,121.0,0.029
+S2,7016,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.002
+S2,7016,minmax,SA tuned (10x evals),2,2,Optimal,1210.0,0.581
+S2,7016,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.064
+S2,7016,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.012
+S2,7016,minmax,"ILP (warm, limit)",2,2,Optimal,,3.9
+S2,7016,cost,MinSum alg.,44,34,Optimal,1.0,0.0
+S2,7016,cost,TLS,34,34,Optimal,241.0,0.002
+S2,7016,cost,TLS-T,34,34,Optimal,196.0,0.002
+S2,7016,cost,Greedy,39,34,Optimal,132.0,0.001
+S2,7016,cost,SA tuned (1x evals),44,34,Optimal,241.0,0.055
+S2,7016,cost,Tabu (1x evals),37,34,Optimal,241.0,0.006
+S2,7016,cost,SA tuned (10x evals),34,34,Optimal,2410.0,0.327
+S2,7016,cost,Tabu (10x evals),34,34,Optimal,2410.0,0.08
+S2,7016,cost,ILS (10x evals),34,34,Optimal,2410.0,0.031
+S2,7016,cost,"ILP (warm, limit)",34,34,Optimal,,3.6
+S2,7017,minmax,MinSum alg.,2,1,Optimal,1.0,0.001
+S2,7017,minmax,TLS,1,1,Optimal,121.0,0.009
+S2,7017,minmax,TLS-T,1,1,Optimal,199.0,0.002
+S2,7017,minmax,Greedy,1,1,Optimal,62.0,0.001
+S2,7017,minmax,SA tuned (1x evals),2,1,Optimal,121.0,0.036
+S2,7017,minmax,Tabu (1x evals),1,1,Optimal,121.0,0.003
+S2,7017,minmax,SA tuned (10x evals),2,1,Optimal,1210.0,0.575
+S2,7017,minmax,Tabu (10x evals),1,1,Optimal,1210.0,0.078
+S2,7017,minmax,ILS (10x evals),1,1,Optimal,1210.0,0.016
+S2,7017,minmax,"ILP (warm, limit)",1,1,Optimal,,3.6
+S2,7017,cost,MinSum alg.,26,20,Optimal,1.0,0.0
+S2,7017,cost,TLS,22,20,Optimal,181.0,0.002
+S2,7017,cost,TLS-T,22,20,Optimal,157.0,0.002
+S2,7017,cost,Greedy,24,20,Optimal,64.0,0.001
+S2,7017,cost,SA tuned (1x evals),25,20,Optimal,181.0,0.053
+S2,7017,cost,Tabu (1x evals),22,20,Optimal,181.0,0.003
+S2,7017,cost,SA tuned (10x evals),20,20,Optimal,1810.0,0.319
+S2,7017,cost,Tabu (10x evals),22,20,Optimal,1810.0,0.062
+S2,7017,cost,ILS (10x evals),22,20,Optimal,1810.0,0.029
+S2,7017,cost,"ILP (warm, limit)",20,20,Optimal,,4.7
+S2,7018,minmax,MinSum alg.,3,2,Optimal,1.0,0.0
+S2,7018,minmax,TLS,3,2,Optimal,61.0,0.001
+S2,7018,minmax,TLS-T,3,2,Optimal,103.0,0.001
+S2,7018,minmax,Greedy,3,2,Optimal,61.0,0.001
+S2,7018,minmax,SA tuned (1x evals),3,2,Optimal,61.0,0.012
+S2,7018,minmax,Tabu (1x evals),3,2,Optimal,61.0,0.001
+S2,7018,minmax,SA tuned (10x evals),3,2,Optimal,610.0,0.21
+S2,7018,minmax,Tabu (10x evals),3,2,Optimal,610.0,0.03
+S2,7018,minmax,ILS (10x evals),3,2,Optimal,610.0,0.015
+S2,7018,minmax,"ILP (warm, limit)",2,2,Optimal,,2.8
+S2,7018,cost,MinSum alg.,34,29,Optimal,1.0,0.0
+S2,7018,cost,TLS,29,29,Optimal,241.0,0.002
+S2,7018,cost,TLS-T,29,29,Optimal,268.0,0.002
+S2,7018,cost,Greedy,29,29,Optimal,126.0,0.001
+S2,7018,cost,SA tuned (1x evals),34,29,Optimal,241.0,0.04
+S2,7018,cost,Tabu (1x evals),29,29,Optimal,241.0,0.007
+S2,7018,cost,SA tuned (10x evals),29,29,Optimal,2410.0,0.274
+S2,7018,cost,Tabu (10x evals),29,29,Optimal,2410.0,0.07
+S2,7018,cost,ILS (10x evals),29,29,Optimal,2410.0,0.043
+S2,7018,cost,"ILP (warm, limit)",29,29,Optimal,,2.9
+S2,7019,minmax,MinSum alg.,3,2,Optimal,1.0,0.0
+S2,7019,minmax,TLS,2,2,Optimal,241.0,0.002
+S2,7019,minmax,TLS-T,2,2,Optimal,265.0,0.002
+S2,7019,minmax,Greedy,2,2,Optimal,74.0,0.001
+S2,7019,minmax,SA tuned (1x evals),3,2,Optimal,241.0,0.069
+S2,7019,minmax,Tabu (1x evals),2,2,Optimal,241.0,0.005
+S2,7019,minmax,SA tuned (10x evals),3,2,Optimal,2410.0,1.403
+S2,7019,minmax,Tabu (10x evals),2,2,Optimal,2410.0,0.154
+S2,7019,minmax,ILS (10x evals),2,2,Optimal,2410.0,0.043
+S2,7019,minmax,"ILP (warm, limit)",2,2,Optimal,,3.2
+S2,7019,cost,MinSum alg.,70,48,Optimal,1.0,0.0
+S2,7019,cost,TLS,57,48,Optimal,421.0,0.002
+S2,7019,cost,TLS-T,57,48,Optimal,388.0,0.002
+S2,7019,cost,Greedy,57,48,Optimal,139.0,0.001
+S2,7019,cost,SA tuned (1x evals),64,48,Optimal,421.0,0.101
+S2,7019,cost,Tabu (1x evals),52,48,Optimal,421.0,0.017
+S2,7019,cost,SA tuned (10x evals),48,48,Optimal,4210.0,0.598
+S2,7019,cost,Tabu (10x evals),48,48,Optimal,4210.0,0.16
+S2,7019,cost,ILS (10x evals),57,48,Optimal,4210.0,0.073
+S2,7019,cost,"ILP (warm, limit)",48,48,Optimal,,4.2
+S2,7020,minmax,MinSum alg.,4,3,Optimal,1.0,0.0
+S2,7020,minmax,TLS,4,3,Optimal,61.0,0.001
+S2,7020,minmax,TLS-T,4,3,Optimal,100.0,0.001
+S2,7020,minmax,Greedy,4,3,Optimal,61.0,0.001
+S2,7020,minmax,SA tuned (1x evals),4,3,Optimal,61.0,0.027
+S2,7020,minmax,Tabu (1x evals),4,3,Optimal,61.0,0.001
+S2,7020,minmax,SA tuned (10x evals),4,3,Optimal,610.0,0.211
+S2,7020,minmax,Tabu (10x evals),3,3,Optimal,610.0,0.029
+S2,7020,minmax,ILS (10x evals),3,3,Optimal,610.0,0.014
+S2,7020,minmax,"ILP (warm, limit)",3,3,Optimal,,4.6
+S2,7020,cost,MinSum alg.,45,43,Optimal,1.0,0.001
+S2,7020,cost,TLS,43,43,Optimal,121.0,0.002
+S2,7020,cost,TLS-T,43,43,Optimal,136.0,0.002
+S2,7020,cost,Greedy,43,43,Optimal,90.0,0.001
+S2,7020,cost,SA tuned (1x evals),45,43,Optimal,121.0,0.019
+S2,7020,cost,Tabu (1x evals),45,43,Optimal,121.0,0.002
+S2,7020,cost,SA tuned (10x evals),43,43,Optimal,1210.0,0.187
+S2,7020,cost,Tabu (10x evals),43,43,Optimal,1210.0,0.038
+S2,7020,cost,ILS (10x evals),43,43,Optimal,1210.0,0.019
+S2,7020,cost,"ILP (warm, limit)",43,43,Optimal,,3.8
+S2,7021,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7021,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7021,minmax,TLS-T,2,2,Optimal,193.0,0.002
+S2,7021,minmax,Greedy,2,2,Optimal,93.0,0.001
+S2,7021,minmax,SA tuned (1x evals),2,2,Optimal,121.0,0.032
+S2,7021,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.002
+S2,7021,minmax,SA tuned (10x evals),2,2,Optimal,1210.0,0.761
+S2,7021,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.057
+S2,7021,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.011
+S2,7021,minmax,"ILP (warm, limit)",2,2,Optimal,,4.6
+S2,7021,cost,MinSum alg.,32,32,Optimal,1.0,0.0
+S2,7021,cost,TLS,32,32,Optimal,61.0,0.001
+S2,7021,cost,TLS-T,32,32,Optimal,97.0,0.001
+S2,7021,cost,Greedy,32,32,Optimal,61.0,0.001
+S2,7021,cost,SA tuned (1x evals),32,32,Optimal,61.0,0.005
+S2,7021,cost,Tabu (1x evals),32,32,Optimal,61.0,0.001
+S2,7021,cost,SA tuned (10x evals),32,32,Optimal,610.0,0.122
+S2,7021,cost,Tabu (10x evals),32,32,Optimal,610.0,0.019
+S2,7021,cost,ILS (10x evals),32,32,Optimal,610.0,0.007
+S2,7021,cost,"ILP (warm, limit)",32,32,Optimal,,4.1
+S2,7022,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7022,minmax,TLS,2,2,Optimal,181.0,0.001
+S2,7022,minmax,TLS-T,2,2,Optimal,187.0,0.001
+S2,7022,minmax,Greedy,2,2,Optimal,110.0,0.001
+S2,7022,minmax,SA tuned (1x evals),2,2,Optimal,181.0,0.063
+S2,7022,minmax,Tabu (1x evals),2,2,Optimal,181.0,0.004
+S2,7022,minmax,SA tuned (10x evals),2,2,Optimal,1810.0,0.899
+S2,7022,minmax,Tabu (10x evals),2,2,Optimal,1810.0,0.109
+S2,7022,minmax,ILS (10x evals),2,2,Optimal,1810.0,0.018
+S2,7022,minmax,"ILP (warm, limit)",2,2,Optimal,,2.7
+S2,7022,cost,MinSum alg.,68,43,Optimal,1.0,0.0
+S2,7022,cost,TLS,52,43,Optimal,301.0,0.002
+S2,7022,cost,TLS-T,52,43,Optimal,289.0,0.002
+S2,7022,cost,Greedy,55,43,Optimal,110.0,0.001
+S2,7022,cost,SA tuned (1x evals),61,43,Optimal,301.0,0.041
+S2,7022,cost,Tabu (1x evals),51,43,Optimal,301.0,0.008
+S2,7022,cost,SA tuned (10x evals),50,43,Optimal,3010.0,0.376
+S2,7022,cost,Tabu (10x evals),50,43,Optimal,3010.0,0.111
+S2,7022,cost,ILS (10x evals),52,43,Optimal,3010.0,0.049
+S2,7022,cost,"ILP (warm, limit)",43,43,Optimal,,4.7
+S2,7023,minmax,MinSum alg.,3,2,Optimal,1.0,0.0
+S2,7023,minmax,TLS,2,2,Optimal,241.0,0.001
+S2,7023,minmax,TLS-T,2,2,Optimal,208.0,0.001
+S2,7023,minmax,Greedy,2,2,Optimal,83.0,0.001
+S2,7023,minmax,SA tuned (1x evals),3,2,Optimal,241.0,0.069
+S2,7023,minmax,Tabu (1x evals),2,2,Optimal,241.0,0.005
+S2,7023,minmax,SA tuned (10x evals),3,2,Optimal,2410.0,1.062
+S2,7023,minmax,Tabu (10x evals),2,2,Optimal,2410.0,0.152
+S2,7023,minmax,ILS (10x evals),2,2,Optimal,2410.0,0.024
+S2,7023,minmax,"ILP (warm, limit)",2,2,Optimal,,2.9
+S2,7023,cost,MinSum alg.,32,20,Optimal,1.0,0.0
+S2,7023,cost,TLS,20,20,Optimal,301.0,0.002
+S2,7023,cost,TLS-T,20,20,Optimal,238.0,0.002
+S2,7023,cost,Greedy,20,20,Optimal,108.0,0.003
+S2,7023,cost,SA tuned (1x evals),24,20,Optimal,301.0,0.037
+S2,7023,cost,Tabu (1x evals),24,20,Optimal,301.0,0.011
+S2,7023,cost,SA tuned (10x evals),20,20,Optimal,3010.0,0.401
+S2,7023,cost,Tabu (10x evals),20,20,Optimal,3010.0,0.111
+S2,7023,cost,ILS (10x evals),20,20,Optimal,3010.0,0.039
+S2,7023,cost,"ILP (warm, limit)",20,20,Optimal,,2.7
+S2,7024,minmax,MinSum alg.,2,1,Optimal,1.0,0.0
+S2,7024,minmax,TLS,2,1,Optimal,121.0,0.001
+S2,7024,minmax,TLS-T,2,1,Optimal,139.0,0.002
+S2,7024,minmax,Greedy,2,1,Optimal,90.0,0.002
+S2,7024,minmax,SA tuned (1x evals),2,1,Optimal,121.0,0.017
+S2,7024,minmax,Tabu (1x evals),2,1,Optimal,121.0,0.002
+S2,7024,minmax,SA tuned (10x evals),2,1,Optimal,1210.0,0.596
+S2,7024,minmax,Tabu (10x evals),2,1,Optimal,1210.0,0.068
+S2,7024,minmax,ILS (10x evals),2,1,Optimal,1210.0,0.015
+S2,7024,minmax,"ILP (warm, limit)",1,1,Optimal,,2.9
+S2,7024,cost,MinSum alg.,21,19,Optimal,1.0,0.0
+S2,7024,cost,TLS,19,19,Optimal,121.0,0.002
+S2,7024,cost,TLS-T,19,19,Optimal,136.0,0.003
+S2,7024,cost,Greedy,19,19,Optimal,81.0,0.001
+S2,7024,cost,SA tuned (1x evals),21,19,Optimal,121.0,0.016
+S2,7024,cost,Tabu (1x evals),19,19,Optimal,121.0,0.003
+S2,7024,cost,SA tuned (10x evals),21,19,Optimal,1210.0,0.177
+S2,7024,cost,Tabu (10x evals),19,19,Optimal,1210.0,0.038
+S2,7024,cost,ILS (10x evals),19,19,Optimal,1210.0,0.016
+S2,7024,cost,"ILP (warm, limit)",19,19,Optimal,,3.0
+S2,7025,minmax,MinSum alg.,8,4,Optimal,1.0,0.0
+S2,7025,minmax,TLS,5,4,Optimal,181.0,0.001
+S2,7025,minmax,TLS-T,5,4,Optimal,211.0,0.001
+S2,7025,minmax,Greedy,5,4,Optimal,81.0,0.001
+S2,7025,minmax,SA tuned (1x evals),4,4,Optimal,181.0,0.044
+S2,7025,minmax,Tabu (1x evals),5,4,Optimal,181.0,0.007
+S2,7025,minmax,SA tuned (10x evals),4,4,Optimal,1810.0,0.489
+S2,7025,minmax,Tabu (10x evals),4,4,Optimal,1810.0,0.114
+S2,7025,minmax,ILS (10x evals),4,4,Optimal,1810.0,0.024
+S2,7025,minmax,"ILP (warm, limit)",4,4,Optimal,,3.5
+S2,7025,cost,MinSum alg.,45,39,Optimal,1.0,0.0
+S2,7025,cost,TLS,39,39,Optimal,241.0,0.002
+S2,7025,cost,TLS-T,39,39,Optimal,241.0,0.002
+S2,7025,cost,Greedy,39,39,Optimal,110.0,0.004
+S2,7025,cost,SA tuned (1x evals),42,39,Optimal,241.0,0.039
+S2,7025,cost,Tabu (1x evals),42,39,Optimal,241.0,0.007
+S2,7025,cost,SA tuned (10x evals),39,39,Optimal,2410.0,0.414
+S2,7025,cost,Tabu (10x evals),39,39,Optimal,2410.0,0.086
+S2,7025,cost,ILS (10x evals),39,39,Optimal,2410.0,0.039
+S2,7025,cost,"ILP (warm, limit)",39,39,Optimal,,2.2
+S2,7026,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7026,minmax,TLS,2,2,Optimal,61.0,0.001
+S2,7026,minmax,TLS-T,2,2,Optimal,100.0,0.001
+S2,7026,minmax,Greedy,2,2,Optimal,61.0,0.001
+S2,7026,minmax,SA tuned (1x evals),2,2,Optimal,61.0,0.01
+S2,7026,minmax,Tabu (1x evals),2,2,Optimal,61.0,0.0
+S2,7026,minmax,SA tuned (10x evals),2,2,Optimal,610.0,0.239
+S2,7026,minmax,Tabu (10x evals),2,2,Optimal,610.0,0.025
+S2,7026,minmax,ILS (10x evals),2,2,Optimal,610.0,0.006
+S2,7026,minmax,"ILP (warm, limit)",2,2,Optimal,,3.0
+S2,7026,cost,MinSum alg.,30,19,Optimal,1.0,0.0
+S2,7026,cost,TLS,23,19,Optimal,301.0,0.003
+S2,7026,cost,TLS-T,23,19,Optimal,286.0,0.004
+S2,7026,cost,Greedy,21,19,Optimal,148.0,0.002
+S2,7026,cost,SA tuned (1x evals),20,19,Optimal,301.0,0.039
+S2,7026,cost,Tabu (1x evals),24,19,Optimal,301.0,0.009
+S2,7026,cost,SA tuned (10x evals),19,19,Optimal,3010.0,0.3
+S2,7026,cost,Tabu (10x evals),19,19,Optimal,3010.0,0.108
+S2,7026,cost,ILS (10x evals),23,19,Optimal,3010.0,0.045
+S2,7026,cost,"ILP (warm, limit)",19,19,Optimal,,3.4
+S2,7027,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7027,minmax,TLS,2,2,Optimal,121.0,0.001
+S2,7027,minmax,TLS-T,2,2,Optimal,127.0,0.001
+S2,7027,minmax,Greedy,2,2,Optimal,100.0,0.001
+S2,7027,minmax,SA tuned (1x evals),2,2,Optimal,121.0,0.031
+S2,7027,minmax,Tabu (1x evals),2,2,Optimal,121.0,0.002
+S2,7027,minmax,SA tuned (10x evals),2,2,Optimal,1210.0,0.552
+S2,7027,minmax,Tabu (10x evals),2,2,Optimal,1210.0,0.065
+S2,7027,minmax,ILS (10x evals),2,2,Optimal,1210.0,0.012
+S2,7027,minmax,"ILP (warm, limit)",2,2,Optimal,,2.5
+S2,7027,cost,MinSum alg.,28,24,Optimal,1.0,0.0
+S2,7027,cost,TLS,24,24,Optimal,181.0,0.019
+S2,7027,cost,TLS-T,24,24,Optimal,157.0,0.002
+S2,7027,cost,Greedy,24,24,Optimal,133.0,0.001
+S2,7027,cost,SA tuned (1x evals),26,24,Optimal,181.0,0.03
+S2,7027,cost,Tabu (1x evals),24,24,Optimal,181.0,0.008
+S2,7027,cost,SA tuned (10x evals),24,24,Optimal,1810.0,0.181
+S2,7027,cost,Tabu (10x evals),24,24,Optimal,1810.0,0.051
+S2,7027,cost,ILS (10x evals),24,24,Optimal,1810.0,0.023
+S2,7027,cost,"ILP (warm, limit)",24,24,Optimal,,2.8
+S2,7028,minmax,MinSum alg.,2,2,Optimal,1.0,0.0
+S2,7028,minmax,TLS,2,2,Optimal,61.0,0.001
+S2,7028,minmax,TLS-T,2,2,Optimal,94.0,0.001
+S2,7028,minmax,Greedy,2,2,Optimal,61.0,0.001
+S2,7028,minmax,SA tuned (1x evals),2,2,Optimal,61.0,0.017
+S2,7028,minmax,Tabu (1x evals),2,2,Optimal,61.0,0.001
+S2,7028,minmax,SA tuned (10x evals),2,2,Optimal,610.0,0.218
+S2,7028,minmax,Tabu (10x evals),2,2,Optimal,610.0,0.032
+S2,7028,minmax,ILS (10x evals),2,2,Optimal,610.0,0.007
+S2,7028,minmax,"ILP (warm, limit)",2,2,Optimal,,3.6
+S2,7028,cost,MinSum alg.,21,21,Optimal,1.0,0.001
+S2,7028,cost,TLS,21,21,Optimal,61.0,0.001
+S2,7028,cost,TLS-T,21,21,Optimal,94.0,0.001
+S2,7028,cost,Greedy,21,21,Optimal,61.0,0.001
+S2,7028,cost,SA tuned (1x evals),21,21,Optimal,61.0,0.004
+S2,7028,cost,Tabu (1x evals),21,21,Optimal,61.0,0.001
+S2,7028,cost,SA tuned (10x evals),21,21,Optimal,610.0,0.086
+S2,7028,cost,Tabu (10x evals),21,21,Optimal,610.0,0.017
+S2,7028,cost,ILS (10x evals),21,21,Optimal,610.0,0.01
+S2,7028,cost,"ILP (warm, limit)",21,21,Optimal,,3.5
+S2,7029,minmax,MinSum alg.,3,3,Optimal,1.0,0.0
+S2,7029,minmax,TLS,3,3,Optimal,121.0,0.001
+S2,7029,minmax,TLS-T,3,3,Optimal,142.0,0.001
+S2,7029,minmax,Greedy,3,3,Optimal,71.0,0.001
+S2,7029,minmax,SA tuned (1x evals),3,3,Optimal,121.0,0.024
+S2,7029,minmax,Tabu (1x evals),3,3,Optimal,121.0,0.002
+S2,7029,minmax,SA tuned (10x evals),3,3,Optimal,1210.0,0.731
+S2,7029,minmax,Tabu (10x evals),3,3,Optimal,1210.0,0.066
+S2,7029,minmax,ILS (10x evals),3,3,Optimal,1210.0,0.019
+S2,7029,minmax,"ILP (warm, limit)",3,3,Optimal,,3.7
+S2,7029,cost,MinSum alg.,50,43,Optimal,1.0,0.0
+S2,7029,cost,TLS,45,43,Optimal,121.0,0.001
+S2,7029,cost,TLS-T,45,43,Optimal,148.0,0.001
+S2,7029,cost,Greedy,45,43,Optimal,98.0,0.001
+S2,7029,cost,SA tuned (1x evals),45,43,Optimal,121.0,0.027
+S2,7029,cost,Tabu (1x evals),45,43,Optimal,121.0,0.002
+S2,7029,cost,SA tuned (10x evals),45,43,Optimal,1210.0,0.216
+S2,7029,cost,Tabu (10x evals),43,43,Optimal,1210.0,0.047
+S2,7029,cost,ILS (10x evals),45,43,Optimal,1210.0,0.017
+S2,7029,cost,"ILP (warm, limit)",43,43,Optimal,,6.7

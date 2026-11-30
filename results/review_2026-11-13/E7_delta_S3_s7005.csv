@@ -1,0 +1,26 @@
+scenario,seed,delta,capacity,matched,seats_moved,programs_changed,max_change,orig_complaints,ilp_status,time_s
+S3,7005,1,1241,,,,,,Infeasible,8.9
+S3,7005,2,1241,1241,17.0,25,2,261,Optimal/Optimal,160.6
+S3,7005,3,1241,1241,17.0,27,2,289,Optimal/Time limit reached,329.0
+S3,7005,5,1241,1241,19.0,29,3,289,Optimal/Time limit reached,326.5
+S3,7005,inf,1241,555,478.0,77,34,1404,Time limit reached/Time limit reached,770.0
+S3,7006,1,1240,,,,,,Infeasible,10.5
+S3,7006,2,1240,1240,21.0,36,2,437,Optimal/Optimal,305.3
+S3,7006,3,1240,1240,18.0,30,3,361,Optimal/Time limit reached,352.3
+S3,7006,5,1240,1240,32.0,40,4,396,Optimal/Time limit reached,360.2
+S3,7006,inf,1240,668,530.0,80,42,1356,Time limit reached/Time limit reached,624.4
+S3,7007,1,1241,1241,18.0,36,1,375,Optimal/Optimal,26.8
+S3,7007,2,1241,1241,15.0,23,2,313,Optimal/Time limit reached,332.1
+S3,7007,3,1241,1241,18.0,26,3,327,Optimal/Time limit reached,403.2
+S3,7007,5,1241,1241,28.0,34,4,408,Optimal/Time limit reached,528.0
+S3,7007,inf,1241,481,567.0,79,39,1454,Time limit reached/Time limit reached,732.0
+S3,7008,1,1240,,,,,,Infeasible,8.4
+S3,7008,2,1240,1240,15.0,24,2,234,Optimal/Optimal,220.5
+S3,7008,3,1240,1240,15.0,24,3,254,Optimal/Time limit reached,347.1
+S3,7008,5,1240,1240,28.0,38,3,412,Optimal/Time limit reached,405.1
+S3,7008,inf,1240,534,568.0,79,42,1427,Time limit reached/Time limit reached,639.7
+S3,7009,1,1243,1243,17.0,34,1,357,Optimal/Optimal,32.5
+S3,7009,2,1243,1243,17.0,28,2,309,Optimal/Time limit reached,335.6
+S3,7009,3,1243,1243,18.0,33,2,349,Optimal/Time limit reached,398.8
+S3,7009,5,1243,,,,,,Time limit reached,1211.3
+S3,7009,inf,1243,,,,,,Time limit reached,1049.8

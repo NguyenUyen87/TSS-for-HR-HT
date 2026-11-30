@@ -1,0 +1,3 @@
+scenario,seed,objective,method,value,status,bound,time_s,evals
+S4,7003,minmax,B7 CP-SAT (1 worker),3,OPTIMAL,3.0,349.29,
+S4,7003,cost,B7 CP-SAT (1 worker),1451,FEASIBLE,93.0,900.13,

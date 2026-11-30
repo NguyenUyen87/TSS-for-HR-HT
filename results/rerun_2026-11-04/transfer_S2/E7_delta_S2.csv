@@ -1,0 +1,151 @@
+scenario,seed,delta,capacity,matched,seats_moved,programs_changed,max_change,orig_complaints,ilp_status,time_s
+S2,7000,1,310,310,4.0,8,1,94,Optimal/Optimal,2.9
+S2,7000,2,310,310,4.0,8,1,94,Optimal/Optimal,3.2
+S2,7000,3,310,310,4.0,8,1,94,Optimal/Optimal,11.2
+S2,7000,5,310,310,4.0,8,1,94,Optimal/Optimal,89.5
+S2,7000,inf,310,310,4.0,8,1,94,Optimal/Time limit reached,322.8
+S2,7001,1,309,,,,,,Infeasible,0.9
+S2,7001,2,309,309,5.0,7,2,112,Optimal/Optimal,4.7
+S2,7001,3,309,309,5.0,7,2,103,Optimal/Optimal,19.0
+S2,7001,5,309,309,5.0,7,3,92,Optimal/Optimal,99.4
+S2,7001,inf,309,309,5.0,6,4,74,Optimal/Time limit reached,354.6
+S2,7002,1,313,313,2.0,4,1,62,Optimal/Optimal,4.1
+S2,7002,2,313,313,2.0,4,1,54,Optimal/Optimal,4.4
+S2,7002,3,313,313,2.0,3,2,50,Optimal/Optimal,7.5
+S2,7002,5,313,313,2.0,4,1,62,Optimal/Optimal,20.1
+S2,7002,inf,313,313,2.0,4,1,54,Optimal/Time limit reached,331.5
+S2,7003,1,312,312,3.0,6,1,81,Optimal/Optimal,2.7
+S2,7003,2,312,312,3.0,5,2,80,Optimal/Optimal,4.5
+S2,7003,3,312,312,3.0,6,1,81,Optimal/Optimal,11.3
+S2,7003,5,312,312,3.0,6,1,81,Optimal/Optimal,97.8
+S2,7003,inf,312,312,3.0,6,1,81,Optimal/Optimal,133.1
+S2,7004,1,308,308,5.0,10,1,88,Optimal/Optimal,4.0
+S2,7004,2,308,308,5.0,10,1,108,Optimal/Optimal,9.3
+S2,7004,3,308,308,5.0,10,1,93,Optimal/Optimal,25.2
+S2,7004,5,308,308,5.0,10,1,103,Optimal/Optimal,131.6
+S2,7004,inf,308,308,5.0,10,1,91,Optimal/Time limit reached,322.4
+S2,7005,1,309,,,,,,Infeasible,2.1
+S2,7005,2,309,,,,,,Infeasible,2.1
+S2,7005,3,309,309,6.0,7,3,108,Optimal/Optimal,20.7
+S2,7005,5,309,309,5.0,6,4,100,Optimal/Optimal,78.2
+S2,7005,inf,309,309,7.0,7,4,110,Optimal/Time limit reached,333.6
+S2,7006,1,308,308,3.0,6,1,77,Optimal/Optimal,2.9
+S2,7006,2,308,308,3.0,6,1,77,Optimal/Optimal,3.8
+S2,7006,3,308,308,3.0,6,1,77,Optimal/Optimal,10.6
+S2,7006,5,308,308,3.0,6,1,77,Optimal/Optimal,45.8
+S2,7006,inf,308,308,3.0,6,1,77,Optimal/Optimal,210.1
+S2,7007,1,310,,,,,,Infeasible,2.2
+S2,7007,2,310,310,3.0,5,2,58,Optimal/Optimal,8.1
+S2,7007,3,310,310,3.0,5,2,49,Optimal/Optimal,15.2
+S2,7007,5,310,310,3.0,5,2,58,Optimal/Optimal,45.6
+S2,7007,inf,310,310,8.0,10,3,103,Optimal/Time limit reached,333.1
+S2,7008,1,311,311,6.0,12,1,106,Optimal/Optimal,4.8
+S2,7008,2,311,311,6.0,11,2,117,Optimal/Optimal,12.6
+S2,7008,3,311,311,6.0,10,2,93,Optimal/Optimal,41.0
+S2,7008,5,311,311,6.0,10,2,112,Optimal/Optimal,192.2
+S2,7008,inf,311,311,6.0,10,2,117,Optimal/Time limit reached,311.3
+S2,7009,1,309,,,,,,Infeasible,1.5
+S2,7009,2,309,309,6.0,9,2,109,Optimal/Optimal,5.3
+S2,7009,3,309,309,6.0,9,2,94,Optimal/Optimal,14.8
+S2,7009,5,309,309,6.0,10,2,113,Optimal/Optimal,97.4
+S2,7009,inf,309,309,7.0,8,4,97,Optimal/Time limit reached,320.7
+S2,7010,1,312,312,5.0,10,1,107,Optimal/Optimal,2.7
+S2,7010,2,312,312,4.0,7,2,94,Optimal/Optimal,4.0
+S2,7010,3,312,312,4.0,7,2,94,Optimal/Optimal,8.5
+S2,7010,5,312,312,4.0,7,2,94,Optimal/Optimal,82.3
+S2,7010,inf,312,312,4.0,7,2,94,Optimal/Time limit reached,322.8
+S2,7011,1,307,307,4.0,8,1,77,Optimal/Optimal,3.1
+S2,7011,2,307,307,4.0,6,2,60,Optimal/Optimal,4.6
+S2,7011,3,307,307,4.0,7,2,88,Optimal/Optimal,10.4
+S2,7011,5,307,307,4.0,8,1,84,Optimal/Optimal,42.1
+S2,7011,inf,307,307,4.0,7,2,89,Optimal/Optimal,113.9
+S2,7012,1,311,311,5.0,10,1,97,Optimal/Optimal,2.6
+S2,7012,2,311,311,5.0,7,2,75,Optimal/Optimal,4.7
+S2,7012,3,311,311,5.0,8,2,86,Optimal/Optimal,12.2
+S2,7012,5,311,311,5.0,10,1,109,Optimal/Optimal,106.5
+S2,7012,inf,311,311,6.0,8,2,76,Optimal/Time limit reached,319.1
+S2,7013,1,310,310,5.0,10,1,115,Optimal/Optimal,3.0
+S2,7013,2,310,310,5.0,10,1,123,Optimal/Optimal,5.3
+S2,7013,3,310,310,5.0,8,3,86,Optimal/Optimal,19.5
+S2,7013,5,310,310,5.0,9,2,104,Optimal/Optimal,128.4
+S2,7013,inf,310,310,6.0,7,5,109,Optimal/Time limit reached,315.8
+S2,7014,1,311,,,,,,Infeasible,1.4
+S2,7014,2,311,311,5.0,9,2,99,Optimal/Optimal,5.9
+S2,7014,3,311,311,5.0,9,2,99,Optimal/Optimal,10.5
+S2,7014,5,311,311,5.0,9,2,99,Optimal/Optimal,110.3
+S2,7014,inf,311,311,6.0,11,2,92,Optimal/Time limit reached,324.9
+S2,7015,1,309,309,4.0,8,1,96,Optimal/Optimal,3.0
+S2,7015,2,309,309,4.0,6,2,80,Optimal/Optimal,6.4
+S2,7015,3,309,309,4.0,6,3,61,Optimal/Optimal,19.2
+S2,7015,5,309,309,4.0,6,2,71,Optimal/Optimal,53.9
+S2,7015,inf,309,309,4.0,7,2,80,Optimal/Optimal,290.1
+S2,7016,1,310,310,5.0,10,1,101,Optimal/Optimal,2.8
+S2,7016,2,310,310,4.0,6,2,87,Optimal/Optimal,3.4
+S2,7016,3,310,310,4.0,6,2,87,Optimal/Optimal,9.0
+S2,7016,5,310,310,4.0,7,2,76,Optimal/Optimal,60.8
+S2,7016,inf,310,310,4.0,6,2,87,Optimal/Time limit reached,324.5
+S2,7017,1,309,309,4.0,8,1,94,Optimal/Optimal,3.2
+S2,7017,2,309,309,4.0,8,1,94,Optimal/Optimal,8.6
+S2,7017,3,309,309,4.0,8,1,94,Optimal/Optimal,19.9
+S2,7017,5,309,309,4.0,8,1,94,Optimal/Optimal,112.3
+S2,7017,inf,309,309,4.0,7,2,94,Optimal/Time limit reached,327.8
+S2,7018,1,311,311,6.0,12,1,124,Optimal/Optimal,2.5
+S2,7018,2,311,311,5.0,9,2,98,Optimal/Optimal,5.9
+S2,7018,3,311,311,5.0,9,2,98,Optimal/Optimal,18.6
+S2,7018,5,311,311,5.0,9,2,98,Optimal/Optimal,102.4
+S2,7018,inf,311,311,7.0,10,3,97,Optimal/Time limit reached,316.7
+S2,7019,1,307,,,,,,Infeasible,1.1
+S2,7019,2,307,307,4.0,6,2,85,Optimal/Optimal,5.6
+S2,7019,3,307,307,4.0,6,2,85,Optimal/Optimal,11.2
+S2,7019,5,307,307,4.0,6,2,85,Optimal/Optimal,42.9
+S2,7019,inf,307,307,4.0,6,2,85,Optimal/Time limit reached,307.0
+S2,7020,1,312,312,4.0,8,1,84,Optimal/Optimal,3.2
+S2,7020,2,312,312,4.0,7,2,77,Optimal/Optimal,5.0
+S2,7020,3,312,312,4.0,7,2,77,Optimal/Optimal,14.1
+S2,7020,5,312,312,4.0,7,2,73,Optimal/Optimal,44.5
+S2,7020,inf,312,312,8.0,11,4,103,Optimal/Time limit reached,319.3
+S2,7021,1,310,310,4.0,8,1,89,Optimal/Optimal,2.8
+S2,7021,2,310,310,4.0,8,1,89,Optimal/Optimal,10.3
+S2,7021,3,310,310,4.0,6,3,89,Optimal/Optimal,15.3
+S2,7021,5,310,310,4.0,6,2,75,Optimal/Optimal,116.7
+S2,7021,inf,310,310,5.0,8,2,96,Optimal/Time limit reached,314.7
+S2,7022,1,310,,,,,,Infeasible,0.9
+S2,7022,2,310,310,7.0,12,2,148,Optimal/Optimal,5.0
+S2,7022,3,310,310,6.0,8,3,93,Optimal/Optimal,16.7
+S2,7022,5,310,310,6.0,8,4,107,Optimal/Optimal,113.3
+S2,7022,inf,310,310,9.0,10,4,117,Optimal/Time limit reached,323.5
+S2,7023,1,310,,,,,,Infeasible,1.1
+S2,7023,2,310,310,7.0,10,2,123,Optimal/Optimal,10.0
+S2,7023,3,310,310,6.0,8,3,100,Optimal/Optimal,25.3
+S2,7023,5,310,310,6.0,9,3,113,Optimal/Optimal,149.2
+S2,7023,inf,310,310,8.0,11,3,116,Optimal/Time limit reached,324.1
+S2,7024,1,309,309,6.0,12,1,123,Optimal/Optimal,1.7
+S2,7024,2,309,309,6.0,11,2,124,Optimal/Optimal,8.9
+S2,7024,3,309,309,6.0,9,2,99,Optimal/Optimal,31.2
+S2,7024,5,309,309,6.0,10,2,113,Optimal/Optimal,190.6
+S2,7024,inf,309,309,7.0,10,3,115,Optimal/Time limit reached,311.0
+S2,7025,1,309,,,,,,Infeasible,0.9
+S2,7025,2,309,309,6.0,8,2,86,Optimal/Optimal,4.8
+S2,7025,3,309,309,6.0,8,2,77,Optimal/Optimal,9.5
+S2,7025,5,309,309,6.0,10,2,99,Optimal/Optimal,66.0
+S2,7025,inf,309,309,6.0,8,2,86,Optimal/Time limit reached,311.7
+S2,7026,1,311,311,5.0,10,1,104,Optimal/Optimal,3.3
+S2,7026,2,311,311,4.0,7,2,96,Optimal/Optimal,5.6
+S2,7026,3,311,311,4.0,7,2,96,Optimal/Optimal,15.8
+S2,7026,5,311,311,4.0,7,2,96,Optimal/Optimal,77.5
+S2,7026,inf,311,311,5.0,8,2,103,Optimal/Time limit reached,319.3
+S2,7027,1,310,310,5.0,10,1,99,Optimal/Optimal,2.5
+S2,7027,2,310,310,5.0,9,2,96,Optimal/Optimal,8.3
+S2,7027,3,310,310,5.0,6,3,99,Optimal/Optimal,16.7
+S2,7027,5,310,310,5.0,9,2,105,Optimal/Optimal,69.1
+S2,7027,inf,310,310,7.0,7,4,95,Optimal/Time limit reached,311.4
+S2,7028,1,310,310,4.0,8,1,106,Optimal/Optimal,2.0
+S2,7028,2,310,310,4.0,7,2,87,Optimal/Optimal,4.8
+S2,7028,3,310,310,4.0,7,2,87,Optimal/Optimal,10.4
+S2,7028,5,310,310,4.0,8,1,98,Optimal/Optimal,52.2
+S2,7028,inf,310,310,5.0,9,2,99,Optimal/Time limit reached,323.8
+S2,7029,1,314,314,3.0,6,1,77,Optimal/Optimal,2.4
+S2,7029,2,314,314,3.0,6,1,76,Optimal/Optimal,4.0
+S2,7029,3,314,314,3.0,6,1,74,Optimal/Optimal,10.0
+S2,7029,5,314,314,3.0,6,1,76,Optimal/Optimal,64.1
+S2,7029,inf,314,314,3.0,6,1,69,Optimal/Optimal,113.2

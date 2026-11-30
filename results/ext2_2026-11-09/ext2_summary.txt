@@ -1,0 +1,82 @@
+=== E12: LNS-ILP (MinSum-Cost, start TLS, 900 s, clusters of 20 programs, sub-ILPs 30 s) ===
+S3: 20 inst | gap to LB %: TLS 5.48, tabu 10x 4.74, LNS 2.16, ILP 900 s 0.00 | iterations 826, improving 2.1
+   LNS vs TLS               : better 17, equal 3, worse 0; p(W)=0.0001, p(sign)=1.53e-05
+   LNS vs Tabu (10x evals)  : better 15, equal 4, worse 1; p(W)=0.0001, p(sign)=0.000519
+   LNS vs ILP (warm, limit) : better 0, equal 8, worse 12; p(W)=0.000488, p(sign)=0.000488
+S4: 30 inst | gap to LB %: TLS 15.37, tabu 10x 13.44, LNS 12.18, ILP 900 s 13.33 | iterations 348, improving 4.9
+   LNS vs TLS               : better 10, equal 0, worse 0; p(W)=nan, p(sign)=0.0987
+   LNS vs Tabu (10x evals)  : better 9, equal 0, worse 1; p(W)=nan, p(sign)=0.0428
+   LNS vs ILP (warm, limit) : better 6, equal 0, worse 4; p(W)=nan, p(sign)=0.00143
+
+=== Anytime (S4, MinSum-Cost, 300 s per method; best-so-far relative to the best value found on the instance) ===
+                  method  t<=0.1s  t<=1s  t<=3s  t<=10s  t<=30s  t<=100s  t<=300s
+                     TLS    17.33   4.39   2.32    2.32    2.32     2.32     2.32
+         Multi-start TLS    20.48  19.98   2.32    2.32    2.32     2.32     2.32
+                     ILS    17.30   4.35   2.32    2.32    2.28     2.14     1.95
+             Tabu search    14.50   5.06   2.32    1.78    1.47     1.07     0.96
+                      SA    20.20  20.20  20.20   20.20   13.31     6.65     6.65
+Tabu search, quota space    20.48  20.48  20.48   20.48   20.48    19.63    17.35
+     LNS-ILP (after TLS)    20.48  18.40   2.30    1.96    1.36     0.81     0.33
+wrote anytime_S4.pdf
+
+=== F3 / E14 on the 2026-rule instances (warm start from the 2026 rule, 900 s) ===
+        start  unfair  extra    k   lb  optimal  n
+budget                                            
+B=0      59.8    53.6    0.0 59.6 29.0        1  5
+B=k/2    59.8    59.8    0.0 59.6  NaN        0  5
+
+=== E16: number of subject combinations (same markets, scores per program from c combinations) ===
+                           n     T  extra_pct  gap_minsum  gap_tls  tls_opt  ilp_opt  ilp_time
+scenario ncomb objective                                                                      
+S2       1     cost       10  8.60       2.97       27.58     4.33    70.00       10      1.56
+               minmax     10  8.60       2.97        0.70     0.40    60.00       10      1.49
+         2     cost       10  8.40       3.26       23.82     4.68    60.00       10      2.13
+               minmax     10  8.40       3.26        0.70     0.20    80.00       10      2.04
+         5     cost       10  8.50       3.49       27.39     1.00    90.00       10      2.46
+               minmax     10  8.50       3.49        0.60     0.10    90.00       10      2.54
+S3       1     cost       10 10.10       3.24       26.64     3.19    30.00       10     13.16
+               minmax     10 10.10       3.24        1.20     0.10    90.00       10      9.87
+         2     cost       10 10.00       3.72       23.31     2.93    20.00       10     15.91
+               minmax     10 10.00       3.72        1.70     0.60    40.00       10     12.51
+         5     cost       10  9.80       4.05       23.48     6.73     0.00       10     43.78
+               minmax     10  9.80       4.05        0.70     0.20    80.00       10     15.51
+   (gaps relative to the ILP value: excess in seats for MinMax, % for MinSum-Cost)
+
+=== B8: compact model vs aggregated big-M model (both warm-started from TLS) ===
+                             n       nnz  optimal  time  value
+scenario objective form                                       
+S2       cost      bigM     30  266140.0       30   3.7   27.5
+                   compact  30  187850.8       30   2.3   27.5
+         minmax    bigM     30  266180.0       30   2.8    2.1
+                   compact  30  187890.8       30   2.2    2.1
+S3       cost      bigM     20 1076566.3       20 169.6  118.5
+                   compact  20  759517.8       20  38.1  118.5
+         minmax    bigM     20 1076726.3       20  18.6    2.7
+                   compact  20  759677.8       20  14.4    2.7
+
+=== E15: applicant welfare (mean over instances) ===
+                                                  n    cost  matched  mean_rank  first  total_rank
+scenario solution                                                                                 
+S1       MinSum algorithm (program-proposing)    29   9.172   80.828      1.472 71.048     217.517
+         Cost-optimal ILP (any optimum)          29   7.517   81.276      1.451 72.154     214.241
+         Cost-optimal, then minimum total rank   29   7.517   81.448      1.443 72.561     213.069
+         B1 flexible quotas (student-proposing)  29  10.448   81.276      1.457 71.729     214.690
+S2       MinSum algorithm (program-proposing)    30  34.233  322.000      1.490 71.575     895.533
+         Cost-optimal ILP (any optimum)          30  27.467  323.800      1.467 72.654     881.067
+         Cost-optimal, then minimum total rank   30  27.467  324.367      1.464 72.805     877.900
+         B1 flexible quotas (student-proposing)  30  37.567  322.933      1.487 71.744     890.833
+S3       MinSum algorithm (program-proposing)    20 149.700 1288.900      1.482 71.654    3574.600
+         Cost-optimal ILP (any optimum)          20 118.450 1302.000      1.455 72.920    3486.500
+         Cost-optimal, then minimum total rank   20 118.450 1306.800      1.448 73.204    3458.500
+         B1 flexible quotas (student-proposing)  20 149.650 1288.950      1.481 71.678    3573.350
+   lexicographic vs any cost optimum: total rank lower on 40, equal 39 of 79
+
+=== B6: multi-start TLS (10x the TLS evaluations) vs TLS ===
+S1 cost  : TLS 2.93  multi-start 2.93  tabu 10x 0.86  ILS 10x 2.93  (better than TLS on 0/29; starts 11.3)
+S1 minmax: TLS 0.03  multi-start 0.03  tabu 10x 0.07  ILS 10x 0.03  (better than TLS on 0/29; starts 10.1)
+S2 cost  : TLS 4.07  multi-start 4.07  tabu 10x 1.64  ILS 10x 3.97  (better than TLS on 0/30; starts 11.2)
+S2 minmax: TLS 0.20  multi-start 0.17  tabu 10x 0.10  ILS 10x 0.13  (better than TLS on 1/30; starts 8.8)
+S3 cost  : TLS 5.48  multi-start 5.48  tabu 10x 4.74  ILS 10x 5.43  (better than TLS on 0/20; starts 11.7)
+S3 minmax: TLS 0.30  multi-start 0.25  tabu 10x 0.30  ILS 10x 0.25  (better than TLS on 1/20; starts 8.6)
+S4 cost  : TLS 15.37  multi-start 15.37  tabu 10x 13.44  ILS 10x 15.37  (better than TLS on 0/10; starts 9.9)
+S4 minmax: TLS 0.50  multi-start 0.30  tabu 10x 0.50  ILS 10x 0.40  (better than TLS on 2/10; starts 11.7)

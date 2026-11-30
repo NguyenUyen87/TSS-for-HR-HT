@@ -1,0 +1,11 @@
+scenario,seed,objective,method,value,value_lowered,evals,feasible_frac,time_s,tls_value,tls_evals
+S4,7000,minmax,Q-LS (10x evals),3,3,86410,0.0015,421.22,3,8641
+S4,7000,minmax,Q-SA (1x evals),4,4,8641,0.0005,41.79,3,8641
+S4,7000,minmax,Q-SA (10x evals),4,4,86410,0.0006,443.48,3,8641
+S4,7000,minmax,Q-tabu (1x evals),4,4,8641,0.0015,53.3,3,8641
+S4,7000,minmax,Q-tabu (10x evals),3,3,86410,0.0014,496.32,3,8641
+S4,7000,cost,Q-LS (10x evals),560,560,288010,0.0016,1403.16,496,28801
+S4,7000,cost,Q-SA (1x evals),571,571,28801,0.0008,141.31,496,28801
+S4,7000,cost,Q-SA (10x evals),553,553,288010,0.0006,1393.06,496,28801
+S4,7000,cost,Q-tabu (1x evals),571,571,28801,0.0015,114.77,496,28801
+S4,7000,cost,Q-tabu (10x evals),555,555,288010,0.0015,1007.18,496,28801

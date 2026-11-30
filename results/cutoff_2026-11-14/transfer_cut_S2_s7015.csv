@@ -1,0 +1,26 @@
+scenario,seed,delta,capacity,matched,seats_added,seats_removed,programs_changed,max_change,orig_complaints,ilp_status,time_s
+S2,7015,1,309,309,4,4,8,1,99,Optimal/Optimal,0.5
+S2,7015,2,309,309,4,4,8,1,100,Optimal/Optimal,1.6
+S2,7015,3,309,309,4,4,6,3,61,Optimal/Optimal,9.1
+S2,7015,5,309,309,4,4,5,3,80,Optimal/Optimal,37.8
+S2,7015,inf,309,309,4,4,8,1,99,Optimal/Optimal,278.5
+S2,7016,1,310,310,5,5,10,1,115,Optimal/Optimal,0.5
+S2,7016,2,310,310,4,4,6,2,87,Optimal/Optimal,1.3
+S2,7016,3,310,310,4,4,6,2,76,Optimal/Optimal,6.7
+S2,7016,5,310,310,4,4,6,2,87,Optimal/Optimal,27.1
+S2,7016,inf,310,310,4,4,6,2,76,Optimal/Time limit reached,314.4
+S2,7017,1,309,309,4,4,8,1,94,Optimal/Optimal,0.5
+S2,7017,2,309,309,4,4,8,1,94,Optimal/Optimal,2.1
+S2,7017,3,309,309,4,4,8,1,94,Optimal/Optimal,11.7
+S2,7017,5,309,309,4,4,8,1,94,Optimal/Optimal,52.4
+S2,7017,inf,309,309,5,5,9,2,104,Optimal/Time limit reached,306.0
+S2,7018,1,311,311,6,6,12,1,114,Optimal/Optimal,0.4
+S2,7018,2,311,311,5,5,9,2,89,Optimal/Optimal,1.7
+S2,7018,3,311,311,5,5,9,2,89,Optimal/Optimal,9.4
+S2,7018,5,311,311,5,5,9,2,89,Optimal/Optimal,71.6
+S2,7018,inf,311,311,5,5,9,2,98,Optimal/Optimal,270.4
+S2,7019,1,307,,,,,,,Infeasible,0.1
+S2,7019,2,307,307,4,4,7,2,86,Optimal/Optimal,1.6
+S2,7019,3,307,307,4,4,7,2,86,Optimal/Optimal,3.2
+S2,7019,5,307,307,4,4,6,2,85,Optimal/Optimal,23.0
+S2,7019,inf,307,307,4,4,6,2,85,Optimal/Optimal,116.1

@@ -1,0 +1,41 @@
+scenario,seed,objective,method,value,status,bound,time_s,evals
+S3,7000,minmax,B1 flexible quotas (student-proposing),3,,,,1
+S3,7000,minmax,B3 greedy marginal,3,done,,7.07,4861
+S3,7000,minmax,B7 ILP cold start,3,Optimal,3.0,155.81,
+S3,7000,minmax,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.09,
+S3,7000,cost,B1 flexible quotas (student-proposing),178,,,,1
+S3,7000,cost,B3 greedy marginal,153,done,,7.28,4861
+S3,7000,cost,B7 ILP cold start,143,Optimal,143.0,99.93,
+S3,7000,cost,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.09,
+S3,7001,minmax,B1 flexible quotas (student-proposing),5,,,,1
+S3,7001,minmax,B3 greedy marginal,5,done,,6.56,3889
+S3,7001,minmax,B7 ILP cold start,3,Optimal,3.0,28.62,
+S3,7001,minmax,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.11,
+S3,7001,cost,B1 flexible quotas (student-proposing),168,,,,1
+S3,7001,cost,B3 greedy marginal,146,done,,6.27,3889
+S3,7001,cost,B7 ILP cold start,129,Optimal,129.0,23.63,
+S3,7001,cost,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.1,
+S3,7002,minmax,B1 flexible quotas (student-proposing),3,,,,1
+S3,7002,minmax,B3 greedy marginal,3,done,,5.79,3484
+S3,7002,minmax,B7 ILP cold start,2,Optimal,2.0,49.32,
+S3,7002,minmax,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.15,
+S3,7002,cost,B1 flexible quotas (student-proposing),124,,,,1
+S3,7002,cost,B3 greedy marginal,123,done,,5.69,3484
+S3,7002,cost,B7 ILP cold start,114,Optimal,113.99999999999997,44.81,
+S3,7002,cost,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.19,
+S3,7003,minmax,B1 flexible quotas (student-proposing),3,,,,1
+S3,7003,minmax,B3 greedy marginal,3,done,,9.05,5185
+S3,7003,minmax,B7 ILP cold start,3,Optimal,3.0,28.17,
+S3,7003,minmax,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.09,
+S3,7003,cost,B1 flexible quotas (student-proposing),204,,,,1
+S3,7003,cost,B3 greedy marginal,183,done,,7.27,5185
+S3,7003,cost,B7 ILP cold start,169,Optimal,169.0,22.83,
+S3,7003,cost,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.09,
+S3,7004,minmax,B1 flexible quotas (student-proposing),3,,,,1
+S3,7004,minmax,B3 greedy marginal,3,done,,5.18,3727
+S3,7004,minmax,B7 ILP cold start,3,Optimal,3.0,39.03,
+S3,7004,minmax,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.08,
+S3,7004,cost,B1 flexible quotas (student-proposing),151,,,,1
+S3,7004,cost,B3 greedy marginal,139,done,,5.08,3727
+S3,7004,cost,B7 ILP cold start,115,Optimal,114.99999999999982,63.45,
+S3,7004,cost,"B7 ILP cold, TLS time",,Time limit reached,-inf,0.09,

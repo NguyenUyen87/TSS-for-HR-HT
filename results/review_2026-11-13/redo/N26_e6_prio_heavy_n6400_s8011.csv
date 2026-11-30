@@ -1,0 +1,9 @@
+variant,seed,n,H,cap,T,offgrid,objective,method,value,lb,ilp_status,time_s,extra_pct
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,MinSum alg.,7,1,Time limit reached,0,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,TLS,5,1,Time limit reached,0.04,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,TLS-T,5,1,Time limit reached,0.05,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,ILP,5,1,Time limit reached,308.02,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,MinSum alg.,218,75,Time limit reached,0,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,TLS,184,75,Time limit reached,0.11,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,TLS-T,185,75,Time limit reached,0.1,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,ILP,184,75,Time limit reached,363.72,1.4787066246056781

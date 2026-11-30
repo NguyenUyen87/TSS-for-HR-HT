@@ -1,0 +1,11 @@
+scenario,seed,delta,capacity,matched,seats_added,seats_removed,programs_changed,max_change,orig_complaints,ilp_status,time_s
+S3,7018,1,1241,,,,,,,Infeasible,2.7
+S3,7018,2,1241,1241,14,14,24,2,325,Optimal/Optimal,200.3
+S3,7018,3,1241,1241,15,15,26,2,314,Optimal/Time limit reached,316.7
+S3,7018,5,1241,1241,17,17,26,3,303,Optimal/Time limit reached,320.6
+S3,7018,inf,1241,,,,,,,stage2:Time limit reached,505.4
+S3,7019,1,1243,1243,17,17,34,1,382,Optimal/Optimal,6.9
+S3,7019,2,1243,1243,16,16,28,2,347,Optimal/Optimal,200.8
+S3,7019,3,1243,1243,16,16,28,2,315,Optimal/Time limit reached,308.4
+S3,7019,5,1243,1243,18,18,32,4,397,Optimal/Time limit reached,345.7
+S3,7019,inf,1243,,,,,,,stage2:Time limit reached,432.7

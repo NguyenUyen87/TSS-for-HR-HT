@@ -1,0 +1,224 @@
+=== E1: S4, 30 instances without SSM ===
+-- minmax: ILP optimal on 30/30; LB range 2-4
+   MinSum alg.                 1.50 [  1.27,  1.77]  %LB=  3.3  time=     0.0
+   TLS                         0.50 [  0.33,  0.67]  %LB= 50.0  time=     0.2
+   TLS-T                       0.53 [  0.37,  0.70]  %LB= 46.7  time=     0.2
+   Greedy                      0.50 [  0.33,  0.67]  %LB= 50.0  time=     0.1
+   SA tuned (1x evals)         0.87 [  0.63,  1.10]  %LB= 30.0  time=    26.3
+   Tabu (1x evals)             0.50 [  0.33,  0.67]  %LB= 50.0  time=     0.9
+   SA tuned (10x evals)        0.80 [  0.57,  1.07]  %LB= 36.7  time=   294.8
+   Tabu (10x evals)            0.50 [  0.33,  0.67]  %LB= 50.0  time=    26.8
+   ILS (10x evals)             0.43 [  0.27,  0.60]  %LB= 56.7  time=     2.2
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0  time=   153.2
+-- cost: ILP optimal on 0/30; LB range 340-501
+   MinSum alg.                34.78 [ 32.59, 36.99]  %LB=  0.0  time=     0.0
+   TLS                        14.46 [ 13.19, 15.89]  %LB=  0.0  time=     1.2
+   TLS-T                      15.25 [ 13.86, 16.74]  %LB=  0.0  time=     1.0
+   Greedy                     16.91 [ 15.80, 18.14]  %LB=  0.0  time=     0.2
+   SA tuned (1x evals)        19.81 [ 17.54, 22.37]  %LB=  0.0  time=    46.3
+   Tabu (1x evals)            13.79 [ 12.66, 15.05]  %LB=  0.0  time=    11.9
+   SA tuned (10x evals)       19.30 [ 17.01, 21.90]  %LB=  0.0  time=   368.3
+   Tabu (10x evals)           12.94 [ 11.90, 14.10]  %LB=  0.0  time=   166.5
+   ILS (10x evals)            14.44 [ 13.17, 15.88]  %LB=  0.0  time=    12.2
+   ILP (warm, limit)          12.11 [ 10.50, 13.90]  %LB=  0.0  time=   920.8
+
+=== E10 (B2): quota-space search vs threshold-space search (same instances, same evaluation budgets) ===
+-- minmax S1 (29 inst.): mean excess to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)        0.10 (raw   0.10) feasible=  9.4%   | threshold TLS                       0.03
+   Q-SA (1x evals)         0.14 (raw   0.14) feasible=  7.7%   | threshold SA tuned (1x evals)       0.14
+   Q-SA (10x evals)        0.07 (raw   0.07) feasible=  6.9%   | threshold SA tuned (10x evals)      0.03
+   Q-tabu (1x evals)       0.10 (raw   0.10) feasible=  9.8%   | threshold Tabu (1x evals)           0.07
+   Q-tabu (10x evals)      0.07 (raw   0.07) feasible=  9.7%   | threshold Tabu (10x evals)          0.07
+-- minmax S2 (30 inst.): mean excess to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)        0.47 (raw   0.47) feasible=  2.2%   | threshold TLS                       0.20
+   Q-SA (1x evals)         0.53 (raw   0.53) feasible=  1.5%   | threshold SA tuned (1x evals)       0.43
+   Q-SA (10x evals)        0.43 (raw   0.43) feasible=  1.3%   | threshold SA tuned (10x evals)      0.40
+   Q-tabu (1x evals)       0.50 (raw   0.50) feasible=  2.0%   | threshold Tabu (1x evals)           0.20
+   Q-tabu (10x evals)      0.47 (raw   0.47) feasible=  2.2%   | threshold Tabu (10x evals)          0.10
+-- minmax S3 (20 inst.): mean excess to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)        0.65 (raw   0.65) feasible=  0.6%   | threshold TLS                       0.30
+   Q-SA (1x evals)         0.85 (raw   0.85) feasible=  0.4%   | threshold SA tuned (1x evals)       0.75
+   Q-SA (10x evals)        0.75 (raw   0.75) feasible=  0.3%   | threshold SA tuned (10x evals)      0.70
+   Q-tabu (1x evals)       0.80 (raw   0.80) feasible=  0.7%   | threshold Tabu (1x evals)           0.35
+   Q-tabu (10x evals)      0.60 (raw   0.60) feasible=  0.6%   | threshold Tabu (10x evals)          0.30
+-- minmax S4 (30 inst.): mean excess to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)        1.27 (raw   1.27) feasible=  0.1%   | threshold TLS                       0.50
+   Q-SA (1x evals)         1.47 (raw   1.47) feasible=  0.1%   | threshold SA tuned (1x evals)       0.87
+   Q-SA (10x evals)        1.20 (raw   1.20) feasible=  0.1%   | threshold SA tuned (10x evals)      0.80
+   Q-tabu (1x evals)       1.47 (raw   1.47) feasible=  0.1%   | threshold Tabu (1x evals)           0.50
+   Q-tabu (10x evals)      1.33 (raw   1.33) feasible=  0.1%   | threshold Tabu (10x evals)          0.50
+-- cost S1 (29 inst.): mean gap % to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)       20.50 (raw  20.50) feasible=  9.8%   | threshold TLS                       2.93
+   Q-SA (1x evals)        26.54 (raw  26.54) feasible=  7.4%   | threshold SA tuned (1x evals)      16.46
+   Q-SA (10x evals)       19.93 (raw  19.93) feasible=  7.1%   | threshold SA tuned (10x evals)      5.51
+   Q-tabu (1x evals)      20.50 (raw  20.50) feasible=  9.6%   | threshold Tabu (1x evals)          10.21
+   Q-tabu (10x evals)     19.93 (raw  19.93) feasible= 10.3%   | threshold Tabu (10x evals)          0.86
+-- cost S2 (30 inst.): mean gap % to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)       14.07 (raw  14.07) feasible=  2.3%   | threshold TLS                       4.07
+   Q-SA (1x evals)        18.12 (raw  18.12) feasible=  1.5%   | threshold SA tuned (1x evals)      16.38
+   Q-SA (10x evals)       13.90 (raw  13.90) feasible=  1.2%   | threshold SA tuned (10x evals)      3.91
+   Q-tabu (1x evals)      16.15 (raw  16.15) feasible=  2.5%   | threshold Tabu (1x evals)           5.40
+   Q-tabu (10x evals)     14.05 (raw  14.05) feasible=  2.2%   | threshold Tabu (10x evals)          1.64
+-- cost S3 (20 inst.): mean gap % to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)       17.41 (raw  17.41) feasible=  0.6%   | threshold TLS                       5.48
+   Q-SA (1x evals)        22.82 (raw  22.82) feasible=  0.3%   | threshold SA tuned (1x evals)      19.08
+   Q-SA (10x evals)       17.17 (raw  17.17) feasible=  0.3%   | threshold SA tuned (10x evals)      8.43
+   Q-tabu (1x evals)      22.16 (raw  22.16) feasible=  0.7%   | threshold Tabu (1x evals)           5.72
+   Q-tabu (10x evals)     17.17 (raw  17.17) feasible=  0.6%   | threshold Tabu (10x evals)          4.74
+-- cost S4 (30 inst.): mean gap % to LB; feasible share of evaluated neighbours
+   Q-LS (10x evals)       29.52 (raw  29.52) feasible=  0.1%   | threshold TLS                      14.46
+   Q-SA (1x evals)        31.77 (raw  31.77) feasible=  0.1%   | threshold SA tuned (1x evals)      19.81
+   Q-SA (10x evals)       25.62 (raw  25.62) feasible=  0.1%   | threshold SA tuned (10x evals)     19.30
+   Q-tabu (1x evals)      32.61 (raw  32.61) feasible=  0.1%   | threshold Tabu (1x evals)          13.79
+   Q-tabu (10x evals)     25.66 (raw  25.66) feasible=  0.1%   | threshold Tabu (10x evals)         12.94
+
+-- paired: threshold space vs quota space (same method, same budget), Holm within objective
+objective            threshold              quota  thr_better  ties  quota_better  p_wilcoxon   p_sign  p_wilcoxon_holm  p_sign_holm
+   minmax                  TLS   Q-LS (10x evals)          37    71             1      0.0001 2.84e-10           0.0005     1.14e-09
+   minmax  SA tuned (1x evals)    Q-SA (1x evals)          16    90             3      0.0013  0.00443           0.0026      0.00885
+   minmax SA tuned (10x evals)   Q-SA (10x evals)          15    86             8      0.0312     0.21           0.0312         0.21
+   minmax      Tabu (1x evals)  Q-tabu (1x evals)          41    67             1      0.0001 1.96e-11           0.0005     9.78e-11
+   minmax     Tabu (10x evals) Q-tabu (10x evals)          37    70             2      0.0001 2.84e-09           0.0005     8.52e-09
+     cost                  TLS   Q-LS (10x evals)          77    30             2      0.0001 1.05e-20           0.0005     4.18e-20
+     cost  SA tuned (1x evals)    Q-SA (1x evals)          51    37            21      0.0001 0.000535           0.0005     0.000535
+     cost SA tuned (10x evals)   Q-SA (10x evals)          64    30            15      0.0001  2.3e-08           0.0005     4.61e-08
+     cost      Tabu (1x evals)  Q-tabu (1x evals)          75    29             5      0.0001 4.25e-17           0.0005     1.28e-16
+     cost     Tabu (10x evals) Q-tabu (10x evals)          80    28             1      0.0001 6.78e-23           0.0005     3.39e-22
+
+=== E11: B1 flexible quotas, B3 greedy marginal, B7 ILP cold / ILP with TLS time / CP-SAT ===
+-- minmax S1
+   B1 flexible quotas (student-proposing)      0.34  found= 29/29  proven opt=  0  time=    nan
+   B3 greedy marginal                          0.07  found= 29/29  proven opt=  0  time=    0.0
+   B7 ILP cold start                           0.00  found= 29/29  proven opt= 29  time=    0.4
+   B7 ILP cold, TLS time                        nan  found=  0/29  proven opt=  0  time=    0.1
+   B7 CP-SAT (1 worker)                        0.00  found= 29/29  proven opt= 29  time=    0.1
+   [ref] TLS                                   0.03
+   [ref] Tabu (10x evals)                      0.07
+   [ref] ILP (warm, limit)                     0.00
+-- minmax S2
+   B1 flexible quotas (student-proposing)      0.80  found= 30/30  proven opt=  0  time=    nan
+   B3 greedy marginal                          0.37  found= 30/30  proven opt=  0  time=    0.1
+   B7 ILP cold start                           0.00  found= 30/30  proven opt= 30  time=    2.7
+   B7 ILP cold, TLS time                        nan  found=  0/30  proven opt=  0  time=    0.1
+   B7 CP-SAT (1 worker)                        0.00  found= 30/30  proven opt= 30  time=    1.8
+   [ref] TLS                                   0.20
+   [ref] Tabu (10x evals)                      0.10
+   [ref] ILP (warm, limit)                     0.00
+-- minmax S3
+   B1 flexible quotas (student-proposing)      0.90  found= 20/20  proven opt=  0  time=    nan
+   B3 greedy marginal                          0.65  found= 20/20  proven opt=  0  time=    5.7
+   B7 ILP cold start                           0.00  found= 20/20  proven opt= 20  time=   40.8
+   B7 ILP cold, TLS time                        nan  found=  0/20  proven opt=  0  time=    0.1
+   B7 CP-SAT (1 worker)                        0.00  found= 20/20  proven opt= 20  time=   14.2
+   [ref] TLS                                   0.30
+   [ref] Tabu (10x evals)                      0.30
+   [ref] ILP (warm, limit)                     0.00
+-- minmax S4
+   B1 flexible quotas (student-proposing)      1.40  found= 10/10  proven opt=  0  time=    nan
+   B3 greedy marginal                          1.10  found= 10/10  proven opt=  0  time=  357.9
+   B7 ILP cold start                           8.70  found= 10/10  proven opt=  6  time=  582.6
+   B7 ILP cold, TLS time                        nan  found=  0/10  proven opt=  0  time=    0.4
+   B7 CP-SAT (1 worker)                        0.00  found= 10/10  proven opt= 10  time=  451.9
+   [ref] TLS                                   0.50
+   [ref] Tabu (10x evals)                      0.50
+   [ref] ILP (warm, limit)                     0.00
+-- cost S1
+   B1 flexible quotas (student-proposing)     89.24  found= 29/29  proven opt=  0  time=    nan
+   B3 greedy marginal                          3.83  found= 29/29  proven opt=  0  time=    0.0
+   B7 ILP cold start                           0.00  found= 29/29  proven opt= 29  time=    0.4
+   B7 ILP cold, TLS time                        nan  found=  0/29  proven opt=  0  time=    0.1
+   B7 CP-SAT (1 worker)                        0.00  found= 29/29  proven opt= 29  time=    0.1
+   [ref] TLS                                   2.93
+   [ref] Tabu (10x evals)                      0.86
+   [ref] ILP (warm, limit)                     0.00
+-- cost S2
+   B1 flexible quotas (student-proposing)     41.72  found= 30/30  proven opt=  0  time=    nan
+   B3 greedy marginal                         10.08  found= 30/30  proven opt=  0  time=    0.1
+   B7 ILP cold start                           0.00  found= 30/30  proven opt= 30  time=    2.7
+   B7 ILP cold, TLS time                        nan  found=  0/30  proven opt=  0  time=    0.1
+   B7 CP-SAT (1 worker)                        0.00  found= 30/30  proven opt= 30  time=    2.3
+   [ref] TLS                                   4.07
+   [ref] Tabu (10x evals)                      1.64
+   [ref] ILP (warm, limit)                     0.00
+-- cost S3
+   B1 flexible quotas (student-proposing)     27.29  found= 20/20  proven opt=  0  time=    nan
+   B3 greedy marginal                         13.08  found= 20/20  proven opt=  0  time=    5.6
+   B7 ILP cold start                           0.00  found= 20/20  proven opt= 20  time=   52.8
+   B7 ILP cold, TLS time                        nan  found=  0/20  proven opt=  0  time=    0.1
+   B7 CP-SAT (1 worker)                        2.56  found= 20/20  proven opt=  1  time=  884.9
+   [ref] TLS                                   5.48
+   [ref] Tabu (10x evals)                      4.74
+   [ref] ILP (warm, limit)                     0.00
+-- cost S4
+   B1 flexible quotas (student-proposing)     35.74  found= 10/10  proven opt=  0  time=    nan
+   B3 greedy marginal                         22.04  found= 10/10  proven opt=  0  time=  388.6
+   B7 ILP cold start                        1497.67  found= 10/10  proven opt=  0  time=  913.5
+   B7 ILP cold, TLS time                        nan  found=  0/10  proven opt=  0  time=    2.0
+   B7 CP-SAT (1 worker)                      215.25  found= 10/10  proven opt=  0  time=  900.2
+   [ref] TLS                                  15.37
+   [ref] Tabu (10x evals)                     13.44
+   [ref] ILP (warm, limit)                    13.33
+
+=== E14 / F1 / F3 / F4: fixed or budgeted capacity (means over seeds) ===
+-- S1: 30 seeds, capacity 77.7, MinSum extra k = 3.17
+                                          matched  extra  unfair   n  optimal
+method                         param                                         
+STB lottery                    -            77.70   0.00    3.47  30        0
+F1 STB + SIC                   -            77.70   0.00    3.90  30        0
+F4 hybrid rule                 delta=0.0    77.70   0.00    3.40  30        0
+                               delta=1.0    79.70   2.00    1.43  30        0
+                               delta=2.0    80.87   3.17    0.40  30        0
+                               delta=3.0    81.00   3.30    0.27  30        0
+                               delta=5.0    81.20   3.50    0.00  30        0
+                               delta=inf    81.20   3.50    0.00  30        0
+Strong stability, MinSum seats -            80.73   3.03    0.00  30        0
+F3/E14 min-unfair ILP          B=0.0k       77.69   0.00    2.69  29       29
+                               B=0.25k      78.72   1.00    2.00  18       18
+                               B=0.5k       79.11   1.56    1.28  18       18
+                               B=0.75k      80.50   2.78    1.00  18       18
+                               B=1.0k       80.83   3.14    0.00  29       29
+   unfair, 2026 rule (hybrid delta=0) vs STB: lower 4, equal 21, higher 5; mean 3.40 vs 3.47; p(Wilcoxon)=0.73, p(sign)=1
+   unfair, STB + SIC (F1) vs STB: lower 3, equal 18, higher 9; mean 3.90 vs 3.47; p(Wilcoxon)=0.267, p(sign)=0.146
+   unfair, min-unfair ILP, B=0 (F3) vs STB: lower 15, equal 14, higher 0; mean 2.69 vs 3.47; p(Wilcoxon)=0.0001, p(sign)=6.1e-05
+-- S2: 30 seeds, capacity 310.0, MinSum extra k = 11.97
+                                          matched  extra  unfair   n  optimal
+method                         param                                         
+STB lottery                    -           310.03   0.00   11.73  30        0
+F1 STB + SIC                   -           310.03   0.00   12.30  30        0
+F4 hybrid rule                 delta=0.0   310.03   0.00   11.47  30        0
+                               delta=1.0   315.77   5.73    6.07  30        0
+                               delta=2.0   320.53  10.50    2.07  30        0
+                               delta=3.0   321.73  11.70    1.07  30        0
+                               delta=5.0   322.77  12.73    0.20  30        0
+                               delta=inf   322.93  12.90    0.00  30        0
+Strong stability, MinSum seats -           322.00  11.97    0.00  30        0
+F3/E14 min-unfair ILP          B=0.0k      310.03   0.00    7.70  30       30
+                               B=0.25k     313.10   3.07    4.80  30       30
+                               B=0.5k      316.10   6.07    2.73  30       30
+                               B=0.75k     318.93   8.90    1.40  30       30
+                               B=1.0k      322.00  11.97    0.00  30       30
+   unfair, 2026 rule (hybrid delta=0) vs STB: lower 16, equal 2, higher 12; mean 11.47 vs 11.73; p(Wilcoxon)=0.713, p(sign)=0.572
+   unfair, STB + SIC (F1) vs STB: lower 4, equal 18, higher 8; mean 12.30 vs 11.73; p(Wilcoxon)=0.232, p(sign)=0.388
+   unfair, min-unfair ILP, B=0 (F3) vs STB: lower 29, equal 1, higher 0; mean 7.70 vs 11.73; p(Wilcoxon)=0.0001, p(sign)=3.73e-09
+-- E6: 5 seeds, capacity 5070.8, MinSum extra k = 59.60
+                                          matched  extra  unfair  n  optimal
+method                         param                                        
+STB lottery                    -          5070.80   0.00   63.00  5        0
+F1 STB + SIC                   -          5070.80   0.00   66.20  5        0
+F4 hybrid rule                 delta=0.0  5070.80   0.00   59.80  5        0
+                               delta=1.0  5096.00  25.20   35.80  5        0
+                               delta=2.0  5107.80  37.00   21.60  5        0
+                               delta=3.0  5119.20  48.40   12.40  5        0
+                               delta=5.0  5123.00  52.20    7.00  5        0
+                               delta=inf  5134.40  63.60    0.00  5        0
+Strong stability, MinSum seats -          5130.40  59.60    0.00  5        0
+F3/E14 min-unfair ILP          B=0.0k         NaN    NaN     NaN  5        0
+                               B=0.25k        NaN    NaN     NaN  5        0
+                               B=0.5k         NaN    NaN     NaN  5        0
+                               B=0.75k        NaN    NaN     NaN  5        0
+                               B=1.0k         NaN    NaN     NaN  5        0
+   unfair, 2026 rule (hybrid delta=0) vs STB: lower 3, equal 0, higher 2; mean 59.80 vs 63.00; p(Wilcoxon)=0.625, p(sign)=1
+   unfair, STB + SIC (F1) vs STB: lower 1, equal 2, higher 2; mean 66.20 vs 63.00; p(Wilcoxon)=0.5, p(sign)=1
+   unfair, min-unfair ILP, B=0 (F3) vs STB: lower 0, equal 0, higher 0; mean nan vs 63.00; p(Wilcoxon)=1, p(sign)=1
+
+wrote perf_profiles.pdf

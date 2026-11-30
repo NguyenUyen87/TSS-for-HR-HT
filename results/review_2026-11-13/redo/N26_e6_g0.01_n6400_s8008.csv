@@ -1,0 +1,9 @@
+variant,seed,n,H,cap,T,offgrid,objective,method,value,lb,ilp_status,time_s,extra_pct
+g0.01,8008,6400,100,5069,22,0.6553,minmax,MinSum alg.,7,1,Time limit reached,0,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,minmax,TLS,4,1,Time limit reached,0.04,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,minmax,TLS-T,4,1,Time limit reached,0.03,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,minmax,ILP,4,1,Time limit reached,331.27,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,cost,MinSum alg.,136,47,Time limit reached,0,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,cost,TLS,112,47,Time limit reached,0.05,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,cost,TLS-T,113,47,Time limit reached,0.06,0.9272045768396133
+g0.01,8008,6400,100,5069,22,0.6553,cost,ILP,112,47,Time limit reached,324.11,0.9272045768396133

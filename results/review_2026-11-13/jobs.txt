@@ -1,0 +1,37 @@
+exp transfer S3 5 300 7000
+exp transfer S3 5 300 7005
+exp transfer S3 5 300 7010
+exp transfer S3 5 300 7015
+e3 transfer_e6 8000 600
+e3 transfer_e6 8001 600
+e3 transfer_e6 8002 600
+e3 transfer_e6 8003 600
+e3 transfer_e6 8004 600
+nat rule2026 5 300 6400 100 8005
+nat rule2026 5 300 6400 100 8010
+nat rule2026 5 300 6400 100 8015
+nat prio_heavy 5 300 6400 100 8005
+nat prio_heavy 5 300 6400 100 8010
+nat prio_heavy 5 300 6400 100 8015
+nat g0.01 5 300 6400 100 8005
+nat g0.01 5 300 6400 100 8010
+nat g0.01 5 300 6400 100 8015
+nat g0.25 5 300 6400 100 8005
+nat g0.25 5 300 6400 100 8010
+nat g0.25 5 300 6400 100 8015
+e3 costsens S3 7000 5 01 ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7000 5 prestige ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7005 5 01 ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7005 5 prestige ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7010 5 01 ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7010 5 prestige ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7015 5 01 ../../results/review_2026-11-13/tuned.json
+e3 costsens S3 7015 5 prestige ../../results/review_2026-11-13/tuned.json
+e3 costsens S2 7000 30 01 ../../results/review_2026-11-13/tuned.json
+e3 costsens S2 7000 30 prestige ../../results/review_2026-11-13/tuned.json
+e3 e14lite 8000 10
+e3 e14lite 8010 10
+e3 manip 0 100
+e3 manip 100 100
+e3 manip 200 100
+e3 manip 300 100

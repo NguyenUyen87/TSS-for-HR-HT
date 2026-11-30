@@ -1,0 +1,121 @@
+scenario,seed,cost_model,method,value,total_increase,lb,ilp_status,time_s
+S2,7000,01,MinSum algorithm,7,10,0,Optimal,0.0
+S2,7000,01,TLS,2,13,0,Optimal,0.0
+S2,7000,01,Tabu (10x evals),1,13,0,Optimal,0.15
+S2,7000,01,"ILP (warm, limit)",0,57,0,Optimal,2.79
+S2,7001,01,MinSum algorithm,10,14,1,Optimal,0.0
+S2,7001,01,TLS,3,22,1,Optimal,0.0
+S2,7001,01,Tabu (10x evals),3,23,1,Optimal,0.21
+S2,7001,01,"ILP (warm, limit)",1,33,1,Optimal,5.32
+S2,7002,01,MinSum algorithm,4,4,1,Optimal,0.0
+S2,7002,01,TLS,1,7,1,Optimal,0.0
+S2,7002,01,Tabu (10x evals),1,7,1,Optimal,0.17
+S2,7002,01,"ILP (warm, limit)",1,7,1,Optimal,2.57
+S2,7003,01,MinSum algorithm,9,14,0,Optimal,0.0
+S2,7003,01,TLS,2,15,0,Optimal,0.0
+S2,7003,01,Tabu (10x evals),1,19,0,Optimal,0.23
+S2,7003,01,"ILP (warm, limit)",0,29,0,Optimal,2.28
+S2,7004,01,MinSum algorithm,7,12,0,Optimal,0.0
+S2,7004,01,TLS,3,16,0,Optimal,0.0
+S2,7004,01,Tabu (10x evals),3,18,0,Optimal,0.2
+S2,7004,01,"ILP (warm, limit)",0,37,0,Optimal,2.95
+S2,7005,01,MinSum algorithm,11,16,0,Optimal,0.0
+S2,7005,01,TLS,9,16,0,Optimal,0.0
+S2,7005,01,Tabu (10x evals),4,24,0,Optimal,0.08
+S2,7005,01,"ILP (warm, limit)",0,50,0,Optimal,5.67
+S2,7006,01,MinSum algorithm,4,7,1,Optimal,0.0
+S2,7006,01,TLS,2,8,1,Optimal,0.0
+S2,7006,01,Tabu (10x evals),2,10,1,Optimal,0.13
+S2,7006,01,"ILP (warm, limit)",1,11,1,Optimal,3.11
+S2,7007,01,MinSum algorithm,2,7,0,Optimal,0.0
+S2,7007,01,TLS,1,7,0,Optimal,0.0
+S2,7007,01,Tabu (10x evals),0,14,0,Optimal,0.09
+S2,7007,01,"ILP (warm, limit)",0,26,0,Optimal,3.24
+S2,7008,01,MinSum algorithm,5,12,0,Optimal,0.0
+S2,7008,01,TLS,3,13,0,Optimal,0.0
+S2,7008,01,Tabu (10x evals),2,19,0,Optimal,0.1
+S2,7008,01,"ILP (warm, limit)",0,38,0,Optimal,3.51
+S2,7009,01,MinSum algorithm,5,12,0,Optimal,0.0
+S2,7009,01,TLS,3,14,0,Optimal,0.0
+S2,7009,01,Tabu (10x evals),2,16,0,Optimal,0.13
+S2,7009,01,"ILP (warm, limit)",0,39,0,Optimal,4.06
+S2,7010,01,MinSum algorithm,6,9,2,Optimal,0.0
+S2,7010,01,TLS,5,12,2,Optimal,0.0
+S2,7010,01,Tabu (10x evals),5,12,2,Optimal,0.06
+S2,7010,01,"ILP (warm, limit)",2,34,2,Optimal,2.41
+S2,7011,01,MinSum algorithm,13,15,2,Optimal,0.0
+S2,7011,01,TLS,8,18,2,Optimal,0.0
+S2,7011,01,Tabu (10x evals),3,23,2,Optimal,0.23
+S2,7011,01,"ILP (warm, limit)",2,65,2,Optimal,2.88
+S2,7012,01,MinSum algorithm,5,7,0,Optimal,0.0
+S2,7012,01,TLS,3,13,0,Optimal,0.0
+S2,7012,01,Tabu (10x evals),3,12,0,Optimal,0.09
+S2,7012,01,"ILP (warm, limit)",0,47,0,Optimal,3.06
+S2,7013,01,MinSum algorithm,6,14,0,Optimal,0.0
+S2,7013,01,TLS,4,16,0,Optimal,0.0
+S2,7013,01,Tabu (10x evals),2,17,0,Optimal,0.11
+S2,7013,01,"ILP (warm, limit)",0,23,0,Optimal,3.06
+S2,7014,01,MinSum algorithm,3,16,0,Optimal,0.0
+S2,7014,01,TLS,1,18,0,Optimal,0.0
+S2,7014,01,Tabu (10x evals),1,19,0,Optimal,0.12
+S2,7014,01,"ILP (warm, limit)",0,73,0,Optimal,2.11
+S2,7015,01,MinSum algorithm,8,10,8,Optimal,0.0
+S2,7015,01,TLS,8,10,8,Optimal,0.0
+S2,7015,01,Tabu (10x evals),8,10,8,Optimal,0.03
+S2,7015,01,"ILP (warm, limit)",8,10,8,Optimal,3.15
+S2,7016,01,MinSum algorithm,10,11,6,Optimal,0.0
+S2,7016,01,TLS,6,16,6,Optimal,0.0
+S2,7016,01,Tabu (10x evals),6,16,6,Optimal,0.14
+S2,7016,01,"ILP (warm, limit)",6,18,6,Optimal,8.92
+S2,7017,01,MinSum algorithm,6,10,0,Optimal,0.0
+S2,7017,01,TLS,2,14,0,Optimal,0.0
+S2,7017,01,Tabu (10x evals),1,19,0,Optimal,0.23
+S2,7017,01,"ILP (warm, limit)",0,21,0,Optimal,2.98
+S2,7018,01,MinSum algorithm,6,11,0,Optimal,0.0
+S2,7018,01,TLS,4,13,0,Optimal,0.0
+S2,7018,01,Tabu (10x evals),4,13,0,Optimal,0.09
+S2,7018,01,"ILP (warm, limit)",0,46,0,Optimal,4.1
+S2,7019,01,MinSum algorithm,12,20,0,Optimal,0.0
+S2,7019,01,TLS,6,24,0,Optimal,0.0
+S2,7019,01,Tabu (10x evals),3,33,0,Optimal,0.27
+S2,7019,01,"ILP (warm, limit)",0,60,0,Optimal,2.55
+S2,7020,01,MinSum algorithm,7,14,0,Optimal,0.0
+S2,7020,01,TLS,4,16,0,Optimal,0.0
+S2,7020,01,Tabu (10x evals),3,17,0,Optimal,0.11
+S2,7020,01,"ILP (warm, limit)",0,45,0,Optimal,3.91
+S2,7021,01,MinSum algorithm,6,9,2,Optimal,0.0
+S2,7021,01,TLS,4,14,2,Optimal,0.0
+S2,7021,01,Tabu (10x evals),4,14,2,Optimal,0.12
+S2,7021,01,"ILP (warm, limit)",2,39,2,Optimal,3.04
+S2,7022,01,MinSum algorithm,14,20,1,Optimal,0.0
+S2,7022,01,TLS,7,22,1,Optimal,0.0
+S2,7022,01,Tabu (10x evals),6,24,1,Optimal,0.13
+S2,7022,01,"ILP (warm, limit)",1,74,1,Optimal,3.32
+S2,7023,01,MinSum algorithm,8,14,2,Optimal,0.0
+S2,7023,01,TLS,5,15,2,Optimal,0.0
+S2,7023,01,Tabu (10x evals),3,17,2,Optimal,0.11
+S2,7023,01,"ILP (warm, limit)",2,30,2,Optimal,3.44
+S2,7024,01,MinSum algorithm,5,9,0,Optimal,0.0
+S2,7024,01,TLS,1,16,0,Optimal,0.0
+S2,7024,01,Tabu (10x evals),1,15,0,Optimal,0.16
+S2,7024,01,"ILP (warm, limit)",0,27,0,Optimal,2.61
+S2,7025,01,MinSum algorithm,3,19,0,Optimal,0.0
+S2,7025,01,TLS,1,19,0,Optimal,0.0
+S2,7025,01,Tabu (10x evals),1,19,0,Optimal,0.11
+S2,7025,01,"ILP (warm, limit)",0,58,0,Optimal,1.99
+S2,7026,01,MinSum algorithm,6,11,1,Optimal,0.0
+S2,7026,01,TLS,4,14,1,Optimal,0.0
+S2,7026,01,Tabu (10x evals),3,13,1,Optimal,0.09
+S2,7026,01,"ILP (warm, limit)",1,24,1,Optimal,2.48
+S2,7027,01,MinSum algorithm,6,9,1,Optimal,0.0
+S2,7027,01,TLS,3,9,1,Optimal,0.0
+S2,7027,01,Tabu (10x evals),3,9,1,Optimal,0.09
+S2,7027,01,"ILP (warm, limit)",1,57,1,Optimal,2.81
+S2,7028,01,MinSum algorithm,3,8,0,Optimal,0.0
+S2,7028,01,TLS,2,8,0,Optimal,0.0
+S2,7028,01,Tabu (10x evals),2,8,0,Optimal,0.06
+S2,7028,01,"ILP (warm, limit)",0,34,0,Optimal,3.25
+S2,7029,01,MinSum algorithm,14,15,4,Optimal,0.0
+S2,7029,01,TLS,8,19,4,Optimal,0.0
+S2,7029,01,Tabu (10x evals),6,31,4,Optimal,0.14
+S2,7029,01,"ILP (warm, limit)",4,45,4,Optimal,3.16

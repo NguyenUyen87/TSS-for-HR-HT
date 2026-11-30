@@ -1,0 +1,21 @@
+scenario,seed,cost_model,method,value,total_increase,lb,ilp_status,time_s
+S3,7000,prestige,MinSum algorithm,175,60,149,Optimal,0.0
+S3,7000,prestige,TLS,155,62,149,Optimal,0.04
+S3,7000,prestige,Tabu (10x evals),156,63,149,Optimal,5.74
+S3,7000,prestige,"ILP (warm, limit)",149,66,149,Optimal,28.04
+S3,7001,prestige,MinSum algorithm,151,48,121,Optimal,0.0
+S3,7001,prestige,TLS,124,48,121,Optimal,0.04
+S3,7001,prestige,Tabu (10x evals),124,48,121,Optimal,4.29
+S3,7001,prestige,"ILP (warm, limit)",121,52,121,Optimal,14.39
+S3,7002,prestige,MinSum algorithm,139,43,129,Optimal,0.0
+S3,7002,prestige,TLS,130,43,129,Optimal,0.02
+S3,7002,prestige,Tabu (10x evals),129,43,129,Optimal,1.45
+S3,7002,prestige,"ILP (warm, limit)",129,54,129,Optimal,21.01
+S3,7003,prestige,MinSum algorithm,198,64,165,Optimal,0.0
+S3,7003,prestige,TLS,168,70,165,Optimal,0.04
+S3,7003,prestige,Tabu (10x evals),169,70,165,Optimal,4.7
+S3,7003,prestige,"ILP (warm, limit)",165,76,165,Optimal,15.49
+S3,7004,prestige,MinSum algorithm,155,46,126,Optimal,0.0
+S3,7004,prestige,TLS,140,47,126,Optimal,0.02
+S3,7004,prestige,Tabu (10x evals),140,47,126,Optimal,2.11
+S3,7004,prestige,"ILP (warm, limit)",126,65,126,Optimal,53.17

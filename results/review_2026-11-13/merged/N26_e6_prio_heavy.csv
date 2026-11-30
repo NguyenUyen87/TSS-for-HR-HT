@@ -1,0 +1,161 @@
+variant,seed,n,H,cap,T,offgrid,objective,method,value,lb,ilp_status,time_s,extra_pct
+prio_heavy,8000,6400,100,5073,27,0.1331,minmax,MinSum alg.,4,1,Time limit reached,0.0,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,minmax,TLS,2,1,Time limit reached,0.05,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,minmax,TLS-T,2,1,Time limit reached,0.05,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,minmax,ILP,2,1,Time limit reached,330.89,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,cost,MinSum alg.,131,47,Time limit reached,0.0,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,cost,TLS,95,47,Time limit reached,0.11,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,cost,TLS-T,95,47,Time limit reached,0.09,0.9264734870885077
+prio_heavy,8000,6400,100,5073,27,0.1331,cost,ILP,95,47,Time limit reached,336.03,0.9264734870885077
+prio_heavy,8001,6400,100,5068,24,0.1296,minmax,MinSum alg.,7,1,Time limit reached,0.0,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,minmax,TLS,5,1,Time limit reached,0.04,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,minmax,TLS-T,5,1,Time limit reached,0.04,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,minmax,ILP,5,1,Time limit reached,316.19,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,cost,MinSum alg.,215,80,Time limit reached,0.0,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,cost,TLS,188,80,Time limit reached,0.08,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,cost,TLS-T,188,80,Time limit reached,0.08,1.5785319652722967
+prio_heavy,8001,6400,100,5068,24,0.1296,cost,ILP,188,80,Time limit reached,330.48,1.5785319652722967
+prio_heavy,8002,6400,100,5067,27,0.1265,minmax,MinSum alg.,3,1,Time limit reached,0.0,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,minmax,TLS,2,1,Time limit reached,0.04,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,minmax,TLS-T,2,1,Time limit reached,0.05,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,minmax,ILP,2,1,Time limit reached,304.65,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,cost,MinSum alg.,153,52,Time limit reached,0.0,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,cost,TLS,121,52,Time limit reached,0.1,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,cost,TLS-T,121,52,Time limit reached,0.08,1.026248273139925
+prio_heavy,8002,6400,100,5067,27,0.1265,cost,ILP,121,52,Time limit reached,330.88,1.026248273139925
+prio_heavy,8003,6400,100,5073,27,0.1285,minmax,MinSum alg.,4,1,Time limit reached,0.0,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,minmax,TLS,4,1,Time limit reached,0.02,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,minmax,TLS-T,4,1,Time limit reached,0.03,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,minmax,ILP,4,1,Time limit reached,342.01,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,cost,MinSum alg.,165,46,Time limit reached,0.0,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,cost,TLS,143,46,Time limit reached,0.1,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,cost,TLS-T,143,46,Time limit reached,0.1,0.9067612852355608
+prio_heavy,8003,6400,100,5073,27,0.1285,cost,ILP,143,46,Time limit reached,411.31,0.9067612852355608
+prio_heavy,8004,6400,100,5073,25,0.1287,minmax,MinSum alg.,9,1,Time limit reached,0.0,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,minmax,TLS,4,1,Time limit reached,0.14,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,minmax,TLS-T,4,1,Time limit reached,0.14,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,minmax,ILP,4,1,Time limit reached,302.31,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,cost,MinSum alg.,193,60,Time limit reached,0.0,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,cost,TLS,170,60,Time limit reached,0.09,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,cost,TLS-T,170,60,Time limit reached,0.08,1.1827321111768185
+prio_heavy,8004,6400,100,5073,25,0.1287,cost,ILP,170,60,Time limit reached,301.9,1.1827321111768185
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,MinSum alg.,5,1,Time limit reached,0.0,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,TLS,4,1,Time limit reached,0.04,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,TLS-T,4,1,Time limit reached,0.04,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,minmax,ILP,4,1,Time limit reached,339.8,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,MinSum alg.,187,61,Time limit reached,0.0,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,TLS,140,61,Time limit reached,0.09,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,TLS-T,140,61,Time limit reached,0.09,1.203393174196094
+prio_heavy,8005,6400,100,5069,30,0.1328,cost,ILP,140,61,Time limit reached,348.85,1.203393174196094
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,MinSum alg.,6,1,Time limit reached,0.0,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,TLS,4,1,Time limit reached,0.04,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,TLS-T,4,1,Time limit reached,0.04,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,minmax,ILP,4,1,Time limit reached,304.99,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,MinSum alg.,118,46,Time limit reached,0.0,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,TLS,106,46,Time limit reached,0.16,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,TLS-T,107,46,Time limit reached,0.11,0.907476819885579
+prio_heavy,8008,6400,100,5069,24,0.1332,cost,ILP,106,46,Time limit reached,306.3,0.907476819885579
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,MinSum alg.,6,1,Time limit reached,0.0,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,TLS,5,1,Time limit reached,0.05,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,TLS-T,5,1,Time limit reached,0.05,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,minmax,ILP,5,1,Time limit reached,305.86,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,MinSum alg.,207,63,Time limit reached,0.0,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,TLS,186,63,Time limit reached,0.11,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,TLS-T,186,63,Time limit reached,0.1,1.2421135646687698
+prio_heavy,8009,6400,100,5072,26,0.1357,cost,ILP,186,63,Time limit reached,307.19,1.2421135646687698
+prio_heavy,8010,6400,100,5068,28,0.1335,minmax,MinSum alg.,4,1,Time limit reached,0.0,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,minmax,TLS,3,1,Time limit reached,0.02,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,minmax,TLS-T,3,1,Time limit reached,0.03,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,minmax,ILP,3,1,Time limit reached,335.52,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,cost,MinSum alg.,161,55,Time limit reached,0.0,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,cost,TLS,133,55,Time limit reached,0.06,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,cost,TLS-T,133,55,Time limit reached,0.08,1.0852407261247041
+prio_heavy,8010,6400,100,5068,28,0.1335,cost,ILP,133,55,Time limit reached,309.33,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,minmax,MinSum alg.,4,1,Time limit reached,0.0,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,minmax,TLS,3,1,Time limit reached,0.04,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,minmax,TLS-T,3,1,Time limit reached,0.04,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,minmax,ILP,3,1,Time limit reached,502.89,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,cost,MinSum alg.,140,55,Time limit reached,0.0,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,cost,TLS,106,55,Time limit reached,0.08,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,cost,TLS-T,104,55,Time limit reached,0.09,1.0852407261247041
+prio_heavy,8016,6400,100,5068,25,0.1305,cost,ILP,106,55,Time limit reached,574.0,1.0852407261247041
+prio_heavy,8017,6400,100,5067,26,0.1305,minmax,MinSum alg.,3,1,Time limit reached,0.0,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,minmax,TLS,2,1,Time limit reached,0.08,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,minmax,TLS-T,2,1,Time limit reached,0.06,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,minmax,ILP,2,1,Time limit reached,615.2,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,cost,MinSum alg.,110,42,Time limit reached,0.0,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,cost,TLS,91,42,Time limit reached,0.16,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,cost,TLS-T,91,42,Time limit reached,0.11,0.8288928359976317
+prio_heavy,8017,6400,100,5067,26,0.1305,cost,ILP,91,42,Time limit reached,607.23,0.8288928359976317
+prio_heavy,8018,6400,100,5068,23,0.1343,minmax,MinSum alg.,3,1,Time limit reached,0.0,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,minmax,TLS,3,1,Time limit reached,0.03,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,minmax,TLS-T,3,1,Time limit reached,0.04,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,minmax,ILP,3,1,Time limit reached,329.97,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,cost,MinSum alg.,175,55,Time limit reached,0.0,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,cost,TLS,126,55,Time limit reached,0.09,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,cost,TLS-T,126,55,Time limit reached,0.1,1.0852407261247041
+prio_heavy,8018,6400,100,5068,23,0.1343,cost,ILP,126,55,Time limit reached,307.94,1.0852407261247041
+prio_heavy,8019,6400,100,5066,25,0.1319,minmax,MinSum alg.,7,1,Time limit reached,0.0,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,minmax,TLS,5,1,Time limit reached,0.05,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,minmax,TLS-T,5,1,Time limit reached,0.05,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,minmax,ILP,5,1,Time limit reached,305.64,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,cost,MinSum alg.,255,72,Time limit reached,0.0,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,cost,TLS,226,72,Time limit reached,0.06,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,cost,TLS-T,223,72,Time limit reached,0.07,1.421239636794315
+prio_heavy,8019,6400,100,5066,25,0.1319,cost,ILP,226,72,Time limit reached,328.58,1.421239636794315
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,MinSum alg.,7,1,Time limit reached,0.0,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,TLS,5,1,Time limit reached,0.04,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,TLS-T,5,1,Time limit reached,0.05,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,minmax,ILP,5,1,Time limit reached,308.02,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,MinSum alg.,218,75,Time limit reached,0.0,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,TLS,184,75,Time limit reached,0.11,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,TLS-T,185,75,Time limit reached,0.1,1.4787066246056781
+prio_heavy,8011,6400,100,5072,29,0.13,cost,ILP,184,75,Time limit reached,363.72,1.4787066246056781
+prio_heavy,8012,6400,100,5071,21,0.1321,minmax,MinSum alg.,5,1,Time limit reached,0.0,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,minmax,TLS,4,1,Time limit reached,0.03,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,minmax,TLS-T,4,1,Time limit reached,0.02,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,minmax,ILP,4,1,Time limit reached,305.09,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,cost,MinSum alg.,109,42,Time limit reached,0.0,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,cost,TLS,93,42,Time limit reached,0.08,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,cost,TLS-T,93,42,Time limit reached,0.06,0.8282390061131927
+prio_heavy,8012,6400,100,5071,21,0.1321,cost,ILP,93,42,Time limit reached,311.31,0.8282390061131927
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,MinSum alg.,7,1,Time limit reached,0.0,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,TLS,6,1,Time limit reached,0.04,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,TLS-T,6,1,Time limit reached,0.05,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,minmax,ILP,6,1,Time limit reached,306.9,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,MinSum alg.,304,78,Time limit reached,0.0,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,TLS,247,78,Time limit reached,0.17,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,TLS-T,247,78,Time limit reached,0.16,1.5396762731938414
+prio_heavy,8006,6400,100,5066,29,0.1331,cost,ILP,247,78,Time limit reached,307.51,1.5396762731938414
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,MinSum alg.,5,1,Time limit reached,0.0,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,TLS,5,1,Time limit reached,0.03,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,TLS-T,5,1,Time limit reached,0.03,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,minmax,ILP,5,1,Time limit reached,306.54,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,MinSum alg.,248,76,Time limit reached,0.0,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,TLS,211,76,Time limit reached,0.15,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,TLS-T,213,76,Time limit reached,0.11,1.4990138067061145
+prio_heavy,8007,6400,100,5070,27,0.1307,cost,ILP,211,76,Time limit reached,304.85,1.4990138067061145
+prio_heavy,8013,6400,100,5075,27,0.1324,minmax,MinSum alg.,6,1,Time limit reached,0.0,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,minmax,TLS,5,1,Time limit reached,0.05,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,minmax,TLS-T,5,1,Time limit reached,0.06,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,minmax,ILP,5,1,Time limit reached,304.8,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,cost,MinSum alg.,131,52,Time limit reached,0.0,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,cost,TLS,120,52,Time limit reached,0.08,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,cost,TLS-T,120,52,Time limit reached,0.08,1.0246305418719213
+prio_heavy,8013,6400,100,5075,27,0.1324,cost,ILP,120,52,Time limit reached,300.94,1.0246305418719213
+prio_heavy,8014,6400,100,5066,31,0.1349,minmax,MinSum alg.,4,1,Time limit reached,0.0,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,minmax,TLS,3,1,Time limit reached,0.1,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,minmax,TLS-T,3,1,Time limit reached,0.1,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,minmax,ILP,3,1,Time limit reached,427.03,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,cost,MinSum alg.,133,39,Time limit reached,0.0,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,cost,TLS,100,39,Time limit reached,0.2,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,cost,TLS-T,98,39,Time limit reached,0.19,0.7698381365969207
+prio_heavy,8014,6400,100,5066,31,0.1349,cost,ILP,100,39,Time limit reached,317.99,0.7698381365969207
+prio_heavy,8015,6400,100,5067,24,0.1307,minmax,MinSum alg.,3,1,Time limit reached,0.0,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,minmax,TLS,3,1,Time limit reached,0.04,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,minmax,TLS-T,3,1,Time limit reached,0.05,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,minmax,ILP,3,1,Time limit reached,326.11,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,cost,MinSum alg.,154,47,Time limit reached,0.0,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,cost,TLS,105,47,Time limit reached,0.08,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,cost,TLS-T,106,47,Time limit reached,0.08,0.9275705545687783
+prio_heavy,8015,6400,100,5067,24,0.1307,cost,ILP,105,47,Time limit reached,307.34,0.9275705545687783

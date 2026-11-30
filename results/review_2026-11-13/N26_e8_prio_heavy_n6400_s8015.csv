@@ -1,0 +1,21 @@
+variant,seed,rule,capacity,matched,filled_pct,unfair,empty_seat,extra_seats
+prio_heavy,8015,STB lottery,5067,5067,100.0,46,0,0
+prio_heavy,8015,Vietnamese 2026 rule,5067,5067,100.0,59,0,0
+prio_heavy,8015,Hungarian rule,5067,5008,98.83560292086047,0,2428,0
+prio_heavy,8015,Strong stability + MinSum seats,5067,5114,100.92757055456877,0,0,47
+prio_heavy,8016,STB lottery,5068,5068,100.0,77,0,0
+prio_heavy,8016,Vietnamese 2026 rule,5068,5068,100.0,72,0,0
+prio_heavy,8016,Hungarian rule,5068,5008,98.81610102604577,0,2580,0
+prio_heavy,8016,Strong stability + MinSum seats,5068,5123,101.08524072612471,0,0,55
+prio_heavy,8017,STB lottery,5067,5067,100.0,54,0,0
+prio_heavy,8017,Vietnamese 2026 rule,5067,5067,100.0,61,0,0
+prio_heavy,8017,Hungarian rule,5067,5026,99.1908427077166,0,2091,0
+prio_heavy,8017,Strong stability + MinSum seats,5067,5109,100.82889283599764,0,0,42
+prio_heavy,8018,STB lottery,5068,5068,100.0,54,0,0
+prio_heavy,8018,Vietnamese 2026 rule,5068,5068,100.0,53,0,0
+prio_heavy,8018,Hungarian rule,5068,5022,99.09234411996843,0,2225,0
+prio_heavy,8018,Strong stability + MinSum seats,5068,5123,101.08524072612471,0,0,55
+prio_heavy,8019,STB lottery,5066,5066,100.0,59,0,0
+prio_heavy,8019,Vietnamese 2026 rule,5066,5066,100.0,70,0,0
+prio_heavy,8019,Hungarian rule,5066,4999,98.67745756020528,0,2536,0
+prio_heavy,8019,Strong stability + MinSum seats,5066,5138,101.42123963679431,0,0,72

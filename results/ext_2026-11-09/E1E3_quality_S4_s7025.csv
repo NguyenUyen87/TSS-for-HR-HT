@@ -1,0 +1,21 @@
+scenario,seed,objective,method,value,lb,lb_status,evals,time_s
+S4,7025,minmax,MinSum alg.,5,3,Optimal,1,0.008
+S4,7025,minmax,TLS,4,3,Optimal,5761,0.211
+S4,7025,minmax,TLS-T,4,3,Optimal,4795,0.179
+S4,7025,minmax,Greedy,4,3,Optimal,1454,0.061
+S4,7025,minmax,SA tuned (1x evals),3,3,Optimal,5761,18.16
+S4,7025,minmax,Tabu (1x evals),4,3,Optimal,5761,0.989
+S4,7025,minmax,SA tuned (10x evals),3,3,Optimal,57610,143.505
+S4,7025,minmax,Tabu (10x evals),4,3,Optimal,57610,28.931
+S4,7025,minmax,ILS (10x evals),4,3,Optimal,57610,2.091
+S4,7025,minmax,"ILP (warm, limit)",3,3,Optimal,,191.1
+S4,7025,cost,MinSum alg.,541,380,Time limit reached,1,0.007
+S4,7025,cost,TLS,447,380,Time limit reached,36481,1.473
+S4,7025,cost,TLS-T,453,380,Time limit reached,29212,1.192
+S4,7025,cost,Greedy,470,380,Time limit reached,3292,0.156
+S4,7025,cost,SA tuned (1x evals),502,380,Time limit reached,36481,61.446
+S4,7025,cost,Tabu (1x evals),437,380,Time limit reached,36481,15.981
+S4,7025,cost,SA tuned (10x evals),501,380,Time limit reached,364810,477.826
+S4,7025,cost,Tabu (10x evals),436,380,Time limit reached,364810,212.476
+S4,7025,cost,ILS (10x evals),447,380,Time limit reached,364810,15.573
+S4,7025,cost,"ILP (warm, limit)",447,380,Time limit reached,,901.5

@@ -1,0 +1,5 @@
+variant,seed,rule,capacity,matched,filled_pct,unfair,empty_seat,extra_seats
+g0.01,8010,STB lottery,5068,5068,100.0,28,0,0
+g0.01,8010,Vietnamese 2026 rule,5068,5068,100.0,43,0,0
+g0.01,8010,Hungarian rule,5068,5035,99.34885556432518,0,1640,0
+g0.01,8010,Strong stability + MinSum seats,5068,5101,100.65114443567482,0,0,33

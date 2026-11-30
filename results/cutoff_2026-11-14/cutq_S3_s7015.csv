@@ -1,0 +1,11 @@
+scenario,seed,objective,form,nnz,status,value,bound,time_s,tls_value
+S3,7015,minmax,cutoff,71126,Optimal,3,3.0,4.9,3
+S3,7015,cost,cutoff,70966,Optimal,106,105.99999999999991,12.3,113
+S3,7016,minmax,cutoff,70606,Optimal,2,2.0,5.4,3
+S3,7016,cost,cutoff,70446,Optimal,104,104.0,9.6,106
+S3,7017,minmax,cutoff,70532,Optimal,2,2.0,3.2,2
+S3,7017,cost,cutoff,70372,Optimal,82,82.0,4.7,82
+S3,7018,minmax,cutoff,70700,Optimal,2,2.0,3.3,2
+S3,7018,cost,cutoff,70540,Optimal,72,72.0,4.5,73
+S3,7019,minmax,cutoff,70800,Optimal,3,3.0,8.3,4
+S3,7019,cost,cutoff,70640,Optimal,99,99.0,5.5,102

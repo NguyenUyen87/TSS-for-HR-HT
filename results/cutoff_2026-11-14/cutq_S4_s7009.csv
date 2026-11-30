@@ -1,0 +1,7 @@
+scenario,seed,objective,form,nnz,status,value,bound,time_s,tls_value
+S4,7009,minmax,cutoff,281808,Optimal,3,3.0,54.0,4
+S4,7009,cost,cutoff,281168,Time limit reached,482,431.0,900.0,482
+S4,7010,minmax,cutoff,283071,Optimal,3,3.0,57.5,4
+S4,7010,cost,cutoff,282431,Time limit reached,455,430.0,900.5,480
+S4,7011,minmax,cutoff,284241,Optimal,4,4.0,164.9,5
+S4,7011,cost,cutoff,283601,Time limit reached,463,429.0,902.0,481

@@ -1,0 +1,41 @@
+scenario,seed,solution,cost,matched,mean_rank,first_choice,total_rank,status
+S3,7010,MinSum algorithm (program-proposing),156,1285,1.4763,0.7175,3591,
+S3,7010,Cost-optimal ILP (any optimum),102,1297,1.4372,0.7332,3485,Optimal
+S3,7010,"Cost-optimal, then minimum total rank",102,1300,1.4331,0.7377,3468,Optimal
+S3,7010,B1 flexible quotas (student-proposing),156,1285,1.4763,0.7175,3591,
+S3,7011,MinSum algorithm (program-proposing),165,1301,1.4443,0.731,3492,
+S3,7011,Cost-optimal ILP (any optimum),136,1306,1.4326,0.7366,3460,Optimal
+S3,7011,"Cost-optimal, then minimum total rank",136,1326,1.4201,0.7413,3363,Optimal
+S3,7011,B1 flexible quotas (student-proposing),165,1301,1.4443,0.731,3492,
+S3,7012,MinSum algorithm (program-proposing),182,1287,1.4608,0.7327,3553,
+S3,7012,Cost-optimal ILP (any optimum),147,1290,1.4349,0.7442,3507,Optimal
+S3,7012,"Cost-optimal, then minimum total rank",147,1292,1.4303,0.7485,3493,Optimal
+S3,7012,B1 flexible quotas (student-proposing),182,1287,1.4608,0.7327,3553,
+S3,7013,MinSum algorithm (program-proposing),159,1286,1.4821,0.7216,3537,
+S3,7013,Cost-optimal ILP (any optimum),115,1294,1.4505,0.7334,3469,Optimal
+S3,7013,"Cost-optimal, then minimum total rank",115,1294,1.4505,0.7334,3469,Optimal
+S3,7013,B1 flexible quotas (student-proposing),156,1286,1.4736,0.724,3526,
+S3,7014,MinSum algorithm (program-proposing),161,1299,1.475,0.7236,3560,
+S3,7014,Cost-optimal ILP (any optimum),133,1311,1.4394,0.7414,3459,Optimal
+S3,7014,"Cost-optimal, then minimum total rank",133,1317,1.4351,0.7441,3429,Optimal
+S3,7014,B1 flexible quotas (student-proposing),161,1299,1.475,0.7236,3560,
+S3,7015,MinSum algorithm (program-proposing),137,1284,1.4899,0.7079,3613,
+S3,7015,Cost-optimal ILP (any optimum),106,1292,1.4497,0.726,3526,Optimal
+S3,7015,"Cost-optimal, then minimum total rank",106,1295,1.4363,0.7313,3499,Optimal
+S3,7015,B1 flexible quotas (student-proposing),137,1284,1.4899,0.7079,3613,
+S3,7016,MinSum algorithm (program-proposing),143,1285,1.4864,0.6973,3585,
+S3,7016,Cost-optimal ILP (any optimum),104,1289,1.4624,0.7067,3540,Optimal
+S3,7016,"Cost-optimal, then minimum total rank",104,1290,1.4535,0.7116,3524,Optimal
+S3,7016,B1 flexible quotas (student-proposing),145,1286,1.4798,0.6998,3571,
+S3,7017,MinSum algorithm (program-proposing),109,1281,1.4481,0.74,3560,
+S3,7017,Cost-optimal ILP (any optimum),82,1289,1.4282,0.7494,3499,Optimal
+S3,7017,"Cost-optimal, then minimum total rank",82,1297,1.4241,0.754,3460,Optimal
+S3,7017,B1 flexible quotas (student-proposing),109,1281,1.4481,0.74,3560,
+S3,7018,MinSum algorithm (program-proposing),99,1277,1.4863,0.704,3673,
+S3,7018,Cost-optimal ILP (any optimum),72,1283,1.4677,0.7155,3622,Optimal
+S3,7018,"Cost-optimal, then minimum total rank",72,1283,1.4677,0.7155,3622,Optimal
+S3,7018,B1 flexible quotas (student-proposing),99,1277,1.4863,0.704,3673,
+S3,7019,MinSum algorithm (program-proposing),116,1284,1.5039,0.704,3623,
+S3,7019,Cost-optimal ILP (any optimum),99,1290,1.4845,0.7085,3574,Optimal
+S3,7019,"Cost-optimal, then minimum total rank",99,1291,1.4841,0.7088,3570,Optimal
+S3,7019,B1 flexible quotas (student-proposing),116,1284,1.5039,0.704,3623,

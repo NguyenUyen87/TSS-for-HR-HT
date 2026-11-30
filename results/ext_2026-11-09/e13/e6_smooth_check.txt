@@ -1,0 +1,7 @@
+table      variant    extra%  (E13 predicted%)
+published  g0.01       0.71  (0.12)
+published  rule2026    1.18  (0.61)
+published  g0.25       3.71  (3.04)
+smoothed   g0.01       0.17  (0.12)
+smoothed   rule2026    0.81  (0.61)
+smoothed   g0.25       3.67  (3.05)

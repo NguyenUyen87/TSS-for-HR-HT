@@ -1,0 +1,21 @@
+scenario,seed,cost_model,method,value,total_increase,lb,ilp_status,time_s
+S3,7000,01,MinSum algorithm,42,60,9,Optimal,0.0
+S3,7000,01,TLS,27,68,9,Optimal,0.05
+S3,7000,01,Tabu (10x evals),26,71,9,Optimal,6.26
+S3,7000,01,"ILP (warm, limit)",9,170,9,Optimal,146.97
+S3,7001,01,MinSum algorithm,14,48,1,Optimal,0.0
+S3,7001,01,TLS,7,50,1,Optimal,0.02
+S3,7001,01,Tabu (10x evals),7,51,1,Optimal,2.57
+S3,7001,01,"ILP (warm, limit)",1,140,1,Optimal,30.54
+S3,7002,01,MinSum algorithm,24,43,3,Optimal,0.0
+S3,7002,01,TLS,19,51,3,Optimal,0.03
+S3,7002,01,Tabu (10x evals),19,51,3,Optimal,2.1
+S3,7002,01,"ILP (warm, limit)",3,213,3,Optimal,93.46
+S3,7003,01,MinSum algorithm,36,64,1,Optimal,0.0
+S3,7003,01,TLS,18,81,1,Optimal,0.04
+S3,7003,01,Tabu (10x evals),15,76,1,Optimal,6.66
+S3,7003,01,"ILP (warm, limit)",1,213,1,Optimal,24.28
+S3,7004,01,MinSum algorithm,21,46,1,Optimal,0.0
+S3,7004,01,TLS,14,59,1,Optimal,0.03
+S3,7004,01,Tabu (10x evals),9,72,1,Optimal,2.74
+S3,7004,01,"ILP (warm, limit)",1,136,1,Optimal,24.69

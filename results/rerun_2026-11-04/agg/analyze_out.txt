@@ -1,0 +1,185 @@
+=== Quality tables (instances without SSM) ===
+
+--- minmax: mean excess over LB [95% CI], %LB
+S1 (29 inst., ILP optimal on 29)
+   MinSum alg.                 0.21 [  0.07,  0.38]  %LB= 82.8
+   TLS                         0.03 [  0.00,  0.10]  %LB= 96.6
+   TLS-T                       0.03 [  0.00,  0.10]  %LB= 96.6
+   Greedy                      0.07 [  0.00,  0.17]  %LB= 93.1
+   SA tuned (1x evals)         0.14 [  0.03,  0.28]  %LB= 86.2
+   Tabu (1x evals)             0.07 [  0.00,  0.17]  %LB= 93.1
+   SA tuned (10x evals)        0.03 [  0.00,  0.10]  %LB= 96.6
+   Tabu (10x evals)            0.07 [  0.00,  0.17]  %LB= 93.1
+   ILS (10x evals)             0.03 [  0.00,  0.10]  %LB= 96.6
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+S2 (30 inst., ILP optimal on 30)
+   MinSum alg.                 0.63 [  0.37,  0.97]  %LB= 50.0
+   TLS                         0.20 [  0.07,  0.33]  %LB= 80.0
+   TLS-T                       0.20 [  0.07,  0.33]  %LB= 80.0
+   Greedy                      0.20 [  0.07,  0.33]  %LB= 80.0
+   SA tuned (1x evals)         0.43 [  0.27,  0.60]  %LB= 56.7
+   Tabu (1x evals)             0.20 [  0.07,  0.37]  %LB= 80.0
+   SA tuned (10x evals)        0.40 [  0.23,  0.57]  %LB= 60.0
+   Tabu (10x evals)            0.17 [  0.03,  0.30]  %LB= 83.3
+   ILS (10x evals)             0.13 [  0.03,  0.27]  %LB= 86.7
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+S3 (20 inst., ILP optimal on 20)
+   MinSum alg.                 0.90 [  0.60,  1.20]  %LB= 30.0
+   TLS                         0.30 [  0.10,  0.50]  %LB= 70.0
+   TLS-T                       0.30 [  0.10,  0.50]  %LB= 70.0
+   Greedy                      0.30 [  0.10,  0.50]  %LB= 70.0
+   SA tuned (1x evals)         0.75 [  0.50,  1.00]  %LB= 35.0
+   Tabu (1x evals)             0.30 [  0.10,  0.50]  %LB= 70.0
+   SA tuned (10x evals)        0.70 [  0.45,  0.95]  %LB= 35.0
+   Tabu (10x evals)            0.30 [  0.10,  0.50]  %LB= 70.0
+   ILS (10x evals)             0.25 [  0.10,  0.45]  %LB= 75.0
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+S4 (10 inst., ILP optimal on 10)
+   MinSum alg.                 1.40 [  1.10,  1.70]  %LB=  0.0
+   TLS                         0.50 [  0.20,  0.80]  %LB= 50.0
+   TLS-T                       0.50 [  0.20,  0.80]  %LB= 50.0
+   Greedy                      0.50 [  0.20,  0.80]  %LB= 50.0
+   SA tuned (1x evals)         1.00 [  0.50,  1.50]  %LB= 30.0
+   Tabu (1x evals)             0.50 [  0.20,  0.80]  %LB= 50.0
+   SA tuned (10x evals)        0.90 [  0.40,  1.40]  %LB= 40.0
+   Tabu (10x evals)            0.50 [  0.20,  0.80]  %LB= 50.0
+   ILS (10x evals)             0.40 [  0.10,  0.70]  %LB= 60.0
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+
+--- cost: mean gap % to LB [95% CI], %LB
+S1 (29 inst., ILP optimal on 29)
+   MinSum alg.                31.62 [ 13.64, 57.56]  %LB= 44.8
+   TLS                         2.93 [  0.00,  7.00]  %LB= 89.7
+   TLS-T                       2.93 [  0.00,  7.00]  %LB= 89.7
+   Greedy                      3.88 [  0.96,  7.52]  %LB= 82.8
+   SA tuned (1x evals)        16.46 [  7.15, 27.35]  %LB= 58.6
+   Tabu (1x evals)            10.21 [  2.97, 19.54]  %LB= 75.9
+   SA tuned (10x evals)        5.51 [  0.57, 13.22]  %LB= 86.2
+   Tabu (10x evals)            2.06 [  0.00,  4.65]  %LB= 89.7
+   ILS (10x evals)             2.93 [  0.00,  6.95]  %LB= 89.7
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+S2 (30 inst., ILP optimal on 30)
+   MinSum alg.                24.62 [ 17.55, 31.90]  %LB= 13.3
+   TLS                         4.07 [  1.65,  6.76]  %LB= 70.0
+   TLS-T                       5.22 [  2.66,  8.03]  %LB= 56.7
+   Greedy                      7.00 [  3.77, 10.47]  %LB= 53.3
+   SA tuned (1x evals)        16.38 [ 11.45, 21.71]  %LB= 16.7
+   Tabu (1x evals)             5.40 [  2.90,  8.25]  %LB= 50.0
+   SA tuned (10x evals)        3.91 [  1.26,  7.16]  %LB= 70.0
+   Tabu (10x evals)            1.64 [  0.08,  3.62]  %LB= 86.7
+   ILS (10x evals)             3.97 [  1.74,  6.75]  %LB= 70.0
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+S3 (20 inst., ILP optimal on 20)
+   MinSum alg.                27.32 [ 22.53, 32.18]  %LB=  0.0
+   TLS                         5.48 [  3.62,  7.61]  %LB= 10.0
+   TLS-T                       6.00 [  3.97,  8.18]  %LB= 15.0
+   Greedy                      9.58 [  6.91, 12.65]  %LB=  0.0
+   SA tuned (1x evals)        19.08 [ 15.20, 23.20]  %LB=  0.0
+   Tabu (1x evals)             5.70 [  4.09,  7.43]  %LB=  5.0
+   SA tuned (10x evals)        8.43 [  5.66, 11.35]  %LB= 10.0
+   Tabu (10x evals)            4.87 [  3.27,  6.54]  %LB= 10.0
+   ILS (10x evals)             5.43 [  3.65,  7.41]  %LB= 10.0
+   ILP (warm, limit)           0.00 [  0.00,  0.00]  %LB=100.0
+S4 (10 inst., ILP optimal on 0)
+   MinSum alg.                34.77 [ 30.09, 40.35]  %LB=  0.0
+   TLS                        15.37 [ 12.47, 18.88]  %LB=  0.0
+   TLS-T                      16.02 [ 12.93, 19.56]  %LB=  0.0
+   Greedy                     17.14 [ 15.15, 19.73]  %LB=  0.0
+   SA tuned (1x evals)        19.16 [ 15.17, 22.83]  %LB=  0.0
+   Tabu (1x evals)            14.58 [ 12.08, 17.72]  %LB=  0.0
+   SA tuned (10x evals)       18.35 [ 14.66, 22.07]  %LB=  0.0
+   Tabu (10x evals)           13.44 [ 11.07, 16.55]  %LB=  0.0
+   ILS (10x evals)            15.37 [ 12.50, 19.00]  %LB=  0.0
+   ILP (warm, limit)          13.33 [  9.59, 17.60]  %LB=  0.0
+
+=== E2: paired tests (smaller is better), Holm within each objective ===
+objective ref                   vs  wins  ties  losses  p_wilcoxon_perm   p_sign  p_wilcoxon_holm  p_sign_holm
+   minmax TLS               Greedy     1    88       0                1        1                1            1
+   minmax TLS  SA tuned (1x evals)    25    63       1           0.0001 8.05e-07           0.0008     5.63e-06
+   minmax TLS      Tabu (1x evals)     1    88       0                1        1                1            1
+   minmax TLS SA tuned (10x evals)    20    67       2           0.0004 0.000121           0.0024     0.000727
+   minmax TLS     Tabu (10x evals)     1    87       1                1        1                1            1
+   minmax TLS      ILS (10x evals)     0    85       4            0.125    0.125            0.625        0.625
+   minmax TLS                TLS-T     0    89       0                1        1                1            1
+   minmax TLS          MinSum alg.    33    56       0           0.0001 2.33e-10           0.0008     1.86e-09
+     cost TLS               Greedy    34    49       6           0.0001 8.36e-06           0.0008     5.02e-05
+     cost TLS  SA tuned (1x evals)    58    26       5           0.0001 1.66e-12           0.0008     1.16e-11
+     cost TLS      Tabu (1x evals)    22    53      14            0.783    0.243                1        0.486
+     cost TLS SA tuned (10x evals)    26    48      15            0.112    0.117            0.335        0.352
+     cost TLS     Tabu (10x evals)     5    63      21           0.0001  0.00249           0.0008      0.00998
+     cost TLS      ILS (10x evals)     0    87       2              0.5      0.5                1          0.5
+     cost TLS                TLS-T    17    70       2           0.0002 0.000729           0.0008      0.00364
+     cost TLS          MinSum alg.    70    19       0           0.0001 1.69e-21           0.0008     1.36e-20
+
+=== E4_scale_S5.csv: mean over 10 seeds ===
+minmax
+                      value   lb  time_s    evals  gap_lb_%  above_best_%
+method                                                                   
+MinSum alg.            5.30 1.00    0.00     1.00    430.00         26.50
+TLS (incremental)      4.20 1.00    6.15 40705.00    320.00          0.00
+TLS-T (incremental)    4.20 1.00    5.04 33165.70    320.00          0.00
+SA tuned (equal CPU)   4.90 1.00    6.24   696.50    390.00         17.50
+Tabu (equal CPU)       4.20 1.00    6.22 22084.90    320.00          0.00
+ILS (equal CPU)        4.20 1.00    6.21 40830.70    320.00          0.00
+cost
+                       value     lb  time_s     evals  gap_lb_%  above_best_%
+method                                                                       
+MinSum alg.          2267.70 759.10    0.00      1.00    198.74         20.12
+TLS (incremental)    1889.20 759.10   88.93 497665.00    148.87          0.07
+TLS-T (incremental)  1897.10 759.10   71.92 406669.00    149.91          0.48
+SA tuned (equal CPU) 2263.20 759.10   89.01   6908.20    198.14         19.89
+Tabu (equal CPU)     1942.40 759.10   89.00  87405.90    155.88          2.88
+ILS (equal CPU)      1892.00 759.10   88.99 502929.60    149.24          0.22
+
+=== E4_scale_S6.csv: mean over 3 seeds ===
+minmax
+                      value   lb  time_s     evals  gap_lb_%  above_best_%
+method                                                                    
+MinSum alg.            6.00 1.00    0.00      1.00    500.00         30.00
+TLS (incremental)      4.67 1.00  242.68 445001.00    366.67          0.00
+TLS-T (incremental)    4.67 1.00  163.96 315800.00    366.67          0.00
+SA tuned (equal CPU)   5.33 1.00  243.11   4880.33    433.33         15.00
+Tabu (equal CPU)       4.67 1.00  242.94 232541.67    366.67          0.00
+ILS (equal CPU)        4.67 1.00  242.94 499825.67    366.67          0.00
+cost
+                       value      lb  time_s      evals  gap_lb_%  above_best_%
+method                                                                         
+MinSum alg.          8995.33 2992.00    0.00       1.00    200.65         18.09
+TLS (incremental)    7666.33 2992.00 3603.60 6615001.00    156.23          0.64
+TLS-T (incremental)  7649.67 2992.00 2778.18 5999927.00    155.67          0.41
+SA tuned (equal CPU) 8992.67 2992.00 3603.91   67067.67    200.56         18.05
+Tabu (equal CPU)     7874.33 2992.00 3603.82 1107957.33    163.18          3.36
+ILS (equal CPU)      7618.00 2992.00 3603.77 7693075.67    154.61          0.00
+
+=== E5 ===
+                                 evals      ms      tls_s
+scenario mode                                            
+S2       incremental           229.000   0.008      0.000
+         scratch               229.000   0.147      0.034
+S3       incremental          2113.000   0.009      0.018
+         scratch              2113.000   0.741      1.564
+S4       incremental         29185.000   0.041      1.208
+         scratch             29185.000   5.965    172.594
+S5       incremental        556801.000   0.166     92.890
+         scratch            556801.000  24.945  13931.280
+S6       incremental       7590001.000   0.487   3699.240
+         scratch (sampled)     200.000 106.471 808115.100
+same solution: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+
+=== E7_delta_S1.csv ===
+        n  feasible  capacity  matched  moved  changed  maxchg  orig  optimal  time
+delta                                                                              
+1.0    30        28     77.70    77.18   1.39     2.79    1.00 31.43       28  0.38
+2.0    30        30     77.70    77.50   1.60     2.73    2.00 30.03       30  0.46
+3.0    30        30     77.70    77.70   1.83     2.77    3.00 28.53       30  0.61
+5.0    30        30     77.70    77.70   1.83     2.73    4.00 29.13       30  1.65
+inf    30        30     77.70    77.70   1.83     2.73    4.00 27.80       30  4.06
+
+=== E7_delta_S2.csv ===
+        n  feasible  capacity  matched  moved  changed  maxchg  orig  optimal   time
+delta                                                                               
+1.0    30        21    310.03   310.33   4.38     8.76    1.00 95.29       21   2.48
+2.0    30        29    310.03   310.07   4.52     7.72    2.00 93.31       29   5.97
+3.0    30        30    310.03   310.03   4.50     7.23    3.00 87.03       30  16.02
+5.0    30        30    310.03   310.03   4.47     7.70    4.00 92.03       30  89.42
+inf    30        30    310.03   310.03   5.40     7.97    5.00 93.33        5 296.93

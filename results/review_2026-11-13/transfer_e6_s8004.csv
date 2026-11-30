@@ -1,0 +1,6 @@
+scenario,seed,delta,capacity,matched,seats_moved,programs_changed,max_change,orig_complaints,ilp_status,time_s
+E6,8004,1,5073,,,,,,Time limit reached,620.2
+E6,8004,2,5073,,,,,,Time limit reached,617.0
+E6,8004,3,5073,,,,,,Time limit reached,620.2
+E6,8004,5,5073,,,,,,Time limit reached,620.7
+E6,8004,inf,5073,0,0,100,77,6400,Time limit reached/Time limit reached,1261.9

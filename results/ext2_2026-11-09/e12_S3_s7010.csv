@@ -1,0 +1,6 @@
+scenario,seed,objective,method,value,iterations,improved,time_s,tls_value
+S3,7010,cost,E12 LNS-ILP (start TLS),107,826,4,901.0,114
+S3,7011,cost,E12 LNS-ILP (start TLS),136,764,0,900.8,136
+S3,7012,cost,E12 LNS-ILP (start TLS),147,793,1,900.9,151
+S3,7013,cost,E12 LNS-ILP (start TLS),124,900,2,901.0,126
+S3,7014,cost,E12 LNS-ILP (start TLS),135,905,3,900.1,140

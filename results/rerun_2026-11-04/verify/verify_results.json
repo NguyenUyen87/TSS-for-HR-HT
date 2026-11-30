@@ -1,0 +1,38 @@
+{
+ "L1 stability, random p": [
+  360,
+  0
+ ],
+ "T3 order independence": [
+  1080,
+  0
+ ],
+ "T3 monotonicity k*(p)<=k*(p')": [
+  360,
+  0
+ ],
+ "P4 incremental = scratch": [
+  360,
+  0
+ ],
+ "P7a max increase <= T-1": [
+  67,
+  0
+ ],
+ "NEG weakly stable matching flagged as not SS": [
+  67,
+  0
+ ],
+ "T5 TA(q*) <= q* for ILP optimum": [
+  68,
+  0
+ ],
+ "T5 TA(q*) attains the optimum": [
+  68,
+  0
+ ],
+ "P7b cost(MinSum alg) <= cmax/cmin * OPT": [
+  34,
+  0
+ ]
+}

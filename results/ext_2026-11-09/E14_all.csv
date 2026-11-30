@@ -1,0 +1,874 @@
+scenario,seed,k,capacity,method,param,matched,extra_seats,unfair,status,unfair_lb,time_s
+E6,8000,74,5073,STB lottery,-,5073.0,0.0,71.0,,,0.0
+E6,8000,74,5073,F1 STB + SIC,-,5073.0,0.0,68.0,,,0.05
+E6,8000,74,5073,F4 hybrid rule,delta=0.0,5073.0,0.0,60.0,,,0.0
+E6,8000,74,5073,F4 hybrid rule,delta=1.0,5100.0,27.0,48.0,,,0.0
+E6,8000,74,5073,F4 hybrid rule,delta=2.0,5115.0,42.0,31.0,,,0.0
+E6,8000,74,5073,F4 hybrid rule,delta=3.0,5124.0,51.0,22.0,,,0.0
+E6,8000,74,5073,F4 hybrid rule,delta=5.0,5128.0,55.0,17.0,,,0.0
+E6,8000,74,5073,F4 hybrid rule,delta=inf,5147.0,74.0,0.0,,,0.0
+E6,8000,74,5073,"Strong stability, MinSum seats",-,5147.0,74.0,0.0,,,0.0
+E6,8000,74,5073,F3/E14 min-unfair ILP,B=0.0k,,,,Time limit reached,,302.51
+E6,8000,74,5073,F3/E14 min-unfair ILP,B=0.25k,,,,Time limit reached,,340.38
+E6,8000,74,5073,F3/E14 min-unfair ILP,B=0.5k,,,,Time limit reached,,302.88
+E6,8000,74,5073,F3/E14 min-unfair ILP,B=0.75k,,,,Time limit reached,,403.23
+E6,8000,74,5073,F3/E14 min-unfair ILP,B=1.0k,,,,Time limit reached,,305.87
+E6,8001,64,5068,STB lottery,-,5068.0,0.0,72.0,,,0.0
+E6,8001,64,5068,F1 STB + SIC,-,5068.0,0.0,79.0,,,0.03
+E6,8001,64,5068,F4 hybrid rule,delta=0.0,5068.0,0.0,68.0,,,0.0
+E6,8001,64,5068,F4 hybrid rule,delta=1.0,5103.0,35.0,38.0,,,0.0
+E6,8001,64,5068,F4 hybrid rule,delta=2.0,5115.0,47.0,23.0,,,0.0
+E6,8001,64,5068,F4 hybrid rule,delta=3.0,5122.0,54.0,12.0,,,0.0
+E6,8001,64,5068,F4 hybrid rule,delta=5.0,5132.0,64.0,0.0,,,0.0
+E6,8001,64,5068,F4 hybrid rule,delta=inf,5132.0,64.0,0.0,,,0.0
+E6,8001,64,5068,"Strong stability, MinSum seats",-,5132.0,64.0,0.0,,,0.0
+E6,8001,64,5068,F3/E14 min-unfair ILP,B=0.0k,,,,Time limit reached,,302.02
+E6,8001,64,5068,F3/E14 min-unfair ILP,B=0.25k,,,,Time limit reached,,308.55
+E6,8001,64,5068,F3/E14 min-unfair ILP,B=0.5k,,,,Time limit reached,,370.64
+E6,8001,64,5068,F3/E14 min-unfair ILP,B=0.75k,,,,Time limit reached,,440.85
+E6,8001,64,5068,F3/E14 min-unfair ILP,B=1.0k,,,,Time limit reached,,339.91
+E6,8002,33,5067,STB lottery,-,5067.0,0.0,43.0,,,0.0
+E6,8002,33,5067,F1 STB + SIC,-,5067.0,0.0,43.0,,,0.01
+E6,8002,33,5067,F4 hybrid rule,delta=0.0,5067.0,0.0,49.0,,,0.0
+E6,8002,33,5067,F4 hybrid rule,delta=1.0,5085.0,18.0,20.0,,,0.0
+E6,8002,33,5067,F4 hybrid rule,delta=2.0,5095.0,28.0,6.0,,,0.0
+E6,8002,33,5067,F4 hybrid rule,delta=3.0,5098.0,31.0,4.0,,,0.0
+E6,8002,33,5067,F4 hybrid rule,delta=5.0,5100.0,33.0,0.0,,,0.0
+E6,8002,33,5067,F4 hybrid rule,delta=inf,5120.0,53.0,0.0,,,0.0
+E6,8002,33,5067,"Strong stability, MinSum seats",-,5100.0,33.0,0.0,,,0.0
+E6,8002,33,5067,F3/E14 min-unfair ILP,B=0.0k,,,,Time limit reached,,301.95
+E6,8002,33,5067,F3/E14 min-unfair ILP,B=0.25k,,,,Time limit reached,,313.05
+E6,8002,33,5067,F3/E14 min-unfair ILP,B=0.5k,,,,Time limit reached,,343.33
+E6,8002,33,5067,F3/E14 min-unfair ILP,B=0.75k,,,,Time limit reached,,312.14
+E6,8002,33,5067,F3/E14 min-unfair ILP,B=1.0k,,,,Time limit reached,,306.09
+E6,8003,64,5073,STB lottery,-,5073.0,0.0,65.0,,,0.0
+E6,8003,64,5073,F1 STB + SIC,-,5073.0,0.0,65.0,,,0.02
+E6,8003,64,5073,F4 hybrid rule,delta=0.0,5073.0,0.0,53.0,,,0.0
+E6,8003,64,5073,F4 hybrid rule,delta=1.0,5098.0,25.0,37.0,,,0.0
+E6,8003,64,5073,F4 hybrid rule,delta=2.0,5109.0,36.0,24.0,,,0.0
+E6,8003,64,5073,F4 hybrid rule,delta=3.0,5124.0,51.0,12.0,,,0.0
+E6,8003,64,5073,F4 hybrid rule,delta=5.0,5123.0,50.0,12.0,,,0.0
+E6,8003,64,5073,F4 hybrid rule,delta=inf,5137.0,64.0,0.0,,,0.0
+E6,8003,64,5073,"Strong stability, MinSum seats",-,5137.0,64.0,0.0,,,0.0
+E6,8003,64,5073,F3/E14 min-unfair ILP,B=0.0k,,,,Time limit reached,,336.76
+E6,8003,64,5073,F3/E14 min-unfair ILP,B=0.25k,,,,Time limit reached,,375.52
+E6,8003,64,5073,F3/E14 min-unfair ILP,B=0.5k,,,,Time limit reached,,334.35
+E6,8003,64,5073,F3/E14 min-unfair ILP,B=0.75k,,,,Time limit reached,,333.63
+E6,8003,64,5073,F3/E14 min-unfair ILP,B=1.0k,,,,Time limit reached,,326.41
+E6,8004,63,5073,STB lottery,-,5073.0,0.0,64.0,,,0.0
+E6,8004,63,5073,F1 STB + SIC,-,5073.0,0.0,76.0,,,0.06
+E6,8004,63,5073,F4 hybrid rule,delta=0.0,5073.0,0.0,69.0,,,0.0
+E6,8004,63,5073,F4 hybrid rule,delta=1.0,5094.0,21.0,36.0,,,0.0
+E6,8004,63,5073,F4 hybrid rule,delta=2.0,5105.0,32.0,24.0,,,0.0
+E6,8004,63,5073,F4 hybrid rule,delta=3.0,5128.0,55.0,12.0,,,0.0
+E6,8004,63,5073,F4 hybrid rule,delta=5.0,5132.0,59.0,6.0,,,0.0
+E6,8004,63,5073,F4 hybrid rule,delta=inf,5136.0,63.0,0.0,,,0.0
+E6,8004,63,5073,"Strong stability, MinSum seats",-,5136.0,63.0,0.0,,,0.0
+E6,8004,63,5073,F3/E14 min-unfair ILP,B=0.0k,,,,Time limit reached,,307.04
+E6,8004,63,5073,F3/E14 min-unfair ILP,B=0.25k,,,,Time limit reached,,324.99
+E6,8004,63,5073,F3/E14 min-unfair ILP,B=0.5k,,,,Time limit reached,,313.71
+E6,8004,63,5073,F3/E14 min-unfair ILP,B=0.75k,,,,Time limit reached,,318.55
+E6,8004,63,5073,F3/E14 min-unfair ILP,B=1.0k,,,,Time limit reached,,314.8
+S1,7000,7,78,STB lottery,-,78.0,0.0,1.0,,,0.0
+S1,7000,7,78,F1 STB + SIC,-,78.0,0.0,8.0,,,0.0
+S1,7000,7,78,F4 hybrid rule,delta=0.0,78.0,0.0,1.0,,,0.0
+S1,7000,7,78,F4 hybrid rule,delta=1.0,79.0,1.0,8.0,,,0.0
+S1,7000,7,78,F4 hybrid rule,delta=2.0,83.0,5.0,3.0,,,0.0
+S1,7000,7,78,F4 hybrid rule,delta=3.0,82.0,4.0,4.0,,,0.0
+S1,7000,7,78,F4 hybrid rule,delta=5.0,85.0,7.0,0.0,,,0.0
+S1,7000,7,78,F4 hybrid rule,delta=inf,85.0,7.0,0.0,,,0.0
+S1,7000,7,78,"Strong stability, MinSum seats",-,85.0,7.0,0.0,,,0.0
+S1,7000,7,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,1.0,Optimal,1.0,0.19
+S1,7000,7,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,1.0,Optimal,1.0,0.26
+S1,7000,7,78,F3/E14 min-unfair ILP,B=0.5k,79.0,1.0,1.0,Optimal,1.0,0.81
+S1,7000,7,78,F3/E14 min-unfair ILP,B=0.75k,79.0,1.0,1.0,Optimal,1.0,0.95
+S1,7000,7,78,F3/E14 min-unfair ILP,B=1.0k,85.0,7.0,0.0,Optimal,0.0,1.17
+S1,7001,1,78,STB lottery,-,78.0,0.0,2.0,,,0.0
+S1,7001,1,78,F1 STB + SIC,-,78.0,0.0,2.0,,,0.0
+S1,7001,1,78,F4 hybrid rule,delta=0.0,78.0,0.0,2.0,,,0.0
+S1,7001,1,78,F4 hybrid rule,delta=1.0,79.0,1.0,0.0,,,0.0
+S1,7001,1,78,F4 hybrid rule,delta=2.0,79.0,1.0,0.0,,,0.0
+S1,7001,1,78,F4 hybrid rule,delta=3.0,79.0,1.0,0.0,,,0.0
+S1,7001,1,78,F4 hybrid rule,delta=5.0,79.0,1.0,0.0,,,0.0
+S1,7001,1,78,F4 hybrid rule,delta=inf,79.0,1.0,0.0,,,0.0
+S1,7001,1,78,"Strong stability, MinSum seats",-,79.0,1.0,0.0,,,0.0
+S1,7001,1,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,1.0,Optimal,1.0,0.24
+S1,7001,1,78,F3/E14 min-unfair ILP,B=1.0k,79.0,1.0,0.0,Optimal,0.0,0.26
+S1,7002,5,77,STB lottery,-,77.0,0.0,4.0,,,0.0
+S1,7002,5,77,F1 STB + SIC,-,77.0,0.0,6.0,,,0.0
+S1,7002,5,77,F4 hybrid rule,delta=0.0,77.0,0.0,5.0,,,0.0
+S1,7002,5,77,F4 hybrid rule,delta=1.0,79.0,2.0,4.0,,,0.0
+S1,7002,5,77,F4 hybrid rule,delta=2.0,82.0,5.0,0.0,,,0.0
+S1,7002,5,77,F4 hybrid rule,delta=3.0,82.0,5.0,0.0,,,0.0
+S1,7002,5,77,F4 hybrid rule,delta=5.0,82.0,5.0,0.0,,,0.0
+S1,7002,5,77,F4 hybrid rule,delta=inf,82.0,5.0,0.0,,,0.0
+S1,7002,5,77,"Strong stability, MinSum seats",-,82.0,5.0,0.0,,,0.0
+S1,7002,5,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,4.0,Optimal,4.0,0.22
+S1,7002,5,77,F3/E14 min-unfair ILP,B=0.25k,78.0,1.0,3.0,Optimal,3.0,0.23
+S1,7002,5,77,F3/E14 min-unfair ILP,B=0.5k,79.0,2.0,2.0,Optimal,2.0,0.23
+S1,7002,5,77,F3/E14 min-unfair ILP,B=0.75k,81.0,4.0,1.0,Optimal,1.0,0.39
+S1,7002,5,77,F3/E14 min-unfair ILP,B=1.0k,82.0,5.0,0.0,Optimal,0.0,0.5
+S1,7003,3,78,STB lottery,-,78.0,0.0,3.0,,,0.0
+S1,7003,3,78,F1 STB + SIC,-,78.0,0.0,5.0,,,0.0
+S1,7003,3,78,F4 hybrid rule,delta=0.0,78.0,0.0,4.0,,,0.0
+S1,7003,3,78,F4 hybrid rule,delta=1.0,82.0,4.0,0.0,,,0.0
+S1,7003,3,78,F4 hybrid rule,delta=2.0,82.0,4.0,0.0,,,0.0
+S1,7003,3,78,F4 hybrid rule,delta=3.0,82.0,4.0,0.0,,,0.0
+S1,7003,3,78,F4 hybrid rule,delta=5.0,82.0,4.0,0.0,,,0.0
+S1,7003,3,78,F4 hybrid rule,delta=inf,82.0,4.0,0.0,,,0.0
+S1,7003,3,78,"Strong stability, MinSum seats",-,81.0,3.0,0.0,,,0.0
+S1,7003,3,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.23
+S1,7003,3,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.17
+S1,7003,3,78,F3/E14 min-unfair ILP,B=0.75k,80.0,2.0,1.0,Optimal,1.0,0.25
+S1,7003,3,78,F3/E14 min-unfair ILP,B=1.0k,81.0,3.0,0.0,Optimal,0.0,0.24
+S1,7004,5,77,STB lottery,-,77.0,0.0,4.0,,,0.0
+S1,7004,5,77,F1 STB + SIC,-,77.0,0.0,4.0,,,0.0
+S1,7004,5,77,F4 hybrid rule,delta=0.0,77.0,0.0,4.0,,,0.0
+S1,7004,5,77,F4 hybrid rule,delta=1.0,79.0,2.0,2.0,,,0.0
+S1,7004,5,77,F4 hybrid rule,delta=2.0,82.0,5.0,0.0,,,0.0
+S1,7004,5,77,F4 hybrid rule,delta=3.0,82.0,5.0,0.0,,,0.0
+S1,7004,5,77,F4 hybrid rule,delta=5.0,82.0,5.0,0.0,,,0.0
+S1,7004,5,77,F4 hybrid rule,delta=inf,82.0,5.0,0.0,,,0.0
+S1,7004,5,77,"Strong stability, MinSum seats",-,82.0,5.0,0.0,,,0.0
+S1,7004,5,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,3.0,Optimal,3.0,0.21
+S1,7004,5,77,F3/E14 min-unfair ILP,B=0.25k,78.0,1.0,2.0,Optimal,2.0,0.24
+S1,7004,5,77,F3/E14 min-unfair ILP,B=0.5k,79.0,2.0,1.0,Optimal,1.0,0.27
+S1,7004,5,77,F3/E14 min-unfair ILP,B=0.75k,81.0,4.0,1.0,Optimal,1.0,0.32
+S1,7004,5,77,F3/E14 min-unfair ILP,B=1.0k,82.0,5.0,0.0,Optimal,0.0,0.38
+S1,7005,2,77,STB lottery,-,77.0,0.0,5.0,,,0.0
+S1,7005,2,77,F1 STB + SIC,-,77.0,0.0,5.0,,,0.0
+S1,7005,2,77,F4 hybrid rule,delta=0.0,77.0,0.0,5.0,,,0.0
+S1,7005,2,77,F4 hybrid rule,delta=1.0,79.0,2.0,2.0,,,0.0
+S1,7005,2,77,F4 hybrid rule,delta=2.0,79.0,2.0,3.0,,,0.0
+S1,7005,2,77,F4 hybrid rule,delta=3.0,82.0,5.0,0.0,,,0.0
+S1,7005,2,77,F4 hybrid rule,delta=5.0,82.0,5.0,0.0,,,0.0
+S1,7005,2,77,F4 hybrid rule,delta=inf,82.0,5.0,0.0,,,0.0
+S1,7005,2,77,"Strong stability, MinSum seats",-,79.0,2.0,0.0,,,0.0
+S1,7005,2,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,4.0,Optimal,4.0,0.21
+S1,7005,2,77,F3/E14 min-unfair ILP,B=0.5k,78.0,1.0,1.0,Optimal,1.0,0.15
+S1,7005,2,77,F3/E14 min-unfair ILP,B=1.0k,79.0,2.0,0.0,Optimal,0.0,0.17
+S1,7006,1,79,STB lottery,-,79.0,0.0,1.0,,,0.0
+S1,7006,1,79,F1 STB + SIC,-,79.0,0.0,1.0,,,0.0
+S1,7006,1,79,F4 hybrid rule,delta=0.0,79.0,0.0,1.0,,,0.0
+S1,7006,1,79,F4 hybrid rule,delta=1.0,80.0,1.0,0.0,,,0.0
+S1,7006,1,79,F4 hybrid rule,delta=2.0,80.0,1.0,0.0,,,0.0
+S1,7006,1,79,F4 hybrid rule,delta=3.0,80.0,1.0,0.0,,,0.0
+S1,7006,1,79,F4 hybrid rule,delta=5.0,80.0,1.0,0.0,,,0.0
+S1,7006,1,79,F4 hybrid rule,delta=inf,80.0,1.0,0.0,,,0.0
+S1,7006,1,79,"Strong stability, MinSum seats",-,80.0,1.0,0.0,,,0.0
+S1,7006,1,79,F3/E14 min-unfair ILP,B=0.0k,79.0,0.0,1.0,Optimal,1.0,0.13
+S1,7006,1,79,F3/E14 min-unfair ILP,B=1.0k,80.0,1.0,0.0,Optimal,0.0,0.14
+S1,7007,4,78,STB lottery,-,78.0,0.0,5.0,,,0.0
+S1,7007,4,78,F1 STB + SIC,-,78.0,0.0,5.0,,,0.0
+S1,7007,4,78,F4 hybrid rule,delta=0.0,78.0,0.0,5.0,,,0.0
+S1,7007,4,78,F4 hybrid rule,delta=1.0,79.0,1.0,3.0,,,0.0
+S1,7007,4,78,F4 hybrid rule,delta=2.0,82.0,4.0,0.0,,,0.0
+S1,7007,4,78,F4 hybrid rule,delta=3.0,82.0,4.0,0.0,,,0.0
+S1,7007,4,78,F4 hybrid rule,delta=5.0,82.0,4.0,0.0,,,0.0
+S1,7007,4,78,F4 hybrid rule,delta=inf,82.0,4.0,0.0,,,0.0
+S1,7007,4,78,"Strong stability, MinSum seats",-,82.0,4.0,0.0,,,0.0
+S1,7007,4,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,5.0,Optimal,5.0,0.24
+S1,7007,4,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,3.0,Optimal,3.0,0.22
+S1,7007,4,78,F3/E14 min-unfair ILP,B=0.5k,80.0,2.0,2.0,Optimal,2.0,0.26
+S1,7007,4,78,F3/E14 min-unfair ILP,B=0.75k,81.0,3.0,1.0,Optimal,1.0,0.31
+S1,7007,4,78,F3/E14 min-unfair ILP,B=1.0k,82.0,4.0,0.0,Optimal,0.0,0.26
+S1,7008,2,77,STB lottery,-,77.0,0.0,2.0,,,0.0
+S1,7008,2,77,F1 STB + SIC,-,77.0,0.0,2.0,,,0.0
+S1,7008,2,77,F4 hybrid rule,delta=0.0,77.0,0.0,2.0,,,0.0
+S1,7008,2,77,F4 hybrid rule,delta=1.0,79.0,2.0,0.0,,,0.0
+S1,7008,2,77,F4 hybrid rule,delta=2.0,79.0,2.0,0.0,,,0.0
+S1,7008,2,77,F4 hybrid rule,delta=3.0,79.0,2.0,0.0,,,0.0
+S1,7008,2,77,F4 hybrid rule,delta=5.0,79.0,2.0,0.0,,,0.0
+S1,7008,2,77,F4 hybrid rule,delta=inf,79.0,2.0,0.0,,,0.0
+S1,7008,2,77,"Strong stability, MinSum seats",-,79.0,2.0,0.0,,,0.0
+S1,7008,2,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,2.0,Optimal,2.0,0.2
+S1,7008,2,77,F3/E14 min-unfair ILP,B=0.5k,78.0,1.0,1.0,Optimal,1.0,0.21
+S1,7008,2,77,F3/E14 min-unfair ILP,B=1.0k,79.0,2.0,0.0,Optimal,0.0,0.23
+S1,7009,0,78,STB lottery,-,78.0,0.0,1.0,,,0.0
+S1,7009,0,78,F1 STB + SIC,-,78.0,0.0,2.0,,,0.0
+S1,7009,0,78,F4 hybrid rule,delta=0.0,78.0,0.0,1.0,,,0.0
+S1,7009,0,78,F4 hybrid rule,delta=1.0,79.0,1.0,0.0,,,0.0
+S1,7009,0,78,F4 hybrid rule,delta=2.0,79.0,1.0,0.0,,,0.0
+S1,7009,0,78,F4 hybrid rule,delta=3.0,79.0,1.0,0.0,,,0.0
+S1,7009,0,78,F4 hybrid rule,delta=5.0,79.0,1.0,0.0,,,0.0
+S1,7009,0,78,F4 hybrid rule,delta=inf,79.0,1.0,0.0,,,0.0
+S1,7009,0,78,"Strong stability, MinSum seats",-,78.0,0.0,0.0,,,0.0
+S1,7009,0,78,F3/E14 min-unfair ILP,,78.0,0.0,0.0,Optimal,0.0,0.13
+S1,7010,4,77,STB lottery,-,77.0,0.0,5.0,,,0.0
+S1,7010,4,77,F1 STB + SIC,-,77.0,0.0,5.0,,,0.0
+S1,7010,4,77,F4 hybrid rule,delta=0.0,77.0,0.0,5.0,,,0.0
+S1,7010,4,77,F4 hybrid rule,delta=1.0,80.0,3.0,2.0,,,0.0
+S1,7010,4,77,F4 hybrid rule,delta=2.0,81.0,4.0,0.0,,,0.0
+S1,7010,4,77,F4 hybrid rule,delta=3.0,81.0,4.0,0.0,,,0.0
+S1,7010,4,77,F4 hybrid rule,delta=5.0,81.0,4.0,0.0,,,0.0
+S1,7010,4,77,F4 hybrid rule,delta=inf,81.0,4.0,0.0,,,0.0
+S1,7010,4,77,"Strong stability, MinSum seats",-,81.0,4.0,0.0,,,0.0
+S1,7010,4,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,4.0,Optimal,4.0,0.14
+S1,7010,4,77,F3/E14 min-unfair ILP,B=0.25k,78.0,1.0,3.0,Optimal,3.0,0.15
+S1,7010,4,77,F3/E14 min-unfair ILP,B=0.5k,79.0,2.0,2.0,Optimal,2.0,0.17
+S1,7010,4,77,F3/E14 min-unfair ILP,B=0.75k,80.0,3.0,1.0,Optimal,1.0,0.2
+S1,7010,4,77,F3/E14 min-unfair ILP,B=1.0k,81.0,4.0,0.0,Optimal,0.0,0.21
+S1,7011,5,78,STB lottery,-,78.0,0.0,6.0,,,0.0
+S1,7011,5,78,F1 STB + SIC,-,78.0,0.0,4.0,,,0.0
+S1,7011,5,78,F4 hybrid rule,delta=0.0,78.0,0.0,6.0,,,0.0
+S1,7011,5,78,F4 hybrid rule,delta=1.0,82.0,4.0,2.0,,,0.0
+S1,7011,5,78,F4 hybrid rule,delta=2.0,81.0,3.0,3.0,,,0.0
+S1,7011,5,78,F4 hybrid rule,delta=3.0,83.0,5.0,0.0,,,0.0
+S1,7011,5,78,F4 hybrid rule,delta=5.0,83.0,5.0,0.0,,,0.0
+S1,7011,5,78,F4 hybrid rule,delta=inf,83.0,5.0,0.0,,,0.0
+S1,7011,5,78,"Strong stability, MinSum seats",-,83.0,5.0,0.0,,,0.0
+S1,7011,5,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.2
+S1,7011,5,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.21
+S1,7011,5,78,F3/E14 min-unfair ILP,B=0.5k,80.0,2.0,2.0,Optimal,2.0,0.24
+S1,7011,5,78,F3/E14 min-unfair ILP,B=0.75k,82.0,4.0,1.0,Optimal,1.0,0.55
+S1,7011,5,78,F3/E14 min-unfair ILP,B=1.0k,83.0,5.0,0.0,Optimal,0.0,0.65
+S1,7012,2,78,STB lottery,-,78.0,0.0,1.0,,,0.0
+S1,7012,2,78,F1 STB + SIC,-,78.0,0.0,1.0,,,0.0
+S1,7012,2,78,F4 hybrid rule,delta=0.0,78.0,0.0,1.0,,,0.0
+S1,7012,2,78,F4 hybrid rule,delta=1.0,80.0,2.0,0.0,,,0.0
+S1,7012,2,78,F4 hybrid rule,delta=2.0,80.0,2.0,0.0,,,0.0
+S1,7012,2,78,F4 hybrid rule,delta=3.0,80.0,2.0,0.0,,,0.0
+S1,7012,2,78,F4 hybrid rule,delta=5.0,80.0,2.0,0.0,,,0.0
+S1,7012,2,78,F4 hybrid rule,delta=inf,80.0,2.0,0.0,,,0.0
+S1,7012,2,78,"Strong stability, MinSum seats",-,80.0,2.0,0.0,,,0.0
+S1,7012,2,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,1.0,Optimal,1.0,0.13
+S1,7012,2,78,F3/E14 min-unfair ILP,B=0.5k,79.0,1.0,1.0,Optimal,1.0,0.14
+S1,7012,2,78,F3/E14 min-unfair ILP,B=1.0k,80.0,2.0,0.0,Optimal,0.0,0.17
+S1,7013,3,78,STB lottery,-,78.0,0.0,7.0,,,0.0
+S1,7013,3,78,F1 STB + SIC,-,78.0,0.0,7.0,,,0.0
+S1,7013,3,78,F4 hybrid rule,delta=0.0,78.0,0.0,5.0,,,0.0
+S1,7013,3,78,F4 hybrid rule,delta=1.0,81.0,3.0,0.0,,,0.0
+S1,7013,3,78,F4 hybrid rule,delta=2.0,81.0,3.0,0.0,,,0.0
+S1,7013,3,78,F4 hybrid rule,delta=3.0,81.0,3.0,0.0,,,0.0
+S1,7013,3,78,F4 hybrid rule,delta=5.0,81.0,3.0,0.0,,,0.0
+S1,7013,3,78,F4 hybrid rule,delta=inf,81.0,3.0,0.0,,,0.0
+S1,7013,3,78,"Strong stability, MinSum seats",-,81.0,3.0,0.0,,,0.0
+S1,7013,3,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.29
+S1,7013,3,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.23
+S1,7013,3,78,F3/E14 min-unfair ILP,B=0.75k,80.0,2.0,1.0,Optimal,1.0,0.18
+S1,7013,3,78,F3/E14 min-unfair ILP,B=1.0k,81.0,3.0,0.0,Optimal,0.0,0.2
+S1,7014,2,78,STB lottery,-,78.0,0.0,3.0,,,0.0
+S1,7014,2,78,F1 STB + SIC,-,78.0,0.0,5.0,,,0.0
+S1,7014,2,78,F4 hybrid rule,delta=0.0,78.0,0.0,5.0,,,0.0
+S1,7014,2,78,F4 hybrid rule,delta=1.0,80.0,2.0,2.0,,,0.0
+S1,7014,2,78,F4 hybrid rule,delta=2.0,82.0,4.0,0.0,,,0.0
+S1,7014,2,78,F4 hybrid rule,delta=3.0,82.0,4.0,0.0,,,0.0
+S1,7014,2,78,F4 hybrid rule,delta=5.0,82.0,4.0,0.0,,,0.0
+S1,7014,2,78,F4 hybrid rule,delta=inf,82.0,4.0,0.0,,,0.0
+S1,7014,2,78,"Strong stability, MinSum seats",-,80.0,2.0,0.0,,,0.0
+S1,7014,2,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.15
+S1,7014,2,78,F3/E14 min-unfair ILP,B=0.5k,79.0,1.0,1.0,Optimal,1.0,0.16
+S1,7014,2,78,F3/E14 min-unfair ILP,B=1.0k,80.0,2.0,0.0,Optimal,0.0,0.2
+S1,7015,4,77,STB lottery,-,77.0,0.0,4.0,,,0.0
+S1,7015,4,77,F1 STB + SIC,-,77.0,0.0,4.0,,,0.0
+S1,7015,4,77,F4 hybrid rule,delta=0.0,77.0,0.0,4.0,,,0.0
+S1,7015,4,77,F4 hybrid rule,delta=1.0,79.0,2.0,2.0,,,0.0
+S1,7015,4,77,F4 hybrid rule,delta=2.0,81.0,4.0,0.0,,,0.0
+S1,7015,4,77,F4 hybrid rule,delta=3.0,81.0,4.0,0.0,,,0.0
+S1,7015,4,77,F4 hybrid rule,delta=5.0,81.0,4.0,0.0,,,0.0
+S1,7015,4,77,F4 hybrid rule,delta=inf,81.0,4.0,0.0,,,0.0
+S1,7015,4,77,"Strong stability, MinSum seats",-,81.0,4.0,0.0,,,0.0
+S1,7015,4,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,2.0,Optimal,2.0,0.12
+S1,7015,4,77,F3/E14 min-unfair ILP,B=0.25k,78.0,1.0,1.0,Optimal,1.0,0.14
+S1,7015,4,77,F3/E14 min-unfair ILP,B=0.5k,79.0,2.0,1.0,Optimal,1.0,0.15
+S1,7015,4,77,F3/E14 min-unfair ILP,B=0.75k,80.0,3.0,1.0,Optimal,1.0,0.18
+S1,7015,4,77,F3/E14 min-unfair ILP,B=1.0k,81.0,4.0,0.0,Optimal,0.0,0.23
+S1,7016,2,76,STB lottery,-,76.0,0.0,4.0,,,0.0
+S1,7016,2,76,F1 STB + SIC,-,76.0,0.0,4.0,,,0.0
+S1,7016,2,76,F4 hybrid rule,delta=0.0,76.0,0.0,4.0,,,0.0
+S1,7016,2,76,F4 hybrid rule,delta=1.0,79.0,3.0,2.0,,,0.0
+S1,7016,2,76,F4 hybrid rule,delta=2.0,81.0,5.0,0.0,,,0.0
+S1,7016,2,76,F4 hybrid rule,delta=3.0,81.0,5.0,0.0,,,0.0
+S1,7016,2,76,F4 hybrid rule,delta=5.0,81.0,5.0,0.0,,,0.0
+S1,7016,2,76,F4 hybrid rule,delta=inf,81.0,5.0,0.0,,,0.0
+S1,7016,2,76,"Strong stability, MinSum seats",-,78.0,2.0,0.0,,,0.0
+S1,7016,2,76,F3/E14 min-unfair ILP,B=0.0k,76.0,0.0,3.0,Optimal,3.0,0.18
+S1,7016,2,76,F3/E14 min-unfair ILP,B=0.5k,77.0,1.0,2.0,Optimal,2.0,0.23
+S1,7016,2,76,F3/E14 min-unfair ILP,B=1.0k,78.0,2.0,0.0,Optimal,0.0,0.34
+S1,7017,4,78,STB lottery,-,78.0,0.0,5.0,,,0.0
+S1,7017,4,78,F1 STB + SIC,-,78.0,0.0,5.0,,,0.0
+S1,7017,4,78,F4 hybrid rule,delta=0.0,78.0,0.0,5.0,,,0.0
+S1,7017,4,78,F4 hybrid rule,delta=1.0,79.0,1.0,4.0,,,0.0
+S1,7017,4,78,F4 hybrid rule,delta=2.0,82.0,4.0,0.0,,,0.0
+S1,7017,4,78,F4 hybrid rule,delta=3.0,82.0,4.0,0.0,,,0.0
+S1,7017,4,78,F4 hybrid rule,delta=5.0,82.0,4.0,0.0,,,0.0
+S1,7017,4,78,F4 hybrid rule,delta=inf,82.0,4.0,0.0,,,0.0
+S1,7017,4,78,"Strong stability, MinSum seats",-,82.0,4.0,0.0,,,0.0
+S1,7017,4,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.21
+S1,7017,4,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.22
+S1,7017,4,78,F3/E14 min-unfair ILP,B=0.5k,80.0,2.0,1.0,Optimal,1.0,0.24
+S1,7017,4,78,F3/E14 min-unfair ILP,B=0.75k,81.0,3.0,1.0,Optimal,1.0,0.3
+S1,7017,4,78,F3/E14 min-unfair ILP,B=1.0k,82.0,4.0,0.0,Optimal,0.0,0.3
+S1,7018,5,78,STB lottery,-,78.0,0.0,2.0,,,0.0
+S1,7018,5,78,F1 STB + SIC,-,78.0,0.0,5.0,,,0.0
+S1,7018,5,78,F4 hybrid rule,delta=0.0,78.0,0.0,2.0,,,0.0
+S1,7018,5,78,F4 hybrid rule,delta=1.0,78.0,0.0,2.0,,,0.0
+S1,7018,5,78,F4 hybrid rule,delta=2.0,80.0,2.0,3.0,,,0.0
+S1,7018,5,78,F4 hybrid rule,delta=3.0,80.0,2.0,4.0,,,0.0
+S1,7018,5,78,F4 hybrid rule,delta=5.0,83.0,5.0,0.0,,,0.0
+S1,7018,5,78,F4 hybrid rule,delta=inf,83.0,5.0,0.0,,,0.0
+S1,7018,5,78,"Strong stability, MinSum seats",-,83.0,5.0,0.0,,,0.0
+S1,7018,5,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,1.0,Optimal,1.0,0.19
+S1,7018,5,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,1.0,Optimal,1.0,0.2
+S1,7018,5,78,F3/E14 min-unfair ILP,B=0.5k,80.0,2.0,1.0,Optimal,1.0,0.16
+S1,7018,5,78,F3/E14 min-unfair ILP,B=0.75k,82.0,4.0,1.0,Optimal,1.0,0.5
+S1,7018,5,78,F3/E14 min-unfair ILP,B=1.0k,83.0,5.0,0.0,Optimal,0.0,0.35
+S1,7019,3,78,STB lottery,-,78.0,0.0,5.0,,,0.0
+S1,7019,3,78,F1 STB + SIC,-,78.0,0.0,3.0,,,0.0
+S1,7019,3,78,F4 hybrid rule,delta=0.0,78.0,0.0,3.0,,,0.0
+S1,7019,3,78,F4 hybrid rule,delta=1.0,81.0,3.0,0.0,,,0.0
+S1,7019,3,78,F4 hybrid rule,delta=2.0,81.0,3.0,0.0,,,0.0
+S1,7019,3,78,F4 hybrid rule,delta=3.0,81.0,3.0,0.0,,,0.0
+S1,7019,3,78,F4 hybrid rule,delta=5.0,81.0,3.0,0.0,,,0.0
+S1,7019,3,78,F4 hybrid rule,delta=inf,81.0,3.0,0.0,,,0.0
+S1,7019,3,78,"Strong stability, MinSum seats",-,81.0,3.0,0.0,,,0.0
+S1,7019,3,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.22
+S1,7019,3,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.23
+S1,7019,3,78,F3/E14 min-unfair ILP,B=0.75k,80.0,2.0,1.0,Optimal,1.0,0.21
+S1,7019,3,78,F3/E14 min-unfair ILP,B=1.0k,81.0,3.0,0.0,Optimal,0.0,0.22
+S1,7020,3,78,STB lottery,-,78.0,0.0,3.0,,,0.0
+S1,7020,3,78,F1 STB + SIC,-,78.0,0.0,4.0,,,0.0
+S1,7020,3,78,F4 hybrid rule,delta=0.0,78.0,0.0,4.0,,,0.0
+S1,7020,3,78,F4 hybrid rule,delta=1.0,80.0,2.0,2.0,,,0.0
+S1,7020,3,78,F4 hybrid rule,delta=2.0,81.0,3.0,0.0,,,0.0
+S1,7020,3,78,F4 hybrid rule,delta=3.0,81.0,3.0,0.0,,,0.0
+S1,7020,3,78,F4 hybrid rule,delta=5.0,81.0,3.0,0.0,,,0.0
+S1,7020,3,78,F4 hybrid rule,delta=inf,81.0,3.0,0.0,,,0.0
+S1,7020,3,78,"Strong stability, MinSum seats",-,81.0,3.0,0.0,,,0.0
+S1,7020,3,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.34
+S1,7020,3,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.23
+S1,7020,3,78,F3/E14 min-unfair ILP,B=0.75k,80.0,2.0,1.0,Optimal,1.0,0.36
+S1,7020,3,78,F3/E14 min-unfair ILP,B=1.0k,81.0,3.0,0.0,Optimal,0.0,0.36
+S1,7021,2,78,STB lottery,-,78.0,0.0,4.0,,,0.0
+S1,7021,2,78,F1 STB + SIC,-,78.0,0.0,4.0,,,0.0
+S1,7021,2,78,F4 hybrid rule,delta=0.0,78.0,0.0,4.0,,,0.0
+S1,7021,2,78,F4 hybrid rule,delta=1.0,80.0,2.0,0.0,,,0.0
+S1,7021,2,78,F4 hybrid rule,delta=2.0,80.0,2.0,0.0,,,0.0
+S1,7021,2,78,F4 hybrid rule,delta=3.0,80.0,2.0,0.0,,,0.0
+S1,7021,2,78,F4 hybrid rule,delta=5.0,80.0,2.0,0.0,,,0.0
+S1,7021,2,78,F4 hybrid rule,delta=inf,80.0,2.0,0.0,,,0.0
+S1,7021,2,78,"Strong stability, MinSum seats",-,80.0,2.0,0.0,,,0.0
+S1,7021,2,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,4.0,Optimal,4.0,0.17
+S1,7021,2,78,F3/E14 min-unfair ILP,B=0.5k,79.0,1.0,1.0,Optimal,1.0,0.19
+S1,7021,2,78,F3/E14 min-unfair ILP,B=1.0k,80.0,2.0,0.0,Optimal,0.0,0.35
+S1,7022,4,78,STB lottery,-,78.0,0.0,7.0,,,0.0
+S1,7022,4,78,F1 STB + SIC,-,78.0,0.0,4.0,,,0.0
+S1,7022,4,78,F4 hybrid rule,delta=0.0,78.0,0.0,4.0,,,0.0
+S1,7022,4,78,F4 hybrid rule,delta=1.0,80.0,2.0,2.0,,,0.0
+S1,7022,4,78,F4 hybrid rule,delta=2.0,82.0,4.0,0.0,,,0.0
+S1,7022,4,78,F4 hybrid rule,delta=3.0,82.0,4.0,0.0,,,0.0
+S1,7022,4,78,F4 hybrid rule,delta=5.0,82.0,4.0,0.0,,,0.0
+S1,7022,4,78,F4 hybrid rule,delta=inf,82.0,4.0,0.0,,,0.0
+S1,7022,4,78,"Strong stability, MinSum seats",-,82.0,4.0,0.0,,,0.0
+S1,7022,4,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,4.0,Optimal,4.0,0.2
+S1,7022,4,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.22
+S1,7022,4,78,F3/E14 min-unfair ILP,B=0.5k,80.0,2.0,1.0,Optimal,1.0,0.25
+S1,7022,4,78,F3/E14 min-unfair ILP,B=0.75k,81.0,3.0,1.0,Optimal,1.0,0.5
+S1,7022,4,78,F3/E14 min-unfair ILP,B=1.0k,82.0,4.0,0.0,Optimal,0.0,0.33
+S1,7023,3,78,STB lottery,-,78.0,0.0,5.0,,,0.0
+S1,7023,3,78,F1 STB + SIC,-,78.0,0.0,5.0,,,0.0
+S1,7023,3,78,F4 hybrid rule,delta=0.0,78.0,0.0,5.0,,,0.0
+S1,7023,3,78,F4 hybrid rule,delta=1.0,81.0,3.0,0.0,,,0.0
+S1,7023,3,78,F4 hybrid rule,delta=2.0,81.0,3.0,0.0,,,0.0
+S1,7023,3,78,F4 hybrid rule,delta=3.0,81.0,3.0,0.0,,,0.0
+S1,7023,3,78,F4 hybrid rule,delta=5.0,81.0,3.0,0.0,,,0.0
+S1,7023,3,78,F4 hybrid rule,delta=inf,81.0,3.0,0.0,,,0.0
+S1,7023,3,78,"Strong stability, MinSum seats",-,81.0,3.0,0.0,,,0.0
+S1,7023,3,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,4.0,Optimal,4.0,0.2
+S1,7023,3,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,3.0,Optimal,3.0,0.23
+S1,7023,3,78,F3/E14 min-unfair ILP,B=0.75k,80.0,2.0,1.0,Optimal,1.0,0.26
+S1,7023,3,78,F3/E14 min-unfair ILP,B=1.0k,81.0,3.0,0.0,Optimal,0.0,0.25
+S1,7024,2,78,STB lottery,-,78.0,0.0,2.0,,,0.0
+S1,7024,2,78,F1 STB + SIC,-,78.0,0.0,3.0,,,0.0
+S1,7024,2,78,F4 hybrid rule,delta=0.0,78.0,0.0,2.0,,,0.0
+S1,7024,2,78,F4 hybrid rule,delta=1.0,80.0,2.0,0.0,,,0.0
+S1,7024,2,78,F4 hybrid rule,delta=2.0,80.0,2.0,0.0,,,0.0
+S1,7024,2,78,F4 hybrid rule,delta=3.0,80.0,2.0,0.0,,,0.0
+S1,7024,2,78,F4 hybrid rule,delta=5.0,80.0,2.0,0.0,,,0.0
+S1,7024,2,78,F4 hybrid rule,delta=inf,80.0,2.0,0.0,,,0.0
+S1,7024,2,78,"Strong stability, MinSum seats",-,80.0,2.0,0.0,,,0.0
+S1,7024,2,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,2.0,Optimal,2.0,0.21
+S1,7024,2,78,F3/E14 min-unfair ILP,B=0.5k,79.0,1.0,1.0,Optimal,1.0,0.23
+S1,7024,2,78,F3/E14 min-unfair ILP,B=1.0k,80.0,2.0,0.0,Optimal,0.0,0.25
+S1,7025,1,77,STB lottery,-,77.0,0.0,1.0,,,0.0
+S1,7025,1,77,F1 STB + SIC,-,77.0,0.0,1.0,,,0.0
+S1,7025,1,77,F4 hybrid rule,delta=0.0,77.0,0.0,1.0,,,0.0
+S1,7025,1,77,F4 hybrid rule,delta=1.0,78.0,1.0,0.0,,,0.0
+S1,7025,1,77,F4 hybrid rule,delta=2.0,82.0,5.0,0.0,,,0.0
+S1,7025,1,77,F4 hybrid rule,delta=3.0,82.0,5.0,0.0,,,0.0
+S1,7025,1,77,F4 hybrid rule,delta=5.0,82.0,5.0,0.0,,,0.0
+S1,7025,1,77,F4 hybrid rule,delta=inf,82.0,5.0,0.0,,,0.0
+S1,7025,1,77,"Strong stability, MinSum seats",-,78.0,1.0,0.0,,,0.0
+S1,7025,1,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,1.0,Optimal,1.0,0.27
+S1,7025,1,77,F3/E14 min-unfair ILP,B=1.0k,78.0,1.0,0.0,Optimal,0.0,0.22
+S1,7026,5,78,STB lottery,-,78.0,0.0,3.0,,,0.0
+S1,7026,5,78,F1 STB + SIC,-,78.0,0.0,3.0,,,0.0
+S1,7026,5,78,F4 hybrid rule,delta=0.0,78.0,0.0,3.0,,,0.0
+S1,7026,5,78,F4 hybrid rule,delta=1.0,79.0,1.0,4.0,,,0.0
+S1,7026,5,78,F4 hybrid rule,delta=2.0,83.0,5.0,0.0,,,0.0
+S1,7026,5,78,F4 hybrid rule,delta=3.0,83.0,5.0,0.0,,,0.0
+S1,7026,5,78,F4 hybrid rule,delta=5.0,83.0,5.0,0.0,,,0.0
+S1,7026,5,78,F4 hybrid rule,delta=inf,83.0,5.0,0.0,,,0.0
+S1,7026,5,78,"Strong stability, MinSum seats",-,83.0,5.0,0.0,,,0.0
+S1,7026,5,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,3.0,Optimal,3.0,0.22
+S1,7026,5,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,2.0,Optimal,2.0,0.23
+S1,7026,5,78,F3/E14 min-unfair ILP,B=0.5k,80.0,2.0,1.0,Optimal,1.0,0.31
+S1,7026,5,78,F3/E14 min-unfair ILP,B=0.75k,82.0,4.0,1.0,Optimal,1.0,0.25
+S1,7026,5,78,F3/E14 min-unfair ILP,B=1.0k,83.0,5.0,0.0,Optimal,0.0,0.23
+S1,7027,1,78,STB lottery,-,78.0,0.0,3.0,,,0.0
+S1,7027,1,78,F1 STB + SIC,-,78.0,0.0,3.0,,,0.0
+S1,7027,1,78,F4 hybrid rule,delta=0.0,78.0,0.0,2.0,,,0.0
+S1,7027,1,78,F4 hybrid rule,delta=1.0,79.0,1.0,0.0,,,0.0
+S1,7027,1,78,F4 hybrid rule,delta=2.0,79.0,1.0,0.0,,,0.0
+S1,7027,1,78,F4 hybrid rule,delta=3.0,79.0,1.0,0.0,,,0.0
+S1,7027,1,78,F4 hybrid rule,delta=5.0,79.0,1.0,0.0,,,0.0
+S1,7027,1,78,F4 hybrid rule,delta=inf,79.0,1.0,0.0,,,0.0
+S1,7027,1,78,"Strong stability, MinSum seats",-,79.0,1.0,0.0,,,0.0
+S1,7027,1,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,2.0,Optimal,2.0,0.15
+S1,7027,1,78,F3/E14 min-unfair ILP,B=1.0k,79.0,1.0,0.0,Optimal,0.0,0.16
+S1,7028,3,78,STB lottery,-,78.0,0.0,2.0,,,0.0
+S1,7028,3,78,F1 STB + SIC,-,78.0,0.0,3.0,,,0.0
+S1,7028,3,78,F4 hybrid rule,delta=0.0,78.0,0.0,3.0,,,0.0
+S1,7028,3,78,F4 hybrid rule,delta=1.0,81.0,3.0,0.0,,,0.0
+S1,7028,3,78,F4 hybrid rule,delta=2.0,81.0,3.0,0.0,,,0.0
+S1,7028,3,78,F4 hybrid rule,delta=3.0,81.0,3.0,0.0,,,0.0
+S1,7028,3,78,F4 hybrid rule,delta=5.0,81.0,3.0,0.0,,,0.0
+S1,7028,3,78,F4 hybrid rule,delta=inf,81.0,3.0,0.0,,,0.0
+S1,7028,3,78,"Strong stability, MinSum seats",-,81.0,3.0,0.0,,,0.0
+S1,7028,3,78,F3/E14 min-unfair ILP,B=0.0k,78.0,0.0,2.0,Optimal,2.0,0.19
+S1,7028,3,78,F3/E14 min-unfair ILP,B=0.25k,79.0,1.0,1.0,Optimal,1.0,0.24
+S1,7028,3,78,F3/E14 min-unfair ILP,B=0.75k,80.0,2.0,1.0,Optimal,1.0,0.22
+S1,7028,3,78,F3/E14 min-unfair ILP,B=1.0k,81.0,3.0,0.0,Optimal,0.0,0.26
+S1,7029,3,77,STB lottery,-,77.0,0.0,4.0,,,0.0
+S1,7029,3,77,F1 STB + SIC,-,77.0,0.0,4.0,,,0.0
+S1,7029,3,77,F4 hybrid rule,delta=0.0,77.0,0.0,4.0,,,0.0
+S1,7029,3,77,F4 hybrid rule,delta=1.0,80.0,3.0,0.0,,,0.0
+S1,7029,3,77,F4 hybrid rule,delta=2.0,80.0,3.0,0.0,,,0.0
+S1,7029,3,77,F4 hybrid rule,delta=3.0,80.0,3.0,0.0,,,0.0
+S1,7029,3,77,F4 hybrid rule,delta=5.0,80.0,3.0,0.0,,,0.0
+S1,7029,3,77,F4 hybrid rule,delta=inf,80.0,3.0,0.0,,,0.0
+S1,7029,3,77,"Strong stability, MinSum seats",-,80.0,3.0,0.0,,,0.0
+S1,7029,3,77,F3/E14 min-unfair ILP,B=0.0k,77.0,0.0,3.0,Optimal,3.0,0.14
+S1,7029,3,77,F3/E14 min-unfair ILP,B=0.25k,78.0,1.0,2.0,Optimal,2.0,0.15
+S1,7029,3,77,F3/E14 min-unfair ILP,B=0.75k,79.0,2.0,1.0,Optimal,1.0,0.19
+S1,7029,3,77,F3/E14 min-unfair ILP,B=1.0k,80.0,3.0,0.0,Optimal,0.0,0.24
+S2,7000,10,310,STB lottery,-,310.0,0.0,13.0,,,0.0
+S2,7000,10,310,F1 STB + SIC,-,310.0,0.0,13.0,,,0.0
+S2,7000,10,310,F4 hybrid rule,delta=0.0,310.0,0.0,10.0,,,0.0
+S2,7000,10,310,F4 hybrid rule,delta=1.0,317.0,7.0,6.0,,,0.0
+S2,7000,10,310,F4 hybrid rule,delta=2.0,320.0,10.0,0.0,,,0.0
+S2,7000,10,310,F4 hybrid rule,delta=3.0,320.0,10.0,0.0,,,0.0
+S2,7000,10,310,F4 hybrid rule,delta=5.0,320.0,10.0,0.0,,,0.0
+S2,7000,10,310,F4 hybrid rule,delta=inf,320.0,10.0,0.0,,,0.0
+S2,7000,10,310,"Strong stability, MinSum seats",-,320.0,10.0,0.0,,,0.0
+S2,7000,10,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,7.0,Optimal,7.0,1.27
+S2,7000,10,310,F3/E14 min-unfair ILP,B=0.25k,312.0,2.0,5.0,Optimal,5.0,1.88
+S2,7000,10,310,F3/E14 min-unfair ILP,B=0.5k,315.0,5.0,4.0,Optimal,4.0,5.92
+S2,7000,10,310,F3/E14 min-unfair ILP,B=0.75k,318.0,8.0,2.0,Optimal,2.0,9.07
+S2,7000,10,310,F3/E14 min-unfair ILP,B=1.0k,320.0,10.0,0.0,Optimal,0.0,3.73
+S2,7001,14,309,STB lottery,-,309.0,0.0,11.0,,,0.0
+S2,7001,14,309,F1 STB + SIC,-,309.0,0.0,15.0,,,0.0
+S2,7001,14,309,F4 hybrid rule,delta=0.0,309.0,0.0,11.0,,,0.0
+S2,7001,14,309,F4 hybrid rule,delta=1.0,315.0,6.0,4.0,,,0.0
+S2,7001,14,309,F4 hybrid rule,delta=2.0,321.0,12.0,3.0,,,0.0
+S2,7001,14,309,F4 hybrid rule,delta=3.0,323.0,14.0,0.0,,,0.0
+S2,7001,14,309,F4 hybrid rule,delta=5.0,323.0,14.0,0.0,,,0.0
+S2,7001,14,309,F4 hybrid rule,delta=inf,323.0,14.0,0.0,,,0.0
+S2,7001,14,309,"Strong stability, MinSum seats",-,323.0,14.0,0.0,,,0.0
+S2,7001,14,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,8.0,Optimal,8.0,1.73
+S2,7001,14,309,F3/E14 min-unfair ILP,B=0.25k,313.0,4.0,3.0,Optimal,3.0,5.95
+S2,7001,14,309,F3/E14 min-unfair ILP,B=0.5k,316.0,7.0,2.0,Optimal,2.0,12.76
+S2,7001,14,309,F3/E14 min-unfair ILP,B=0.75k,319.0,10.0,1.0,Optimal,1.0,10.41
+S2,7001,14,309,F3/E14 min-unfair ILP,B=1.0k,323.0,14.0,0.0,Optimal,0.0,26.52
+S2,7002,4,313,STB lottery,-,313.0,0.0,5.0,,,0.0
+S2,7002,4,313,F1 STB + SIC,-,313.0,0.0,5.0,,,0.0
+S2,7002,4,313,F4 hybrid rule,delta=0.0,313.0,0.0,6.0,,,0.0
+S2,7002,4,313,F4 hybrid rule,delta=1.0,316.0,3.0,2.0,,,0.0
+S2,7002,4,313,F4 hybrid rule,delta=2.0,321.0,8.0,0.0,,,0.0
+S2,7002,4,313,F4 hybrid rule,delta=3.0,321.0,8.0,0.0,,,0.0
+S2,7002,4,313,F4 hybrid rule,delta=5.0,321.0,8.0,0.0,,,0.0
+S2,7002,4,313,F4 hybrid rule,delta=inf,321.0,8.0,0.0,,,0.0
+S2,7002,4,313,"Strong stability, MinSum seats",-,317.0,4.0,0.0,,,0.0
+S2,7002,4,313,F3/E14 min-unfair ILP,B=0.0k,313.0,0.0,3.0,Optimal,3.0,1.47
+S2,7002,4,313,F3/E14 min-unfair ILP,B=0.25k,314.0,1.0,2.0,Optimal,2.0,1.14
+S2,7002,4,313,F3/E14 min-unfair ILP,B=0.5k,315.0,2.0,1.0,Optimal,1.0,1.3
+S2,7002,4,313,F3/E14 min-unfair ILP,B=0.75k,316.0,3.0,1.0,Optimal,1.0,2.02
+S2,7002,4,313,F3/E14 min-unfair ILP,B=1.0k,317.0,4.0,0.0,Optimal,0.0,1.85
+S2,7003,14,312,STB lottery,-,312.0,0.0,9.0,,,0.0
+S2,7003,14,312,F1 STB + SIC,-,312.0,0.0,9.0,,,0.0
+S2,7003,14,312,F4 hybrid rule,delta=0.0,312.0,0.0,8.0,,,0.0
+S2,7003,14,312,F4 hybrid rule,delta=1.0,317.0,5.0,6.0,,,0.0
+S2,7003,14,312,F4 hybrid rule,delta=2.0,320.0,8.0,3.0,,,0.0
+S2,7003,14,312,F4 hybrid rule,delta=3.0,326.0,14.0,0.0,,,0.0
+S2,7003,14,312,F4 hybrid rule,delta=5.0,326.0,14.0,0.0,,,0.0
+S2,7003,14,312,F4 hybrid rule,delta=inf,326.0,14.0,0.0,,,0.0
+S2,7003,14,312,"Strong stability, MinSum seats",-,326.0,14.0,0.0,,,0.0
+S2,7003,14,312,F3/E14 min-unfair ILP,B=0.0k,312.0,0.0,7.0,Optimal,7.0,1.14
+S2,7003,14,312,F3/E14 min-unfair ILP,B=0.25k,316.0,4.0,4.0,Optimal,4.0,2.88
+S2,7003,14,312,F3/E14 min-unfair ILP,B=0.5k,319.0,7.0,2.0,Optimal,2.0,7.17
+S2,7003,14,312,F3/E14 min-unfair ILP,B=0.75k,322.0,10.0,1.0,Optimal,1.0,4.99
+S2,7003,14,312,F3/E14 min-unfair ILP,B=1.0k,326.0,14.0,0.0,Optimal,0.0,6.01
+S2,7004,12,308,STB lottery,-,308.0,0.0,18.0,,,0.0
+S2,7004,12,308,F1 STB + SIC,-,308.0,0.0,15.0,,,0.0
+S2,7004,12,308,F4 hybrid rule,delta=0.0,308.0,0.0,10.0,,,0.0
+S2,7004,12,308,F4 hybrid rule,delta=1.0,314.0,6.0,7.0,,,0.0
+S2,7004,12,308,F4 hybrid rule,delta=2.0,320.0,12.0,0.0,,,0.0
+S2,7004,12,308,F4 hybrid rule,delta=3.0,320.0,12.0,0.0,,,0.0
+S2,7004,12,308,F4 hybrid rule,delta=5.0,320.0,12.0,0.0,,,0.0
+S2,7004,12,308,F4 hybrid rule,delta=inf,320.0,12.0,0.0,,,0.0
+S2,7004,12,308,"Strong stability, MinSum seats",-,320.0,12.0,0.0,,,0.0
+S2,7004,12,308,F3/E14 min-unfair ILP,B=0.0k,308.0,0.0,9.0,Optimal,9.0,1.78
+S2,7004,12,308,F3/E14 min-unfair ILP,B=0.25k,311.0,3.0,6.0,Optimal,6.0,3.45
+S2,7004,12,308,F3/E14 min-unfair ILP,B=0.5k,314.0,6.0,3.0,Optimal,3.0,6.56
+S2,7004,12,308,F3/E14 min-unfair ILP,B=0.75k,317.0,9.0,2.0,Optimal,2.0,13.66
+S2,7004,12,308,F3/E14 min-unfair ILP,B=1.0k,320.0,12.0,0.0,Optimal,0.0,3.59
+S2,7005,16,309,STB lottery,-,309.0,0.0,13.0,,,0.0
+S2,7005,16,309,F1 STB + SIC,-,309.0,0.0,13.0,,,0.0
+S2,7005,16,309,F4 hybrid rule,delta=0.0,309.0,0.0,13.0,,,0.0
+S2,7005,16,309,F4 hybrid rule,delta=1.0,311.0,2.0,10.0,,,0.0
+S2,7005,16,309,F4 hybrid rule,delta=2.0,320.0,11.0,3.0,,,0.0
+S2,7005,16,309,F4 hybrid rule,delta=3.0,319.0,10.0,4.0,,,0.0
+S2,7005,16,309,F4 hybrid rule,delta=5.0,325.0,16.0,0.0,,,0.0
+S2,7005,16,309,F4 hybrid rule,delta=inf,325.0,16.0,0.0,,,0.0
+S2,7005,16,309,"Strong stability, MinSum seats",-,325.0,16.0,0.0,,,0.0
+S2,7005,16,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,10.0,Optimal,10.0,1.23
+S2,7005,16,309,F3/E14 min-unfair ILP,B=0.25k,313.0,4.0,7.0,Optimal,7.0,4.17
+S2,7005,16,309,F3/E14 min-unfair ILP,B=0.5k,317.0,8.0,4.0,Optimal,4.0,10.08
+S2,7005,16,309,F3/E14 min-unfair ILP,B=0.75k,321.0,12.0,1.0,Optimal,1.0,23.47
+S2,7005,16,309,F3/E14 min-unfair ILP,B=1.0k,325.0,16.0,0.0,Optimal,0.0,11.55
+S2,7006,7,308,STB lottery,-,308.0,0.0,11.0,,,0.0
+S2,7006,7,308,F1 STB + SIC,-,308.0,0.0,11.0,,,0.0
+S2,7006,7,308,F4 hybrid rule,delta=0.0,308.0,0.0,12.0,,,0.0
+S2,7006,7,308,F4 hybrid rule,delta=1.0,311.0,3.0,4.0,,,0.0
+S2,7006,7,308,F4 hybrid rule,delta=2.0,315.0,7.0,0.0,,,0.0
+S2,7006,7,308,F4 hybrid rule,delta=3.0,315.0,7.0,0.0,,,0.0
+S2,7006,7,308,F4 hybrid rule,delta=5.0,315.0,7.0,0.0,,,0.0
+S2,7006,7,308,F4 hybrid rule,delta=inf,315.0,7.0,0.0,,,0.0
+S2,7006,7,308,"Strong stability, MinSum seats",-,315.0,7.0,0.0,,,0.0
+S2,7006,7,308,F3/E14 min-unfair ILP,B=0.0k,308.0,0.0,6.0,Optimal,6.0,1.38
+S2,7006,7,308,F3/E14 min-unfair ILP,B=0.25k,310.0,2.0,4.0,Optimal,4.0,1.43
+S2,7006,7,308,F3/E14 min-unfair ILP,B=0.5k,312.0,4.0,2.0,Optimal,2.0,1.86
+S2,7006,7,308,F3/E14 min-unfair ILP,B=0.75k,313.0,5.0,1.0,Optimal,1.0,2.36
+S2,7006,7,308,F3/E14 min-unfair ILP,B=1.0k,315.0,7.0,0.0,Optimal,0.0,5.8
+S2,7007,7,310,STB lottery,-,310.0,0.0,11.0,,,0.0
+S2,7007,7,310,F1 STB + SIC,-,310.0,0.0,11.0,,,0.0
+S2,7007,7,310,F4 hybrid rule,delta=0.0,310.0,0.0,8.0,,,0.0
+S2,7007,7,310,F4 hybrid rule,delta=1.0,313.0,3.0,4.0,,,0.0
+S2,7007,7,310,F4 hybrid rule,delta=2.0,317.0,7.0,0.0,,,0.0
+S2,7007,7,310,F4 hybrid rule,delta=3.0,317.0,7.0,0.0,,,0.0
+S2,7007,7,310,F4 hybrid rule,delta=5.0,317.0,7.0,0.0,,,0.0
+S2,7007,7,310,F4 hybrid rule,delta=inf,317.0,7.0,0.0,,,0.0
+S2,7007,7,310,"Strong stability, MinSum seats",-,317.0,7.0,0.0,,,0.0
+S2,7007,7,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,7.0,Optimal,7.0,1.11
+S2,7007,7,310,F3/E14 min-unfair ILP,B=0.25k,312.0,2.0,4.0,Optimal,4.0,0.97
+S2,7007,7,310,F3/E14 min-unfair ILP,B=0.5k,314.0,4.0,2.0,Optimal,2.0,1.86
+S2,7007,7,310,F3/E14 min-unfair ILP,B=0.75k,315.0,5.0,1.0,Optimal,1.0,1.48
+S2,7007,7,310,F3/E14 min-unfair ILP,B=1.0k,317.0,7.0,0.0,Optimal,0.0,2.31
+S2,7008,12,311,STB lottery,-,311.0,0.0,13.0,,,0.0
+S2,7008,12,311,F1 STB + SIC,-,311.0,0.0,16.0,,,0.0
+S2,7008,12,311,F4 hybrid rule,delta=0.0,311.0,0.0,16.0,,,0.0
+S2,7008,12,311,F4 hybrid rule,delta=1.0,317.0,6.0,10.0,,,0.0
+S2,7008,12,311,F4 hybrid rule,delta=2.0,322.0,11.0,3.0,,,0.0
+S2,7008,12,311,F4 hybrid rule,delta=3.0,322.0,11.0,4.0,,,0.0
+S2,7008,12,311,F4 hybrid rule,delta=5.0,323.0,12.0,0.0,,,0.0
+S2,7008,12,311,F4 hybrid rule,delta=inf,323.0,12.0,0.0,,,0.0
+S2,7008,12,311,"Strong stability, MinSum seats",-,323.0,12.0,0.0,,,0.0
+S2,7008,12,311,F3/E14 min-unfair ILP,B=0.0k,311.0,0.0,10.0,Optimal,10.0,1.4
+S2,7008,12,311,F3/E14 min-unfair ILP,B=0.25k,314.0,3.0,7.0,Optimal,7.0,3.07
+S2,7008,12,311,F3/E14 min-unfair ILP,B=0.5k,317.0,6.0,4.0,Optimal,4.0,6.03
+S2,7008,12,311,F3/E14 min-unfair ILP,B=0.75k,320.0,9.0,3.0,Optimal,3.0,14.35
+S2,7008,12,311,F3/E14 min-unfair ILP,B=1.0k,323.0,12.0,0.0,Optimal,0.0,10.3
+S2,7009,12,309,STB lottery,-,309.0,0.0,14.0,,,0.0
+S2,7009,12,309,F1 STB + SIC,-,309.0,0.0,14.0,,,0.0
+S2,7009,12,309,F4 hybrid rule,delta=0.0,309.0,0.0,13.0,,,0.0
+S2,7009,12,309,F4 hybrid rule,delta=1.0,313.0,4.0,8.0,,,0.0
+S2,7009,12,309,F4 hybrid rule,delta=2.0,321.0,12.0,0.0,,,0.0
+S2,7009,12,309,F4 hybrid rule,delta=3.0,321.0,12.0,0.0,,,0.0
+S2,7009,12,309,F4 hybrid rule,delta=5.0,321.0,12.0,0.0,,,0.0
+S2,7009,12,309,F4 hybrid rule,delta=inf,321.0,12.0,0.0,,,0.0
+S2,7009,12,309,"Strong stability, MinSum seats",-,321.0,12.0,0.0,,,0.0
+S2,7009,12,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,9.0,Optimal,9.0,1.18
+S2,7009,12,309,F3/E14 min-unfair ILP,B=0.25k,312.0,3.0,6.0,Optimal,6.0,1.49
+S2,7009,12,309,F3/E14 min-unfair ILP,B=0.5k,315.0,6.0,3.0,Optimal,3.0,2.83
+S2,7009,12,309,F3/E14 min-unfair ILP,B=0.75k,318.0,9.0,2.0,Optimal,2.0,4.95
+S2,7009,12,309,F3/E14 min-unfair ILP,B=1.0k,321.0,12.0,0.0,Optimal,0.0,4.4
+S2,7010,9,312,STB lottery,-,312.0,0.0,7.0,,,0.0
+S2,7010,9,312,F1 STB + SIC,-,312.0,0.0,7.0,,,0.0
+S2,7010,9,312,F4 hybrid rule,delta=0.0,312.0,0.0,11.0,,,0.0
+S2,7010,9,312,F4 hybrid rule,delta=1.0,318.0,6.0,4.0,,,0.0
+S2,7010,9,312,F4 hybrid rule,delta=2.0,321.0,9.0,0.0,,,0.0
+S2,7010,9,312,F4 hybrid rule,delta=3.0,321.0,9.0,0.0,,,0.0
+S2,7010,9,312,F4 hybrid rule,delta=5.0,321.0,9.0,0.0,,,0.0
+S2,7010,9,312,F4 hybrid rule,delta=inf,321.0,9.0,0.0,,,0.0
+S2,7010,9,312,"Strong stability, MinSum seats",-,321.0,9.0,0.0,,,0.0
+S2,7010,9,312,F3/E14 min-unfair ILP,B=0.0k,312.0,0.0,6.0,Optimal,6.0,0.89
+S2,7010,9,312,F3/E14 min-unfair ILP,B=0.25k,314.0,2.0,4.0,Optimal,4.0,0.97
+S2,7010,9,312,F3/E14 min-unfair ILP,B=0.5k,316.0,4.0,2.0,Optimal,2.0,1.84
+S2,7010,9,312,F3/E14 min-unfair ILP,B=0.75k,319.0,7.0,1.0,Optimal,1.0,6.03
+S2,7010,9,312,F3/E14 min-unfair ILP,B=1.0k,321.0,9.0,0.0,Optimal,0.0,4.83
+S2,7011,15,307,STB lottery,-,307.0,0.0,12.0,,,0.0
+S2,7011,15,307,F1 STB + SIC,-,307.0,0.0,11.0,,,0.0
+S2,7011,15,307,F4 hybrid rule,delta=0.0,307.0,0.0,11.0,,,0.0
+S2,7011,15,307,F4 hybrid rule,delta=1.0,312.0,5.0,8.0,,,0.0
+S2,7011,15,307,F4 hybrid rule,delta=2.0,317.0,10.0,6.0,,,0.0
+S2,7011,15,307,F4 hybrid rule,delta=3.0,316.0,9.0,4.0,,,0.0
+S2,7011,15,307,F4 hybrid rule,delta=5.0,322.0,15.0,0.0,,,0.0
+S2,7011,15,307,F4 hybrid rule,delta=inf,322.0,15.0,0.0,,,0.0
+S2,7011,15,307,"Strong stability, MinSum seats",-,322.0,15.0,0.0,,,0.0
+S2,7011,15,307,F3/E14 min-unfair ILP,B=0.0k,307.0,0.0,6.0,Optimal,6.0,1.47
+S2,7011,15,307,F3/E14 min-unfair ILP,B=0.25k,311.0,4.0,3.0,Optimal,3.0,5.48
+S2,7011,15,307,F3/E14 min-unfair ILP,B=0.5k,315.0,8.0,1.0,Optimal,1.0,8.39
+S2,7011,15,307,F3/E14 min-unfair ILP,B=0.75k,318.0,11.0,1.0,Optimal,1.0,21.33
+S2,7011,15,307,F3/E14 min-unfair ILP,B=1.0k,322.0,15.0,0.0,Optimal,0.0,27.92
+S2,7012,7,311,STB lottery,-,311.0,0.0,8.0,,,0.0
+S2,7012,7,311,F1 STB + SIC,-,311.0,0.0,10.0,,,0.0
+S2,7012,7,311,F4 hybrid rule,delta=0.0,311.0,0.0,10.0,,,0.0
+S2,7012,7,311,F4 hybrid rule,delta=1.0,316.0,5.0,2.0,,,0.0
+S2,7012,7,311,F4 hybrid rule,delta=2.0,318.0,7.0,0.0,,,0.0
+S2,7012,7,311,F4 hybrid rule,delta=3.0,318.0,7.0,0.0,,,0.0
+S2,7012,7,311,F4 hybrid rule,delta=5.0,318.0,7.0,0.0,,,0.0
+S2,7012,7,311,F4 hybrid rule,delta=inf,318.0,7.0,0.0,,,0.0
+S2,7012,7,311,"Strong stability, MinSum seats",-,318.0,7.0,0.0,,,0.0
+S2,7012,7,311,F3/E14 min-unfair ILP,B=0.0k,311.0,0.0,8.0,Optimal,8.0,0.93
+S2,7012,7,311,F3/E14 min-unfair ILP,B=0.25k,313.0,2.0,5.0,Optimal,5.0,1.48
+S2,7012,7,311,F3/E14 min-unfair ILP,B=0.5k,315.0,4.0,3.0,Optimal,3.0,1.59
+S2,7012,7,311,F3/E14 min-unfair ILP,B=0.75k,316.0,5.0,2.0,Optimal,2.0,1.97
+S2,7012,7,311,F3/E14 min-unfair ILP,B=1.0k,318.0,7.0,0.0,Optimal,0.0,3.59
+S2,7013,14,310,STB lottery,-,310.0,0.0,11.0,,,0.0
+S2,7013,14,310,F1 STB + SIC,-,310.0,0.0,11.0,,,0.0
+S2,7013,14,310,F4 hybrid rule,delta=0.0,310.0,0.0,14.0,,,0.0
+S2,7013,14,310,F4 hybrid rule,delta=1.0,320.0,10.0,4.0,,,0.0
+S2,7013,14,310,F4 hybrid rule,delta=2.0,324.0,14.0,0.0,,,0.0
+S2,7013,14,310,F4 hybrid rule,delta=3.0,324.0,14.0,0.0,,,0.0
+S2,7013,14,310,F4 hybrid rule,delta=5.0,324.0,14.0,0.0,,,0.0
+S2,7013,14,310,F4 hybrid rule,delta=inf,324.0,14.0,0.0,,,0.0
+S2,7013,14,310,"Strong stability, MinSum seats",-,324.0,14.0,0.0,,,0.0
+S2,7013,14,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,9.0,Optimal,9.0,1.29
+S2,7013,14,310,F3/E14 min-unfair ILP,B=0.25k,314.0,4.0,5.0,Optimal,5.0,2.64
+S2,7013,14,310,F3/E14 min-unfair ILP,B=0.5k,317.0,7.0,3.0,Optimal,3.0,5.5
+S2,7013,14,310,F3/E14 min-unfair ILP,B=0.75k,320.0,10.0,2.0,Optimal,2.0,10.43
+S2,7013,14,310,F3/E14 min-unfair ILP,B=1.0k,324.0,14.0,0.0,Optimal,0.0,5.68
+S2,7014,16,311,STB lottery,-,311.0,0.0,10.0,,,0.0
+S2,7014,16,311,F1 STB + SIC,-,311.0,0.0,14.0,,,0.0
+S2,7014,16,311,F4 hybrid rule,delta=0.0,311.0,0.0,14.0,,,0.0
+S2,7014,16,311,F4 hybrid rule,delta=1.0,317.0,6.0,12.0,,,0.0
+S2,7014,16,311,F4 hybrid rule,delta=2.0,323.0,12.0,6.0,,,0.0
+S2,7014,16,311,F4 hybrid rule,delta=3.0,327.0,16.0,0.0,,,0.0
+S2,7014,16,311,F4 hybrid rule,delta=5.0,327.0,16.0,0.0,,,0.0
+S2,7014,16,311,F4 hybrid rule,delta=inf,327.0,16.0,0.0,,,0.0
+S2,7014,16,311,"Strong stability, MinSum seats",-,327.0,16.0,0.0,,,0.0
+S2,7014,16,311,F3/E14 min-unfair ILP,B=0.0k,311.0,0.0,8.0,Optimal,8.0,1.4
+S2,7014,16,311,F3/E14 min-unfair ILP,B=0.25k,315.0,4.0,6.0,Optimal,6.0,4.72
+S2,7014,16,311,F3/E14 min-unfair ILP,B=0.5k,319.0,8.0,4.0,Optimal,4.0,24.81
+S2,7014,16,311,F3/E14 min-unfair ILP,B=0.75k,323.0,12.0,2.0,Optimal,2.0,17.15
+S2,7014,16,311,F3/E14 min-unfair ILP,B=1.0k,327.0,16.0,0.0,Optimal,0.0,11.82
+S2,7015,10,309,STB lottery,-,309.0,0.0,11.0,,,0.0
+S2,7015,10,309,F1 STB + SIC,-,309.0,0.0,20.0,,,0.0
+S2,7015,10,309,F4 hybrid rule,delta=0.0,309.0,0.0,10.0,,,0.0
+S2,7015,10,309,F4 hybrid rule,delta=1.0,314.0,5.0,8.0,,,0.0
+S2,7015,10,309,F4 hybrid rule,delta=2.0,319.0,10.0,0.0,,,0.0
+S2,7015,10,309,F4 hybrid rule,delta=3.0,326.0,17.0,8.0,,,0.0
+S2,7015,10,309,F4 hybrid rule,delta=5.0,332.0,23.0,0.0,,,0.0
+S2,7015,10,309,F4 hybrid rule,delta=inf,332.0,23.0,0.0,,,0.0
+S2,7015,10,309,"Strong stability, MinSum seats",-,319.0,10.0,0.0,,,0.0
+S2,7015,10,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,8.0,Optimal,8.0,1.34
+S2,7015,10,309,F3/E14 min-unfair ILP,B=0.25k,311.0,2.0,6.0,Optimal,6.0,2.37
+S2,7015,10,309,F3/E14 min-unfair ILP,B=0.5k,314.0,5.0,4.0,Optimal,4.0,12.75
+S2,7015,10,309,F3/E14 min-unfair ILP,B=0.75k,317.0,8.0,1.0,Optimal,1.0,19.29
+S2,7015,10,309,F3/E14 min-unfair ILP,B=1.0k,319.0,10.0,0.0,Optimal,0.0,15.95
+S2,7016,11,310,STB lottery,-,310.0,0.0,8.0,,,0.0
+S2,7016,11,310,F1 STB + SIC,-,310.0,0.0,6.0,,,0.0
+S2,7016,11,310,F4 hybrid rule,delta=0.0,310.0,0.0,9.0,,,0.0
+S2,7016,11,310,F4 hybrid rule,delta=1.0,315.0,5.0,4.0,,,0.0
+S2,7016,11,310,F4 hybrid rule,delta=2.0,321.0,11.0,0.0,,,0.0
+S2,7016,11,310,F4 hybrid rule,delta=3.0,321.0,11.0,0.0,,,0.0
+S2,7016,11,310,F4 hybrid rule,delta=5.0,321.0,11.0,0.0,,,0.0
+S2,7016,11,310,F4 hybrid rule,delta=inf,321.0,11.0,0.0,,,0.0
+S2,7016,11,310,"Strong stability, MinSum seats",-,321.0,11.0,0.0,,,0.0
+S2,7016,11,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,6.0,Optimal,6.0,1.41
+S2,7016,11,310,F3/E14 min-unfair ILP,B=0.25k,313.0,3.0,3.0,Optimal,3.0,1.97
+S2,7016,11,310,F3/E14 min-unfair ILP,B=0.5k,316.0,6.0,2.0,Optimal,2.0,16.25
+S2,7016,11,310,F3/E14 min-unfair ILP,B=0.75k,318.0,8.0,1.0,Optimal,1.0,12.38
+S2,7016,11,310,F3/E14 min-unfair ILP,B=1.0k,321.0,11.0,0.0,Optimal,0.0,6.15
+S2,7017,10,309,STB lottery,-,309.0,0.0,16.0,,,0.0
+S2,7017,10,309,F1 STB + SIC,-,309.0,0.0,14.0,,,0.0
+S2,7017,10,309,F4 hybrid rule,delta=0.0,309.0,0.0,14.0,,,0.0
+S2,7017,10,309,F4 hybrid rule,delta=1.0,316.0,7.0,4.0,,,0.0
+S2,7017,10,309,F4 hybrid rule,delta=2.0,319.0,10.0,0.0,,,0.0
+S2,7017,10,309,F4 hybrid rule,delta=3.0,319.0,10.0,0.0,,,0.0
+S2,7017,10,309,F4 hybrid rule,delta=5.0,319.0,10.0,0.0,,,0.0
+S2,7017,10,309,F4 hybrid rule,delta=inf,319.0,10.0,0.0,,,0.0
+S2,7017,10,309,"Strong stability, MinSum seats",-,319.0,10.0,0.0,,,0.0
+S2,7017,10,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,7.0,Optimal,7.0,0.97
+S2,7017,10,309,F3/E14 min-unfair ILP,B=0.25k,311.0,2.0,5.0,Optimal,5.0,2.3
+S2,7017,10,309,F3/E14 min-unfair ILP,B=0.5k,314.0,5.0,2.0,Optimal,2.0,8.07
+S2,7017,10,309,F3/E14 min-unfair ILP,B=0.75k,317.0,8.0,1.0,Optimal,1.0,11.48
+S2,7017,10,309,F3/E14 min-unfair ILP,B=1.0k,319.0,10.0,0.0,Optimal,0.0,9.98
+S2,7018,11,311,STB lottery,-,311.0,0.0,13.0,,,0.0
+S2,7018,11,311,F1 STB + SIC,-,311.0,0.0,14.0,,,0.0
+S2,7018,11,311,F4 hybrid rule,delta=0.0,311.0,0.0,14.0,,,0.0
+S2,7018,11,311,F4 hybrid rule,delta=1.0,318.0,7.0,4.0,,,0.0
+S2,7018,11,311,F4 hybrid rule,delta=2.0,319.0,8.0,3.0,,,0.0
+S2,7018,11,311,F4 hybrid rule,delta=3.0,322.0,11.0,0.0,,,0.0
+S2,7018,11,311,F4 hybrid rule,delta=5.0,322.0,11.0,0.0,,,0.0
+S2,7018,11,311,F4 hybrid rule,delta=inf,322.0,11.0,0.0,,,0.0
+S2,7018,11,311,"Strong stability, MinSum seats",-,322.0,11.0,0.0,,,0.0
+S2,7018,11,311,F3/E14 min-unfair ILP,B=0.0k,311.0,0.0,8.0,Optimal,8.0,1.14
+S2,7018,11,311,F3/E14 min-unfair ILP,B=0.25k,314.0,3.0,6.0,Optimal,6.0,2.35
+S2,7018,11,311,F3/E14 min-unfair ILP,B=0.5k,317.0,6.0,3.0,Optimal,3.0,3.8
+S2,7018,11,311,F3/E14 min-unfair ILP,B=0.75k,319.0,8.0,1.0,Optimal,1.0,3.88
+S2,7018,11,311,F3/E14 min-unfair ILP,B=1.0k,322.0,11.0,0.0,Optimal,0.0,4.87
+S2,7019,20,307,STB lottery,-,307.0,0.0,15.0,,,0.0
+S2,7019,20,307,F1 STB + SIC,-,307.0,0.0,15.0,,,0.0
+S2,7019,20,307,F4 hybrid rule,delta=0.0,307.0,0.0,13.0,,,0.0
+S2,7019,20,307,F4 hybrid rule,delta=1.0,312.0,5.0,13.0,,,0.0
+S2,7019,20,307,F4 hybrid rule,delta=2.0,319.0,12.0,6.0,,,0.0
+S2,7019,20,307,F4 hybrid rule,delta=3.0,327.0,20.0,0.0,,,0.0
+S2,7019,20,307,F4 hybrid rule,delta=5.0,327.0,20.0,0.0,,,0.0
+S2,7019,20,307,F4 hybrid rule,delta=inf,327.0,20.0,0.0,,,0.0
+S2,7019,20,307,"Strong stability, MinSum seats",-,327.0,20.0,0.0,,,0.0
+S2,7019,20,307,F3/E14 min-unfair ILP,B=0.0k,307.0,0.0,11.0,Optimal,11.0,1.28
+S2,7019,20,307,F3/E14 min-unfair ILP,B=0.25k,312.0,5.0,6.0,Optimal,6.0,5.56
+S2,7019,20,307,F3/E14 min-unfair ILP,B=0.5k,317.0,10.0,3.0,Optimal,3.0,18.77
+S2,7019,20,307,F3/E14 min-unfair ILP,B=0.75k,322.0,15.0,1.0,Optimal,1.0,20.82
+S2,7019,20,307,F3/E14 min-unfair ILP,B=1.0k,327.0,20.0,0.0,Optimal,0.0,6.22
+S2,7020,14,312,STB lottery,-,312.0,0.0,8.0,,,0.0
+S2,7020,14,312,F1 STB + SIC,-,312.0,0.0,8.0,,,0.0
+S2,7020,14,312,F4 hybrid rule,delta=0.0,312.0,0.0,11.0,,,0.0
+S2,7020,14,312,F4 hybrid rule,delta=1.0,319.0,7.0,4.0,,,0.0
+S2,7020,14,312,F4 hybrid rule,delta=2.0,323.0,11.0,3.0,,,0.0
+S2,7020,14,312,F4 hybrid rule,delta=3.0,323.0,11.0,4.0,,,0.0
+S2,7020,14,312,F4 hybrid rule,delta=5.0,326.0,14.0,0.0,,,0.0
+S2,7020,14,312,F4 hybrid rule,delta=inf,326.0,14.0,0.0,,,0.0
+S2,7020,14,312,"Strong stability, MinSum seats",-,326.0,14.0,0.0,,,0.0
+S2,7020,14,312,F3/E14 min-unfair ILP,B=0.0k,312.0,0.0,6.0,Optimal,6.0,1.36
+S2,7020,14,312,F3/E14 min-unfair ILP,B=0.25k,316.0,4.0,3.0,Optimal,3.0,4.51
+S2,7020,14,312,F3/E14 min-unfair ILP,B=0.5k,319.0,7.0,2.0,Optimal,2.0,9.23
+S2,7020,14,312,F3/E14 min-unfair ILP,B=0.75k,322.0,10.0,1.0,Optimal,1.0,10.58
+S2,7020,14,312,F3/E14 min-unfair ILP,B=1.0k,326.0,14.0,0.0,Optimal,0.0,8.87
+S2,7021,9,310,STB lottery,-,310.0,0.0,11.0,,,0.0
+S2,7021,9,310,F1 STB + SIC,-,310.0,0.0,11.0,,,0.0
+S2,7021,9,310,F4 hybrid rule,delta=0.0,310.0,0.0,10.0,,,0.0
+S2,7021,9,310,F4 hybrid rule,delta=1.0,317.0,7.0,4.0,,,0.0
+S2,7021,9,310,F4 hybrid rule,delta=2.0,320.0,10.0,3.0,,,0.0
+S2,7021,9,310,F4 hybrid rule,delta=3.0,319.0,9.0,0.0,,,0.0
+S2,7021,9,310,F4 hybrid rule,delta=5.0,327.0,17.0,0.0,,,0.0
+S2,7021,9,310,F4 hybrid rule,delta=inf,327.0,17.0,0.0,,,0.0
+S2,7021,9,310,"Strong stability, MinSum seats",-,319.0,9.0,0.0,,,0.0
+S2,7021,9,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,7.0,Optimal,7.0,1.32
+S2,7021,9,310,F3/E14 min-unfair ILP,B=0.25k,312.0,2.0,5.0,Optimal,5.0,1.5
+S2,7021,9,310,F3/E14 min-unfair ILP,B=0.5k,314.0,4.0,3.0,Optimal,3.0,2.23
+S2,7021,9,310,F3/E14 min-unfair ILP,B=0.75k,317.0,7.0,2.0,Optimal,2.0,5.68
+S2,7021,9,310,F3/E14 min-unfair ILP,B=1.0k,319.0,9.0,0.0,Optimal,0.0,5.26
+S2,7022,20,310,STB lottery,-,310.0,0.0,18.0,,,0.0
+S2,7022,20,310,F1 STB + SIC,-,310.0,0.0,18.0,,,0.0
+S2,7022,20,310,F4 hybrid rule,delta=0.0,310.0,0.0,17.0,,,0.0
+S2,7022,20,310,F4 hybrid rule,delta=1.0,317.0,7.0,12.0,,,0.0
+S2,7022,20,310,F4 hybrid rule,delta=2.0,330.0,20.0,0.0,,,0.0
+S2,7022,20,310,F4 hybrid rule,delta=3.0,330.0,20.0,0.0,,,0.0
+S2,7022,20,310,F4 hybrid rule,delta=5.0,330.0,20.0,0.0,,,0.0
+S2,7022,20,310,F4 hybrid rule,delta=inf,330.0,20.0,0.0,,,0.0
+S2,7022,20,310,"Strong stability, MinSum seats",-,330.0,20.0,0.0,,,0.0
+S2,7022,20,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,11.0,Optimal,11.0,2.58
+S2,7022,20,310,F3/E14 min-unfair ILP,B=0.25k,315.0,5.0,6.0,Optimal,6.0,11.83
+S2,7022,20,310,F3/E14 min-unfair ILP,B=0.5k,320.0,10.0,3.0,Optimal,3.0,21.56
+S2,7022,20,310,F3/E14 min-unfair ILP,B=0.75k,325.0,15.0,1.0,Optimal,1.0,24.26
+S2,7022,20,310,F3/E14 min-unfair ILP,B=1.0k,330.0,20.0,0.0,Optimal,0.0,11.76
+S2,7023,14,310,STB lottery,-,310.0,0.0,14.0,,,0.0
+S2,7023,14,310,F1 STB + SIC,-,310.0,0.0,14.0,,,0.0
+S2,7023,14,310,F4 hybrid rule,delta=0.0,310.0,0.0,13.0,,,0.0
+S2,7023,14,310,F4 hybrid rule,delta=1.0,319.0,9.0,8.0,,,0.0
+S2,7023,14,310,F4 hybrid rule,delta=2.0,320.0,10.0,6.0,,,0.0
+S2,7023,14,310,F4 hybrid rule,delta=3.0,324.0,14.0,0.0,,,0.0
+S2,7023,14,310,F4 hybrid rule,delta=5.0,324.0,14.0,0.0,,,0.0
+S2,7023,14,310,F4 hybrid rule,delta=inf,324.0,14.0,0.0,,,0.0
+S2,7023,14,310,"Strong stability, MinSum seats",-,324.0,14.0,0.0,,,0.0
+S2,7023,14,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,11.0,Optimal,11.0,1.46
+S2,7023,14,310,F3/E14 min-unfair ILP,B=0.25k,314.0,4.0,7.0,Optimal,7.0,4.71
+S2,7023,14,310,F3/E14 min-unfair ILP,B=0.5k,317.0,7.0,4.0,Optimal,4.0,9.98
+S2,7023,14,310,F3/E14 min-unfair ILP,B=0.75k,320.0,10.0,2.0,Optimal,2.0,13.22
+S2,7023,14,310,F3/E14 min-unfair ILP,B=1.0k,324.0,14.0,0.0,Optimal,0.0,6.76
+S2,7024,9,309,STB lottery,-,309.0,0.0,11.0,,,0.0
+S2,7024,9,309,F1 STB + SIC,-,309.0,0.0,12.0,,,0.0
+S2,7024,9,309,F4 hybrid rule,delta=0.0,309.0,0.0,12.0,,,0.0
+S2,7024,9,309,F4 hybrid rule,delta=1.0,316.0,7.0,4.0,,,0.0
+S2,7024,9,309,F4 hybrid rule,delta=2.0,318.0,9.0,0.0,,,0.0
+S2,7024,9,309,F4 hybrid rule,delta=3.0,318.0,9.0,0.0,,,0.0
+S2,7024,9,309,F4 hybrid rule,delta=5.0,318.0,9.0,0.0,,,0.0
+S2,7024,9,309,F4 hybrid rule,delta=inf,318.0,9.0,0.0,,,0.0
+S2,7024,9,309,"Strong stability, MinSum seats",-,318.0,9.0,0.0,,,0.0
+S2,7024,9,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,8.0,Optimal,8.0,1.21
+S2,7024,9,309,F3/E14 min-unfair ILP,B=0.25k,311.0,2.0,6.0,Optimal,6.0,3.1
+S2,7024,9,309,F3/E14 min-unfair ILP,B=0.5k,313.0,4.0,4.0,Optimal,4.0,5.33
+S2,7024,9,309,F3/E14 min-unfair ILP,B=0.75k,316.0,7.0,2.0,Optimal,2.0,6.9
+S2,7024,9,309,F3/E14 min-unfair ILP,B=1.0k,318.0,9.0,0.0,Optimal,0.0,4.64
+S2,7025,19,309,STB lottery,-,309.0,0.0,15.0,,,0.0
+S2,7025,19,309,F1 STB + SIC,-,309.0,0.0,15.0,,,0.0
+S2,7025,19,309,F4 hybrid rule,delta=0.0,309.0,0.0,11.0,,,0.0
+S2,7025,19,309,F4 hybrid rule,delta=1.0,317.0,8.0,6.0,,,0.0
+S2,7025,19,309,F4 hybrid rule,delta=2.0,321.0,12.0,9.0,,,0.0
+S2,7025,19,309,F4 hybrid rule,delta=3.0,322.0,13.0,8.0,,,0.0
+S2,7025,19,309,F4 hybrid rule,delta=5.0,323.0,14.0,6.0,,,0.0
+S2,7025,19,309,F4 hybrid rule,delta=inf,328.0,19.0,0.0,,,0.0
+S2,7025,19,309,"Strong stability, MinSum seats",-,328.0,19.0,0.0,,,0.0
+S2,7025,19,309,F3/E14 min-unfair ILP,B=0.0k,309.0,0.0,9.0,Optimal,9.0,1.67
+S2,7025,19,309,F3/E14 min-unfair ILP,B=0.25k,314.0,5.0,4.0,Optimal,4.0,6.05
+S2,7025,19,309,F3/E14 min-unfair ILP,B=0.5k,319.0,10.0,2.0,Optimal,2.0,9.26
+S2,7025,19,309,F3/E14 min-unfair ILP,B=0.75k,323.0,14.0,1.0,Optimal,1.0,5.3
+S2,7025,19,309,F3/E14 min-unfair ILP,B=1.0k,328.0,19.0,0.0,Optimal,0.0,5.97
+S2,7026,11,311,STB lottery,-,311.0,0.0,13.0,,,0.0
+S2,7026,11,311,F1 STB + SIC,-,311.0,0.0,13.0,,,0.0
+S2,7026,11,311,F4 hybrid rule,delta=0.0,311.0,0.0,11.0,,,0.0
+S2,7026,11,311,F4 hybrid rule,delta=1.0,316.0,5.0,5.0,,,0.0
+S2,7026,11,311,F4 hybrid rule,delta=2.0,322.0,11.0,0.0,,,0.0
+S2,7026,11,311,F4 hybrid rule,delta=3.0,322.0,11.0,0.0,,,0.0
+S2,7026,11,311,F4 hybrid rule,delta=5.0,322.0,11.0,0.0,,,0.0
+S2,7026,11,311,F4 hybrid rule,delta=inf,322.0,11.0,0.0,,,0.0
+S2,7026,11,311,"Strong stability, MinSum seats",-,322.0,11.0,0.0,,,0.0
+S2,7026,11,311,F3/E14 min-unfair ILP,B=0.0k,311.0,0.0,7.0,Optimal,7.0,1.28
+S2,7026,11,311,F3/E14 min-unfair ILP,B=0.25k,314.0,3.0,4.0,Optimal,4.0,2.6
+S2,7026,11,311,F3/E14 min-unfair ILP,B=0.5k,317.0,6.0,2.0,Optimal,2.0,5.83
+S2,7026,11,311,F3/E14 min-unfair ILP,B=0.75k,319.0,8.0,1.0,Optimal,1.0,3.76
+S2,7026,11,311,F3/E14 min-unfair ILP,B=1.0k,322.0,11.0,0.0,Optimal,0.0,5.99
+S2,7027,9,310,STB lottery,-,310.0,0.0,10.0,,,0.0
+S2,7027,9,310,F1 STB + SIC,-,310.0,0.0,11.0,,,0.0
+S2,7027,9,310,F4 hybrid rule,delta=0.0,310.0,0.0,12.0,,,0.0
+S2,7027,9,310,F4 hybrid rule,delta=1.0,315.0,5.0,7.0,,,0.0
+S2,7027,9,310,F4 hybrid rule,delta=2.0,319.0,9.0,0.0,,,0.0
+S2,7027,9,310,F4 hybrid rule,delta=3.0,319.0,9.0,0.0,,,0.0
+S2,7027,9,310,F4 hybrid rule,delta=5.0,319.0,9.0,0.0,,,0.0
+S2,7027,9,310,F4 hybrid rule,delta=inf,319.0,9.0,0.0,,,0.0
+S2,7027,9,310,"Strong stability, MinSum seats",-,319.0,9.0,0.0,,,0.0
+S2,7027,9,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,7.0,Optimal,7.0,1.01
+S2,7027,9,310,F3/E14 min-unfair ILP,B=0.25k,312.0,2.0,5.0,Optimal,5.0,1.08
+S2,7027,9,310,F3/E14 min-unfair ILP,B=0.5k,314.0,4.0,3.0,Optimal,3.0,2.24
+S2,7027,9,310,F3/E14 min-unfair ILP,B=0.75k,317.0,7.0,1.0,Optimal,1.0,4.21
+S2,7027,9,310,F3/E14 min-unfair ILP,B=1.0k,319.0,9.0,0.0,Optimal,0.0,4.1
+S2,7028,8,310,STB lottery,-,310.0,0.0,10.0,,,0.0
+S2,7028,8,310,F1 STB + SIC,-,310.0,0.0,10.0,,,0.0
+S2,7028,8,310,F4 hybrid rule,delta=0.0,310.0,0.0,9.0,,,0.0
+S2,7028,8,310,F4 hybrid rule,delta=1.0,316.0,6.0,2.0,,,0.0
+S2,7028,8,310,F4 hybrid rule,delta=2.0,318.0,8.0,0.0,,,0.0
+S2,7028,8,310,F4 hybrid rule,delta=3.0,318.0,8.0,0.0,,,0.0
+S2,7028,8,310,F4 hybrid rule,delta=5.0,318.0,8.0,0.0,,,0.0
+S2,7028,8,310,F4 hybrid rule,delta=inf,318.0,8.0,0.0,,,0.0
+S2,7028,8,310,"Strong stability, MinSum seats",-,318.0,8.0,0.0,,,0.0
+S2,7028,8,310,F3/E14 min-unfair ILP,B=0.0k,310.0,0.0,7.0,Optimal,7.0,0.83
+S2,7028,8,310,F3/E14 min-unfair ILP,B=0.25k,312.0,2.0,5.0,Optimal,5.0,1.29
+S2,7028,8,310,F3/E14 min-unfair ILP,B=0.5k,314.0,4.0,3.0,Optimal,3.0,2.61
+S2,7028,8,310,F3/E14 min-unfair ILP,B=0.75k,316.0,6.0,1.0,Optimal,1.0,2.26
+S2,7028,8,310,F3/E14 min-unfair ILP,B=1.0k,318.0,8.0,0.0,Optimal,0.0,6.53
+S2,7029,15,314,STB lottery,-,314.0,0.0,13.0,,,0.0
+S2,7029,15,314,F1 STB + SIC,-,314.0,0.0,13.0,,,0.0
+S2,7029,15,314,F4 hybrid rule,delta=0.0,314.0,0.0,11.0,,,0.0
+S2,7029,15,314,F4 hybrid rule,delta=1.0,319.0,5.0,6.0,,,0.0
+S2,7029,15,314,F4 hybrid rule,delta=2.0,328.0,14.0,8.0,,,0.0
+S2,7029,15,314,F4 hybrid rule,delta=3.0,332.0,18.0,0.0,,,0.0
+S2,7029,15,314,F4 hybrid rule,delta=5.0,332.0,18.0,0.0,,,0.0
+S2,7029,15,314,F4 hybrid rule,delta=inf,332.0,18.0,0.0,,,0.0
+S2,7029,15,314,"Strong stability, MinSum seats",-,329.0,15.0,0.0,,,0.0
+S2,7029,15,314,F3/E14 min-unfair ILP,B=0.0k,314.0,0.0,5.0,Optimal,5.0,1.45
+S2,7029,15,314,F3/E14 min-unfair ILP,B=0.25k,318.0,4.0,2.0,Optimal,2.0,3.79
+S2,7029,15,314,F3/E14 min-unfair ILP,B=0.5k,322.0,8.0,2.0,Optimal,2.0,27.26
+S2,7029,15,314,F3/E14 min-unfair ILP,B=0.75k,325.0,11.0,2.0,Optimal,2.0,15.9
+S2,7029,15,314,F3/E14 min-unfair ILP,B=1.0k,329.0,15.0,0.0,Optimal,0.0,14.76
